@@ -1,0 +1,24 @@
+{
+  "id": "agnesasadriu/schach-training-mit-und-ohne-baumstruktur",
+  "id_no": 141166444,
+  "title": "Schach_Training_mit_und_ohne_Baumstruktur",
+  "code_file": "schach-training-mit-und-ohne-baumstruktur.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "toedtlifhsg/giraffendatensatz-baumstruktur",
+    "toedtlifhsg/giraffenpuzzleteile",
+    "agnesasadriu/schach-baumstruktur",
+    "agnesasadriu/schachfiguren"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:436e0a65b25fcc09cd6dbf95c9eff0e90121e967dee4f12a3009222e459da6db",
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "agnesasadriu/dsci-schach-evaluation-v2",
+  "id_no": 137175796,
+  "title": "DSCI_Schach_Evaluation_V2",
+  "code_file": "dsci-schach-evaluation-v2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "agnesasadriu/schach-db-strategy-v2"
+  ],
+  "kernel_sources": [
+    "toedtlifhsg/giraffenpuzzle-training",
+    "agnesasadriu/schach-training-v1",
+    "agnesasadriu/schach-training-mit-und-ohne-baumstruktur"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:8c08b4a4c60e213b1357119ba58fa71e365a5af738e3d22b32c0d6d24d494484",
+  "machine_shape": "None"
+}

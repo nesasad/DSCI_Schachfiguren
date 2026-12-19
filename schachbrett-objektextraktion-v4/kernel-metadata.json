@@ -1,0 +1,22 @@
+{
+  "id": "agnesasadriu/schachbrett-objektextraktion-v4",
+  "id_no": 139201070,
+  "title": "Schachbrett_Objektextraktion_V4",
+  "code_file": "schachbrett-objektextraktion-v4.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "toedtlifhsg/object-extraction",
+    "agnesasadriu/schachbrett-oben"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:8c08b4a4c60e213b1357119ba58fa71e365a5af738e3d22b32c0d6d24d494484",
+  "machine_shape": "None"
+}

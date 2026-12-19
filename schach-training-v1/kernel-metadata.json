@@ -1,0 +1,23 @@
+{
+  "id": "agnesasadriu/schach-training-v1",
+  "id_no": 141158384,
+  "title": "Schach_Training_V1",
+  "code_file": "schach-training-v1.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "toedtlifhsg/giraffenpuzzleteile"
+  ],
+  "kernel_sources": [
+    "toedtlifhsg/giraffenpuzzle-objektextraktion"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:436e0a65b25fcc09cd6dbf95c9eff0e90121e967dee4f12a3009222e459da6db",
+  "machine_shape": "NvidiaTeslaT4"
+}
