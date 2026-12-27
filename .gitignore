@@ -1,3 +1,5 @@
 .DS_Store
 __pycache__/
 .ipynb_checkpoints/
+figurenextraktion/DSCI_Schachfiguren/
+figurenextraktion/felder.zip
