@@ -1,0 +1,6 @@
+__pycache__/
+merkmale*.npz
+modell.joblib
+partie.pgn
+meine_partie/
+partien/

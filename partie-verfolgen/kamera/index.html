@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="de"><meta charset="utf-8">
+<style>
+ body{margin:0;font:15px system-ui,sans-serif;color:#eee;background:transparent}
+ #rahmen{position:relative;background:#222;border-radius:8px;overflow:hidden} #rahmen.leer{min-height:220px}
+ video,canvas{display:block;width:100%} #ebene{position:absolute;inset:0;height:100%}
+ #leiste{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
+ button,select{font:inherit;padding:7px 12px;border-radius:7px;border:1px solid #888;background:#2b2c36;color:#eee}
+ button.haupt{background:#ff4b4b;border-color:#ff4b4b} select{flex:1;min-width:120px}
+ #stand{padding:6px 2px;font-weight:600}
+</style>
+<div id="leiste"><button id="an" class="haupt">Kamera starten</button><select id="wahl" hidden aria-label="Kamera"></select>
+<button id="ecken" hidden>Ecken setzen</button><button id="auto" hidden>Brett neu suchen</button></div>
+<div id="rahmen" class="leer"><video id="v" autoplay playsinline muted></video><canvas id="ebene"></canvas></div><div id="stand">Kamera aus</div>
+<script>
+const $=i=>document.getElementById(i), v=$("v"), E=$("ebene"), x=E.getContext("2d");
+const post=(type,o={})=>parent.postMessage({isStreamlitMessage:true,type,...o},"*");
+const FIG={P:"♙",N:"♘",B:"♗",R:"♖",Q:"♕",K:"♔",p:"♟",n:"♞",b:"♝",r:"♜",q:"♛",k:"♚"};
+let args={quittung:0,figuren:[],ecken:[],nochmal:false}, id=Date.now(), wartet=0, seit=0, ruheSeit=0, vorher=null, gesendet=null, letzte=0;
+let hand=null, neueEcken=null, strom=null, bewegt=false;
+const klein=document.createElement("canvas"); klein.width=160; klein.height=90; const k=klein.getContext("2d",{willReadFrequently:true});
+const gross=document.createElement("canvas");
+function grau(){k.drawImage(v,0,0,160,90);const d=k.getImageData(0,0,160,90).data,g=new Uint8Array(14400);for(let i=0;i<14400;i++)g[i]=(d[4*i]+2*d[4*i+1]+d[4*i+2])/4;return g}
+// Anteil deutlich veraenderter Pixel. Der mittlere Unterschied wird abgezogen: Die Kamera regelt die Helligkeit nach.
+function unterschied(a,b,dx,dy){let m=0,n=0,z=0;for(let y=6;y<84;y+=1)for(let x=6;x<154;x+=1){m+=a[y*160+x]-b[(y+dy)*160+x+dx];z++}m/=z;
+  for(let y=6;y<84;y++)for(let x=6;x<154;x++)if(Math.abs(a[y*160+x]-b[(y+dy)*160+x+dx]-m)>26)n++;return n/z}
+function anders(a,b){return a&&b?unterschied(a,b,0,0):1}
+// Wackelt nur die Kamera, passt das Bild leicht verschoben wieder zusammen. Bei einer Hand nicht.
+function bewegung(a,b){if(!a||!b)return 1;let w=unterschied(a,b,0,0),X=0,Y=0;
+  for(let s=0;s<6&&w>.004;s++){let v=w,p=X,q=Y;for(const [i,j] of [[1,0],[-1,0],[0,1],[0,-1]]){const r=X+i,t=Y+j;if(Math.abs(r)>6||Math.abs(t)>6)continue;const u=unterschied(a,b,r,t);if(u<v){v=u;p=r;q=t}}if(v>=w)break;w=v;X=p;Y=q}
+  return w}
+async function start(geraet){
+  try{
+    if(strom)strom.getTracks().forEach(t=>t.stop());
+    strom=await navigator.mediaDevices.getUserMedia({audio:false,video:{width:{ideal:1920},height:{ideal:1080},...(geraet?{deviceId:{exact:geraet}}:{})}});
+    v.srcObject=strom; await v.play(); $("rahmen").classList.remove("leer");
+    const liste=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind=="videoinput"), jetzt=strom.getVideoTracks()[0].getSettings().deviceId;
+    $("wahl").innerHTML=""; liste.forEach((d,i)=>$("wahl").add(new Option(d.label||"Kamera "+(i+1),d.deviceId,false,d.deviceId==jetzt)));
+    $("an").hidden=true; $("wahl").hidden=$("ecken").hidden=$("auto").hidden=false; vorher=gesendet=null;
+    if(geraet)neueEcken="auto";
+  }catch(f){$("stand").textContent=f.name=="NotAllowedError"?"Kamera im Browser nicht erlaubt":"Kamera nicht verfügbar ("+f.name+")"}
+  setTimeout(hoehe,300)}
+function hoehe(){post("streamlit:setFrameHeight",{height:document.body.scrollHeight+4})}
+function sende(g){
+  gross.width=v.videoWidth; gross.height=v.videoHeight; gross.getContext("2d").drawImage(v,0,0);
+  wartet=++id; seit=Date.now(); letzte=seit; gesendet=g;
+  post("streamlit:setComponentValue",{dataType:"json",value:{id,bild:gross.toDataURL("image/jpeg",.9),ecken:neueEcken}}); neueEcken=null}
+function takt(){
+  if(!v.videoWidth)return;
+  const g=grau(), t=Date.now(); bewegt=bewegung(g,vorher)>.012; vorher=g;
+  if(bewegt)ruheSeit=t;
+  const frei=args.quittung>=wartet||t-seit>30000, ruhig=t-ruheSeit>600;
+  // Kommt nie Ruhe, wird trotzdem alle 1.5 s ein Bild geschickt. Die App prueft selbst, ob es zu einem legalen Zug passt.
+  const unruhig=!ruhig&&t-letzte>1500;
+  $("stand").textContent=hand?`Ecke ${hand.length+1} von 4 anklicken`:!frei?"🔎 liest …":ruhig?"👁 bereit":"✋ Bewegung: Hand im Bild oder Kamera wackelt";
+  if(!hand&&frei&&(unruhig||ruhig&&(neueEcken||args.nochmal||t-letzte>5000||anders(g,gesendet)>.002)))sende(g);
+  male()}
+function male(){
+  if(E.width!=v.videoWidth){E.width=v.videoWidth;E.height=v.videoHeight;hoehe()}
+  x.clearRect(0,0,E.width,E.height); const w=E.width,h=E.height,e=hand||args.ecken;
+  x.lineWidth=w/400; x.strokeStyle="#39ff88"; x.fillStyle="#39ff88"; x.beginPath(); e.forEach(([a,b],i)=>i?x.lineTo(a*w,b*h):x.moveTo(a*w,b*h)); if(!hand)x.closePath(); x.stroke();
+  if(hand){hand.forEach(([a,b])=>{x.beginPath();x.arc(a*w,b*h,w/150,0,7);x.fill()});return}
+  if(!e.length)return;
+  const seite=Math.hypot((e[1][0]-e[0][0])*w,(e[1][1]-e[0][1])*h)/8, r=seite*.27;
+  x.globalAlpha=bewegt?.35:.95; x.textAlign="center"; x.textBaseline="middle"; x.font=`${r*1.7}px sans-serif`;
+  for(const [a,b,f,sicher] of args.figuren){const weiss=f<"a"; x.beginPath();x.arc(a*w,b*h,r,0,7);x.fillStyle=weiss?"#fff":"#222";x.fill();
+    x.strokeStyle=sicher?"#39ff88":"#ffb020";x.stroke();x.fillStyle=weiss?"#111":"#fff";x.fillText((weiss?FIG[f]:FIG[f])+"\ufe0e",a*w,b*h)}
+  x.globalAlpha=1}
+$("an").onclick=()=>start(); $("wahl").onchange=()=>start($("wahl").value);
+$("auto").onclick=()=>{hand=null;neueEcken="auto"}; $("ecken").onclick=()=>{hand=hand?null:[]};
+E.onclick=o=>{if(!hand)return;const q=E.getBoundingClientRect();hand.push([(o.clientX-q.left)/q.width,(o.clientY-q.top)/q.height]);if(hand.length==4){neueEcken=hand;args.ecken=hand;args.figuren=[];hand=null}male()};
+addEventListener("message",m=>{if(m.data.type=="streamlit:render"){args=m.data.args;male();hoehe()}});
+addEventListener("resize",hoehe); addEventListener("pagehide",()=>strom&&strom.getTracks().forEach(t=>t.stop()));
+post("streamlit:componentReady",{apiVersion:1}); hoehe(); setInterval(takt,200);
+</script></html>
