@@ -2,7 +2,7 @@
   "id": "agnesasadriu/figurenextraktion",
   "id_no": 145405777,
   "title": "Figurenextraktion",
-  "code_file": "figurenextraktion.ipynb",
+  "code_file": "figurenextraktion_hough.ipynb",
   "language": "python",
   "kernel_type": "notebook",
   "is_private": true,
