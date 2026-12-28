@@ -1,6 +1,6 @@
 """Bilderkennung fuer die Partieverfolgung: Foto -> 64 x 13 Wahrscheinlichkeiten.
 
-Das Verfahren und die meisten Funktionen stammen aus `3-figurenextraktion/figurenextraktion_quader.ipynb`:
+Das Verfahren und die meisten Funktionen stammen aus `2_figurenextraktion/figurenextraktion_quader.ipynb`:
 Brett finden, Figuren mit SAM 2 freistellen, Merkmale mit DINOv2, logistische Regression.
 Neu ist nur, dass Wahrscheinlichkeiten statt Klassen ausgegeben werden und das Modell gespeichert wird.
 Position, Startstellung und Regeln kommen hier nicht vor. Sie werden erst in `partie.py` verwendet.
@@ -18,7 +18,7 @@ from PIL import ExifTags, Image
 from sklearn.linear_model import LogisticRegression
 
 REPO = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(REPO / "3-figurenextraktion"))
+sys.path.insert(0, str(REPO / "2_figurenextraktion"))
 import brett_erkennung as be
 
 QUADER_HOEHE, FIGUR_HOEHE = 2.0, 1.9    # in Feldbreiten
