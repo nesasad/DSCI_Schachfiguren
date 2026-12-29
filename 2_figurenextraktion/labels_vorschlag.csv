@@ -1,1297 +1,1297 @@
 bild_id,label,gruppe
-0002ebd538,leer,Parkett leer
-0027054fbe,schwarz_dame,schwarz 4
-003bf02593,schwarz_laeufer,schwarz 13
-00489b6749,weiss_bauer,weiss 6
-00733795ed,weiss_bauer,weiss 3
-00f4aa6b78,schwarz_bauer,Parkett schwarz 2
-00f77033c8,schwarz_turm,schwarz 11
-012f700c68,schwarz_springer,schwarz 2
+0002ebd538,leer,leer
+0027054fbe,schwarz_turm,Gruppe 6
+003bf02593,schwarz_laeufer,Gruppe 10
+00489b6749,weiss_bauer,Gruppe 2
+00733795ed,weiss_bauer,Gruppe 1
+00f4aa6b78,schwarz_bauer,Gruppe 8
+00f77033c8,schwarz_springer,Gruppe 14
+012f700c68,schwarz_springer,Gruppe 14
 0154ed9e33,leer,leer
-0258ed19ca,schwarz_dame,schwarz 4
-027a0d32df,schwarz_bauer,schwarz 9
-02abdc8660,schwarz_laeufer,schwarz 13
-02b5714bbf,leer,Parkett leer
-02eab11f46,leer,Parkett leer
-02f1d88ca7,weiss_bauer,Parkett weiss 9
+0258ed19ca,schwarz_turm,Gruppe 6
+027a0d32df,schwarz_bauer,Gruppe 8
+02abdc8660,schwarz_laeufer,Gruppe 10
+02b5714bbf,leer,leer
+02eab11f46,leer,leer
+02f1d88ca7,weiss_bauer,Gruppe 2
 02f2a0754f,leer,leer
-030aba8426,schwarz_dame,schwarz 4
-0327100eeb,weiss_turm,weiss 11
-03b3d060d8,schwarz_koenig,Parkett schwarz 4
-03c3943020,schwarz_bauer,schwarz 9
+030aba8426,schwarz_turm,Gruppe 6
+0327100eeb,weiss_turm,Gruppe 5
+03b3d060d8,schwarz_koenig,Gruppe 3
+03c3943020,schwarz_bauer,Gruppe 8
 047846bc09,leer,leer
 0495ff1cec,leer,leer
 04d3b3025a,leer,leer
 04fb61ff9e,leer,leer
 052d1869bd,leer,leer
 057409f5f8,leer,leer
-05843ff97b,weiss_bauer,weiss 6
-05f7d75003,leer,Parkett leer
+05843ff97b,weiss_bauer,Gruppe 2
+05f7d75003,leer,leer
 06345cb9e3,leer,leer
 065b68e243,leer,leer
-06ab2a2d34,schwarz_bauer,schwarz 8
+06ab2a2d34,schwarz_bauer,Gruppe 11
 06c81db5b2,leer,leer
 06f33e3c28,leer,leer
-07069aa378,schwarz_laeufer,schwarz 13
+07069aa378,schwarz_laeufer,Gruppe 10
 072684e8f5,leer,leer
-077228a406,leer,Parkett leer
+077228a406,leer,leer
 07fa26ba75,leer,leer
-0818443413,leer,Parkett leer
-081b452f25,weiss_springer,weiss 2
-082e435e87,schwarz_koenig,Parkett schwarz 4
-086011e49e,schwarz_turm,schwarz 6
-08b80b88a3,weiss_koenig,weiss 7
-08d73729f1,weiss_springer,Parkett weiss 1
-08f11b1977,schwarz_bauer,schwarz 10
+0818443413,leer,leer
+081b452f25,weiss_springer,Gruppe 12
+082e435e87,schwarz_koenig,Gruppe 3
+086011e49e,schwarz_turm,Gruppe 7
+08b80b88a3,weiss_koenig,Gruppe 3
+08d73729f1,weiss_springer,Gruppe 12
+08f11b1977,schwarz_bauer,Gruppe 11
 094f155942,leer,leer
 09604883a9,leer,leer
-098107d1a7,weiss_bauer,weiss 5
-09bb5f3b81,schwarz_dame,schwarz 4
-09d06b081d,schwarz_bauer,schwarz 10
+098107d1a7,weiss_bauer,Gruppe 2
+09bb5f3b81,schwarz_turm,Gruppe 6
+09d06b081d,schwarz_bauer,Gruppe 11
 0a60864ce3,leer,leer
-0ad058a08d,weiss_bauer,weiss 4
-0af4c67181,leer,Parkett leer
-0b25b11a57,schwarz_bauer,schwarz 10
-0b2e12c8dc,schwarz_bauer,schwarz 10
-0b3b242791,schwarz_dame,schwarz 4
+0ad058a08d,weiss_bauer,Gruppe 2
+0af4c67181,leer,leer
+0b25b11a57,schwarz_bauer,Gruppe 11
+0b2e12c8dc,schwarz_bauer,Gruppe 11
+0b3b242791,schwarz_turm,Gruppe 6
 0b57189d49,leer,leer
 0c4f3d0813,leer,leer
 0c7bd9e4c5,leer,leer
-0c9373fe5c,schwarz_bauer,schwarz 10
+0c9373fe5c,schwarz_bauer,Gruppe 11
 0d6adbe26d,leer,leer
 0d77c953e9,leer,leer
-0d78d20c21,weiss_springer,weiss 2
+0d78d20c21,weiss_springer,Gruppe 12
 0dfb7ec719,leer,leer
-0e01b0d85d,leer,Parkett leer
+0e01b0d85d,leer,leer
 0e7bb3aab8,leer,leer
-0eb7f6606e,leer,Parkett leer
-0ec8f8d38e,leer,Parkett leer
+0eb7f6606e,leer,leer
+0ec8f8d38e,leer,leer
 0ecdbf4c58,leer,leer
-0f025d60d2,schwarz_turm,schwarz 6
-0f99cdea35,leer,Parkett leer
-0fc7ce698c,weiss_koenig,weiss 7
+0f025d60d2,schwarz_turm,Gruppe 7
+0f99cdea35,leer,leer
+0fc7ce698c,weiss_koenig,Gruppe 3
 101c3d48be,leer,leer
 104045415f,leer,leer
 10d4e9f212,leer,leer
 110088b08c,leer,leer
 110b06c942,leer,leer
 111c8d497e,leer,leer
-116d928b4b,schwarz_bauer,schwarz 8
+116d928b4b,schwarz_bauer,Gruppe 11
 1190861c08,leer,leer
-12182d37c3,schwarz_bauer,schwarz 10
-122e6d1858,weiss_turm,weiss 11
-1247037b67,schwarz_springer,schwarz 3
-1289d1d08d,weiss_turm,weiss 11
+12182d37c3,schwarz_bauer,Gruppe 11
+122e6d1858,weiss_turm,Gruppe 5
+1247037b67,schwarz_springer,Gruppe 14
+1289d1d08d,weiss_turm,Gruppe 5
 12c0a59413,leer,leer
-12fede2db6,weiss_springer,weiss 2
+12fede2db6,weiss_springer,Gruppe 12
 12ff832ca2,leer,leer
-1319a3d0b1,weiss_turm,weiss 11
+1319a3d0b1,weiss_turm,Gruppe 5
 132dcaa68e,leer,leer
 132e2572e9,leer,leer
-13d7222265,weiss_koenig,weiss 7
-13e5ce3d36,schwarz_turm,schwarz 6
-141626ad9a,weiss_bauer,weiss 6
-143bc52853,weiss_bauer,weiss 4
+13d7222265,weiss_koenig,Gruppe 3
+13e5ce3d36,schwarz_turm,Gruppe 7
+141626ad9a,weiss_bauer,Gruppe 2
+143bc52853,weiss_bauer,Gruppe 2
 1469ad6fd9,leer,leer
-14bd4184d4,schwarz_springer,schwarz 1
-14c6096835,schwarz_bauer,schwarz 8
+14bd4184d4,schwarz_springer,Gruppe 14
+14c6096835,schwarz_koenig,Gruppe 9
 14cb527f71,leer,leer
-14ce945439,weiss_bauer,weiss 6
+14ce945439,weiss_bauer,Gruppe 2
 14cff10f42,leer,leer
-152fff3682,weiss_turm,weiss 11
-154c0a1095,weiss_dame,weiss 12
-15510d07ec,weiss_laeufer,weiss 9
-160a0b03dd,schwarz_koenig,schwarz 7
-163bb7fdc7,schwarz_bauer,schwarz 10
+152fff3682,weiss_turm,Gruppe 5
+154c0a1095,weiss_turm,Gruppe 5
+15510d07ec,weiss_laeufer,Gruppe 4
+160a0b03dd,schwarz_koenig,Gruppe 9
+163bb7fdc7,schwarz_bauer,Gruppe 11
 16807088fb,leer,leer
-1685da2638,schwarz_turm,schwarz 6
-16c7b3515e,schwarz_bauer,schwarz 9
-16d6b61122,schwarz_bauer,schwarz 9
-1728eb707a,weiss_bauer,weiss 3
-174f8186b3,weiss_laeufer,weiss 9
-177530df50,leer,Parkett leer
-179ce4d1b1,schwarz_bauer,schwarz 10
-17c5fad143,schwarz_bauer,schwarz 10
-1807249a1c,schwarz_bauer,schwarz 8
-180b3b13fd,schwarz_bauer,schwarz 9
-1815afe1c2,weiss_bauer,weiss 5
+1685da2638,schwarz_turm,Gruppe 7
+16c7b3515e,schwarz_bauer,Gruppe 8
+16d6b61122,schwarz_bauer,Gruppe 8
+1728eb707a,weiss_bauer,Gruppe 1
+174f8186b3,weiss_laeufer,Gruppe 4
+177530df50,leer,leer
+179ce4d1b1,schwarz_bauer,Gruppe 11
+17c5fad143,schwarz_bauer,Gruppe 11
+1807249a1c,schwarz_bauer,Gruppe 11
+180b3b13fd,schwarz_bauer,Gruppe 8
+1815afe1c2,weiss_bauer,Gruppe 2
 182bca324d,leer,leer
-18557f7f80,leer,Parkett leer
+18557f7f80,leer,leer
 1856945eae,leer,leer
-188d1decf1,weiss_laeufer,weiss 9
-18c3a2c167,weiss_bauer,weiss 6
-18d5c104ef,weiss_turm,Parkett weiss 3
+188d1decf1,weiss_laeufer,Gruppe 4
+18c3a2c167,weiss_bauer,Gruppe 2
+18d5c104ef,weiss_koenig,Gruppe 3
 190240f04f,leer,leer
-19032614e3,weiss_bauer,weiss 5
-19a5ddd65e,leer,Parkett leer
+19032614e3,weiss_bauer,Gruppe 2
+19a5ddd65e,leer,leer
 19afee88f9,leer,leer
-19e9aa9c1f,weiss_bauer,Parkett weiss 9
+19e9aa9c1f,weiss_bauer,Gruppe 2
 1acb8178ae,leer,leer
-1b59b9628a,schwarz_bauer,schwarz 8
-1b9cc6c0ed,weiss_turm,Parkett weiss 3
-1bbae422e0,weiss_bauer,Parkett weiss 9
-1bd6d94bef,weiss_bauer,weiss 3
+1b59b9628a,schwarz_bauer,Gruppe 11
+1b9cc6c0ed,weiss_turm,Gruppe 5
+1bbae422e0,weiss_bauer,Gruppe 2
+1bd6d94bef,weiss_bauer,Gruppe 1
 1c01c57439,leer,leer
-1c068c3567,schwarz_turm,schwarz 6
-1cad0321ec,schwarz_laeufer,schwarz 13
-1ce9ded851,schwarz_bauer,schwarz 10
-1d381cb19c,schwarz_bauer,schwarz 8
+1c068c3567,schwarz_turm,Gruppe 7
+1cad0321ec,schwarz_laeufer,Gruppe 10
+1ce9ded851,schwarz_bauer,Gruppe 11
+1d381cb19c,schwarz_bauer,Gruppe 11
 1d5a9798f2,leer,leer
-1dbcc22eac,schwarz_laeufer,schwarz 13
-1dc6a5acf1,schwarz_turm,Parkett schwarz 6
+1dbcc22eac,schwarz_laeufer,Gruppe 10
+1dc6a5acf1,schwarz_turm,Gruppe 7
 1de30e7412,leer,leer
-1df2ba5f85,schwarz_laeufer,schwarz 12
-1e24410275,weiss_bauer,weiss 6
-1e68896519,schwarz_turm,schwarz 5
-1e8ce0de4a,schwarz_bauer,schwarz 8
-1ea8641a74,schwarz_springer,schwarz 1
+1df2ba5f85,schwarz_laeufer,Gruppe 10
+1e24410275,weiss_bauer,Gruppe 2
+1e68896519,schwarz_turm,Gruppe 7
+1e8ce0de4a,schwarz_koenig,Gruppe 9
+1ea8641a74,schwarz_springer,Gruppe 14
 1eb14587c5,leer,leer
-1eba575ed8,schwarz_bauer,Parkett schwarz 7
-1eddd93f4b,leer,Parkett leer
-1ef4bc408b,weiss_dame,weiss 12
-1efd35df53,leer,Parkett leer
+1eba575ed8,schwarz_bauer,Gruppe 11
+1eddd93f4b,leer,leer
+1ef4bc408b,weiss_turm,Gruppe 5
+1efd35df53,leer,leer
 1f40259350,leer,leer
 1f9b52e039,leer,leer
 1fa85f1709,leer,leer
-1fabb3a277,schwarz_springer,Parkett schwarz 1
+1fabb3a277,schwarz_springer,Gruppe 13
 1fcc55df4d,leer,leer
-1fd8708c5a,weiss_turm,Parkett weiss 3
-1ff4d6ba1a,weiss_laeufer,weiss 8
-204c40a220,schwarz_bauer,Parkett schwarz 2
-20626c2647,schwarz_bauer,schwarz 8
+1fd8708c5a,weiss_turm,Gruppe 5
+1ff4d6ba1a,weiss_laeufer,Gruppe 4
+204c40a220,schwarz_bauer,Gruppe 8
+20626c2647,schwarz_bauer,Gruppe 11
 2062d66dc0,leer,leer
 20848d4a08,leer,leer
 2091e2a966,leer,leer
 20c7b16f42,leer,leer
-21201de59a,leer,Parkett leer
+21201de59a,leer,leer
 216dbfac7c,leer,leer
-2179d4cd70,weiss_bauer,weiss 5
-21a188d488,schwarz_dame,Parkett schwarz 3
-2211474381,schwarz_bauer,schwarz 10
-22668cf693,leer,Parkett leer
+2179d4cd70,weiss_bauer,Gruppe 2
+21a188d488,schwarz_turm,Gruppe 7
+2211474381,schwarz_bauer,Gruppe 11
+22668cf693,leer,leer
 226b378f99,leer,leer
-2287208ec8,schwarz_springer,schwarz 2
-22dd38ac59,schwarz_turm,schwarz 6
-2313949067,weiss_bauer,weiss 6
+2287208ec8,schwarz_springer,Gruppe 14
+22dd38ac59,schwarz_turm,Gruppe 7
+2313949067,weiss_bauer,Gruppe 2
 235b5ad0cf,leer,leer
-23764c50c8,leer,Parkett leer
-23c6fd70a9,leer,Parkett leer
+23764c50c8,leer,leer
+23c6fd70a9,leer,leer
 23e9a090d6,leer,leer
-23f8159ca5,leer,Parkett leer
-246ae920fd,schwarz_bauer,schwarz 9
-249dcb527d,schwarz_springer,schwarz 1
-24ca4cf12d,schwarz_bauer,schwarz 8
+23f8159ca5,leer,leer
+246ae920fd,schwarz_bauer,Gruppe 8
+249dcb527d,schwarz_springer,Gruppe 14
+24ca4cf12d,schwarz_koenig,Gruppe 9
 24ec5716ac,leer,leer
-25377a0cd4,schwarz_bauer,schwarz 9
-25e74d763c,schwarz_laeufer,schwarz 13
-2652fb6bba,weiss_turm,weiss 10
+25377a0cd4,schwarz_bauer,Gruppe 8
+25e74d763c,schwarz_laeufer,Gruppe 10
+2652fb6bba,weiss_turm,Gruppe 5
 26852d4f27,leer,leer
 26d4a3e168,leer,leer
-26ecf8e61f,leer,Parkett leer
-26f39a8523,schwarz_laeufer,schwarz 12
-273dfe60a0,weiss_bauer,weiss 6
+26ecf8e61f,leer,leer
+26f39a8523,schwarz_laeufer,Gruppe 10
+273dfe60a0,weiss_bauer,Gruppe 2
 2763b92491,leer,leer
-2766c1bd2c,weiss_springer,weiss 2
-27db0e8233,leer,Parkett leer
+2766c1bd2c,weiss_springer,Gruppe 12
+27db0e8233,leer,leer
 27e91d4ef3,leer,leer
-284ec0babc,schwarz_springer,schwarz 3
+284ec0babc,schwarz_springer,Gruppe 14
 287d8d161f,leer,leer
 2881ab30b8,leer,leer
-28870ea2ad,schwarz_turm,schwarz 6
-28b4983742,leer,Parkett leer
+28870ea2ad,schwarz_turm,Gruppe 7
+28b4983742,leer,leer
 28b6a93c2d,leer,leer
-28e5a52695,leer,Parkett leer
-291325313b,schwarz_bauer,schwarz 10
+28e5a52695,leer,leer
+291325313b,schwarz_bauer,Gruppe 11
 2920c58f21,leer,leer
-29bfd89496,schwarz_bauer,Parkett schwarz 2
-29ef08c4cb,leer,Parkett leer
+29bfd89496,schwarz_bauer,Gruppe 8
+29ef08c4cb,leer,leer
 29fd06e049,leer,leer
-2a3c4f5587,leer,Parkett leer
+2a3c4f5587,leer,leer
 2a44df59e5,leer,leer
 2a67ca9794,leer,leer
 2a98712713,leer,leer
-2ac54bffd8,schwarz_springer,Parkett schwarz 5
-2adb32c100,schwarz_laeufer,schwarz 13
+2ac54bffd8,schwarz_springer,Gruppe 14
+2adb32c100,schwarz_laeufer,Gruppe 10
 2ade50cd5a,leer,leer
 2ade643a18,leer,leer
-2b4b11f7c9,weiss_bauer,Parkett weiss 7
+2b4b11f7c9,weiss_bauer,Gruppe 1
 2b5bed372e,leer,leer
-2baf5440d7,weiss_turm,weiss 11
-2bb142deec,weiss_dame,Parkett weiss 8
-2c15015237,schwarz_springer,schwarz 1
+2baf5440d7,weiss_turm,Gruppe 5
+2bb142deec,weiss_turm,Gruppe 5
+2c15015237,schwarz_springer,Gruppe 14
 2c1b21926e,leer,leer
 2c22699a8d,leer,leer
-2c944df630,schwarz_turm,schwarz 11
-2cbcf0c509,schwarz_bauer,schwarz 9
-2cdee2d3c0,leer,Parkett leer
-2d35d036a0,schwarz_bauer,schwarz 10
-2dae22ebab,leer,Parkett leer
+2c944df630,schwarz_turm,Gruppe 7
+2cbcf0c509,schwarz_bauer,Gruppe 8
+2cdee2d3c0,leer,leer
+2d35d036a0,schwarz_bauer,Gruppe 11
+2dae22ebab,leer,leer
 2e0685734c,leer,leer
-2e2b7c8b14,leer,Parkett leer
-2e3be3f608,schwarz_bauer,schwarz 8
-2e6a4ee4e0,leer,Parkett leer
-2e70389eec,leer,Parkett leer
+2e2b7c8b14,leer,leer
+2e3be3f608,schwarz_bauer,Gruppe 11
+2e6a4ee4e0,leer,leer
+2e70389eec,leer,leer
 2ec1bd06e5,leer,leer
 2ed2a2789b,leer,leer
 2f6a3bcb45,leer,leer
-2f8fe03b44,schwarz_springer,Parkett schwarz 1
+2f8fe03b44,schwarz_springer,Gruppe 13
 2fabc21650,leer,leer
-30835b0e47,schwarz_turm,schwarz 11
-308d8394fe,schwarz_koenig,schwarz 7
+30835b0e47,schwarz_turm,Gruppe 7
+308d8394fe,schwarz_koenig,Gruppe 9
 30b2ce1611,leer,leer
-30b3789f31,schwarz_turm,schwarz 6
-315626e93b,leer,Parkett leer
-319ed65671,schwarz_bauer,schwarz 8
-31a42e23a4,leer,Parkett leer
-31dee5954d,schwarz_bauer,schwarz 8
+30b3789f31,schwarz_turm,Gruppe 7
+315626e93b,leer,leer
+319ed65671,schwarz_bauer,Gruppe 11
+31a42e23a4,leer,leer
+31dee5954d,schwarz_koenig,Gruppe 9
 31ebb28154,leer,leer
-32066c8712,schwarz_turm,Parkett schwarz 6
+32066c8712,schwarz_turm,Gruppe 6
 321d5b5241,leer,leer
-3269d15cbd,schwarz_bauer,schwarz 10
+3269d15cbd,schwarz_bauer,Gruppe 11
 327d0fe2e2,leer,leer
 327f151d62,leer,leer
 32b712d474,leer,leer
 32fc3f6ccc,leer,leer
 3330577a44,leer,leer
 33d1d9296f,leer,leer
-33d7b59537,leer,Parkett leer
-343f6c058c,weiss_turm,weiss 11
+33d7b59537,leer,leer
+343f6c058c,weiss_turm,Gruppe 5
 35273ecadc,leer,leer
 35741703e4,leer,leer
-363b99e55f,leer,Parkett leer
+363b99e55f,leer,leer
 36813ff070,leer,leer
-36f3c60326,weiss_koenig,weiss 7
+36f3c60326,weiss_koenig,Gruppe 3
 3736f9c35e,leer,leer
-375c83165c,weiss_springer,weiss 1
-3772fb0149,schwarz_bauer,Parkett schwarz 7
-37b479143f,weiss_koenig,weiss 7
-37f80bc5a1,schwarz_bauer,Parkett schwarz 2
-37f9830045,schwarz_bauer,schwarz 9
-3813c07e91,schwarz_bauer,schwarz 8
-382c1db703,schwarz_bauer,schwarz 9
-3861414c04,schwarz_laeufer,schwarz 12
-3886fbccaf,schwarz_bauer,schwarz 9
+375c83165c,weiss_springer,Gruppe 12
+3772fb0149,schwarz_koenig,Gruppe 9
+37b479143f,weiss_koenig,Gruppe 3
+37f80bc5a1,schwarz_bauer,Gruppe 8
+37f9830045,schwarz_bauer,Gruppe 8
+3813c07e91,schwarz_bauer,Gruppe 11
+382c1db703,schwarz_bauer,Gruppe 8
+3861414c04,schwarz_laeufer,Gruppe 10
+3886fbccaf,schwarz_bauer,Gruppe 8
 38aac8dc9d,leer,leer
-38ae9c099e,schwarz_springer,Parkett schwarz 5
-38d4d18180,schwarz_turm,schwarz 6
+38ae9c099e,schwarz_springer,Gruppe 14
+38d4d18180,schwarz_turm,Gruppe 7
 3908ac8ec5,leer,leer
-391f331f60,schwarz_turm,schwarz 6
-3921cf78b8,weiss_laeufer,weiss 9
+391f331f60,schwarz_turm,Gruppe 7
+3921cf78b8,weiss_laeufer,Gruppe 4
 392791daec,leer,leer
-396ce802f9,schwarz_laeufer,schwarz 13
+396ce802f9,schwarz_laeufer,Gruppe 10
 39a1efb5ae,leer,leer
-3a0c5afeed,weiss_turm,Parkett weiss 3
+3a0c5afeed,weiss_turm,Gruppe 5
 3a0f83a620,leer,leer
-3a583a63de,schwarz_springer,schwarz 3
+3a583a63de,schwarz_springer,Gruppe 14
 3a88a5af4c,leer,leer
 3aa658df67,leer,leer
 3ac8ee4ec9,leer,leer
-3af0c1531d,weiss_dame,weiss 12
-3b37ecc2f8,schwarz_koenig,Parkett schwarz 4
-3ba38b71e4,schwarz_bauer,schwarz 10
+3af0c1531d,weiss_turm,Gruppe 5
+3b37ecc2f8,schwarz_koenig,Gruppe 3
+3ba38b71e4,schwarz_bauer,Gruppe 11
 3bb9f55632,leer,leer
-3bbddb5627,schwarz_springer,Parkett schwarz 1
+3bbddb5627,schwarz_springer,Gruppe 13
 3bc2b5eaaa,leer,leer
-3bd203636d,schwarz_springer,Parkett schwarz 5
-3c193d46d5,weiss_laeufer,weiss 8
+3bd203636d,schwarz_springer,Gruppe 14
+3c193d46d5,weiss_laeufer,Gruppe 4
 3c4c90bf28,leer,leer
-3c5024fb01,schwarz_bauer,schwarz 8
-3c7224e46d,weiss_koenig,weiss 7
-3c82b2fd3d,schwarz_koenig,Parkett schwarz 4
+3c5024fb01,schwarz_koenig,Gruppe 9
+3c7224e46d,weiss_koenig,Gruppe 3
+3c82b2fd3d,schwarz_koenig,Gruppe 3
 3d0edce39b,leer,leer
-3d3cf2ba0d,schwarz_dame,Parkett schwarz 3
-3d5468b342,schwarz_springer,schwarz 2
-3d7ce56c37,weiss_springer,weiss 2
-3d8296d94a,schwarz_turm,schwarz 5
-3d88458373,leer,Parkett leer
+3d3cf2ba0d,schwarz_koenig,Gruppe 3
+3d5468b342,schwarz_springer,Gruppe 14
+3d7ce56c37,weiss_springer,Gruppe 12
+3d8296d94a,schwarz_koenig,Gruppe 3
+3d88458373,leer,leer
 3dae3a9813,leer,leer
-3db177650d,weiss_bauer,weiss 6
+3db177650d,weiss_bauer,Gruppe 2
 3dbab0cd74,leer,leer
-3e193dd1e4,schwarz_dame,schwarz 4
-3e329ae42a,schwarz_turm,schwarz 6
+3e193dd1e4,schwarz_turm,Gruppe 6
+3e329ae42a,schwarz_turm,Gruppe 7
 3e64244515,leer,leer
-3ea8d11496,schwarz_turm,schwarz 6
+3ea8d11496,schwarz_turm,Gruppe 7
 3edf97d644,leer,leer
-3f2120e0a6,weiss_turm,Parkett weiss 4
+3f2120e0a6,weiss_turm,Gruppe 5
 3f424c5b84,leer,leer
-3f538584cc,weiss_bauer,weiss 4
-3f6b1153b3,weiss_laeufer,weiss 8
+3f538584cc,weiss_bauer,Gruppe 2
+3f6b1153b3,weiss_laeufer,Gruppe 4
 3f70d858ea,leer,leer
-3faa4ad415,schwarz_bauer,Parkett schwarz 7
-3fd56c7aab,leer,Parkett leer
+3faa4ad415,schwarz_koenig,Gruppe 9
+3fd56c7aab,leer,leer
 3fdffeb832,leer,leer
-401295621e,weiss_bauer,Parkett weiss 10
-40714dd3bf,schwarz_bauer,schwarz 9
-4084af1c9b,leer,Parkett leer
+401295621e,weiss_bauer,Gruppe 1
+40714dd3bf,schwarz_bauer,Gruppe 8
+4084af1c9b,leer,leer
 40e1ad8bbe,leer,leer
-40fba2b6a8,leer,Parkett leer
-41a79d0b93,weiss_laeufer,weiss 8
+40fba2b6a8,leer,leer
+41a79d0b93,weiss_laeufer,Gruppe 4
 41ea004d4a,leer,leer
 41f540dd37,leer,leer
-4204fe1e74,weiss_bauer,weiss 6
+4204fe1e74,weiss_bauer,Gruppe 2
 42250f805d,leer,leer
-42332014c5,weiss_laeufer,weiss 8
+42332014c5,weiss_laeufer,Gruppe 4
 4245186300,leer,leer
 4268bb05a7,leer,leer
 428f946b4b,leer,leer
-42f7bc808c,weiss_turm,Parkett weiss 3
-437a343f17,schwarz_turm,schwarz 11
+42f7bc808c,weiss_turm,Gruppe 5
+437a343f17,schwarz_turm,Gruppe 7
 43b40addaa,leer,leer
-43de44c607,weiss_springer,Parkett weiss 2
-440df5381d,schwarz_turm,schwarz 6
-4466ed9719,weiss_bauer,Parkett weiss 10
-449e2e4111,weiss_dame,weiss 12
+43de44c607,weiss_springer,Gruppe 12
+440df5381d,schwarz_turm,Gruppe 7
+4466ed9719,weiss_bauer,Gruppe 1
+449e2e4111,weiss_turm,Gruppe 5
 44d81aa189,leer,leer
-44eca38f7d,weiss_laeufer,weiss 9
-44ed92657c,schwarz_turm,schwarz 6
-45313e2591,leer,Parkett leer
+44eca38f7d,weiss_laeufer,Gruppe 4
+44ed92657c,schwarz_turm,Gruppe 7
+45313e2591,leer,leer
 454821167b,leer,leer
 4565dad906,leer,leer
-45728e53d7,schwarz_bauer,schwarz 9
-459290a587,weiss_laeufer,weiss 9
+45728e53d7,schwarz_bauer,Gruppe 8
+459290a587,weiss_laeufer,Gruppe 4
 45a6959976,leer,leer
 45eb9d03e8,leer,leer
-4600b70e22,schwarz_turm,Parkett schwarz 6
+4600b70e22,schwarz_turm,Gruppe 7
 4659e3247d,leer,leer
-46da1dae5d,weiss_bauer,weiss 6
+46da1dae5d,weiss_bauer,Gruppe 2
 471065b5a7,leer,leer
-47214dcc70,leer,Parkett leer
-4798c5c979,leer,Parkett leer
-47f216ca65,leer,Parkett leer
-47f6cfd475,weiss_springer,weiss 1
-4878cb3aed,schwarz_turm,schwarz 11
+47214dcc70,leer,leer
+4798c5c979,leer,leer
+47f216ca65,leer,leer
+47f6cfd475,weiss_springer,Gruppe 12
+4878cb3aed,schwarz_turm,Gruppe 7
 48a954457f,leer,leer
-495392c091,schwarz_bauer,Parkett schwarz 7
+495392c091,schwarz_bauer,Gruppe 11
 4a1e1970fd,leer,leer
 4a1f7fec7d,leer,leer
-4a9c738f32,schwarz_bauer,Parkett schwarz 2
-4a9c8b3083,schwarz_dame,schwarz 4
-4b048e8ce6,schwarz_bauer,Parkett schwarz 7
-4b46c6c5b5,schwarz_springer,schwarz 2
-4b89c44493,schwarz_bauer,schwarz 10
-4bbbfd7a19,leer,Parkett leer
+4a9c738f32,schwarz_bauer,Gruppe 8
+4a9c8b3083,schwarz_turm,Gruppe 6
+4b048e8ce6,schwarz_koenig,Gruppe 9
+4b46c6c5b5,schwarz_springer,Gruppe 14
+4b89c44493,schwarz_bauer,Gruppe 11
+4bbbfd7a19,leer,leer
 4be9a7c78c,leer,leer
-4bf34706fd,schwarz_bauer,schwarz 10
+4bf34706fd,schwarz_bauer,Gruppe 11
 4c5102f859,leer,leer
-4c54023a28,weiss_turm,weiss 11
-4c93aced3e,weiss_dame,Parkett weiss 6
-4ca0cce6dc,schwarz_bauer,schwarz 8
-4cd2c83425,leer,Parkett leer
-4d0a6600e4,leer,Parkett leer
+4c54023a28,weiss_turm,Gruppe 5
+4c93aced3e,weiss_turm,Gruppe 5
+4ca0cce6dc,schwarz_bauer,Gruppe 11
+4cd2c83425,leer,leer
+4d0a6600e4,leer,leer
 4de0841687,leer,leer
-4de2e63503,weiss_laeufer,weiss 9
+4de2e63503,weiss_laeufer,Gruppe 4
 4de6e9dec8,leer,leer
-4df76d2ef3,schwarz_bauer,Parkett schwarz 2
+4df76d2ef3,schwarz_bauer,Gruppe 8
 4e0d16db21,leer,leer
-4e30b7b00a,schwarz_springer,Parkett schwarz 5
-4e4351220f,weiss_bauer,Parkett weiss 10
+4e30b7b00a,schwarz_springer,Gruppe 14
+4e4351220f,weiss_bauer,Gruppe 1
 4e5829bd8b,leer,leer
 4eae4c28be,leer,leer
-4ebf48c597,leer,Parkett leer
-4ed25d968f,schwarz_bauer,schwarz 8
+4ebf48c597,leer,leer
+4ed25d968f,schwarz_bauer,Gruppe 11
 4eeac082b1,leer,leer
 4f1dc65979,leer,leer
 4f9c43c060,leer,leer
 4fecb97f93,leer,leer
-4fff5c2ee9,leer,Parkett leer
-501043e55a,leer,Parkett leer
-50373dc507,weiss_bauer,weiss 3
+4fff5c2ee9,leer,leer
+501043e55a,leer,leer
+50373dc507,weiss_bauer,Gruppe 1
 50403f11a3,leer,leer
 508b24d98b,leer,leer
 509ac53eb1,leer,leer
 50b47d0cb8,leer,leer
 50fa330ebd,leer,leer
-510b12e6ab,leer,Parkett leer
-516f68d87d,weiss_bauer,weiss 4
-5183544fc3,leer,Parkett leer
+510b12e6ab,leer,leer
+516f68d87d,weiss_bauer,Gruppe 2
+5183544fc3,leer,leer
 51cff5f570,leer,leer
 51d1e52e0a,leer,leer
-51ea68d479,schwarz_bauer,schwarz 10
+51ea68d479,schwarz_bauer,Gruppe 11
 51febc2d61,leer,leer
 521b746fa5,leer,leer
 5226a0e69e,leer,leer
 5296749501,leer,leer
-5297cc0ce1,schwarz_turm,schwarz 11
-529d9caa08,schwarz_koenig,schwarz 7
+5297cc0ce1,schwarz_turm,Gruppe 7
+529d9caa08,schwarz_koenig,Gruppe 9
 52b04e7d06,leer,leer
-52d67bf01e,weiss_koenig,weiss 7
-52e4a9ca0c,leer,Parkett leer
+52d67bf01e,weiss_koenig,Gruppe 3
+52e4a9ca0c,leer,leer
 5319ac8731,leer,leer
 534b9f77c3,leer,leer
-53bd7506b6,weiss_bauer,Parkett weiss 9
-53f9eeeedc,weiss_bauer,weiss 5
-53fb525328,weiss_springer,weiss 2
+53bd7506b6,weiss_bauer,Gruppe 2
+53f9eeeedc,weiss_bauer,Gruppe 2
+53fb525328,weiss_springer,Gruppe 12
 54031d544a,leer,leer
-541ddef178,weiss_springer,Parkett weiss 2
+541ddef178,weiss_springer,Gruppe 12
 54555d9b74,leer,leer
 547bf041f5,leer,leer
-54abaad45e,schwarz_laeufer,schwarz 13
-54d2ec3fa5,weiss_bauer,weiss 6
+54abaad45e,schwarz_laeufer,Gruppe 10
+54d2ec3fa5,weiss_bauer,Gruppe 2
 5530f53b8b,leer,leer
-554ba42125,leer,Parkett leer
-5552588ec8,weiss_bauer,weiss 4
-55813c488a,weiss_dame,weiss 12
+554ba42125,leer,leer
+5552588ec8,weiss_bauer,Gruppe 2
+55813c488a,weiss_turm,Gruppe 5
 55a28a2899,leer,leer
 55c29b441b,leer,leer
-5612580dc8,weiss_bauer,Parkett weiss 10
+5612580dc8,weiss_bauer,Gruppe 1
 5632e33160,leer,leer
-5634ebd29c,schwarz_bauer,schwarz 9
-56709b94cc,schwarz_bauer,schwarz 10
+5634ebd29c,schwarz_bauer,Gruppe 8
+56709b94cc,schwarz_bauer,Gruppe 11
 56b49f5c11,leer,leer
 56bd4cfa73,leer,leer
-56d8525135,schwarz_turm,schwarz 6
-577f362b17,schwarz_dame,schwarz 4
-57a7822e17,weiss_bauer,weiss 4
-57fffd4e6d,leer,Parkett leer
-58268b0186,leer,Parkett leer
-582d3b7312,schwarz_koenig,schwarz 7
-5845f88db3,schwarz_bauer,Parkett schwarz 2
-585988989d,weiss_springer,weiss 2
+56d8525135,schwarz_turm,Gruppe 7
+577f362b17,schwarz_turm,Gruppe 6
+57a7822e17,weiss_bauer,Gruppe 2
+57fffd4e6d,leer,leer
+58268b0186,leer,leer
+582d3b7312,schwarz_koenig,Gruppe 9
+5845f88db3,schwarz_bauer,Gruppe 8
+585988989d,weiss_springer,Gruppe 12
 594a715b8e,leer,leer
-594ca9a2d7,schwarz_dame,schwarz 4
-598e6791e1,schwarz_dame,schwarz 4
-59fae5fb85,schwarz_springer,schwarz 3
+594ca9a2d7,schwarz_turm,Gruppe 6
+598e6791e1,schwarz_turm,Gruppe 6
+59fae5fb85,schwarz_springer,Gruppe 14
 5a079c136e,leer,leer
-5a1304fcfa,weiss_laeufer,weiss 8
-5a64e5f7a7,weiss_bauer,weiss 3
-5ab1dbba72,schwarz_bauer,Parkett schwarz 2
-5b183d93f5,schwarz_turm,schwarz 6
-5b4561c811,leer,Parkett leer
+5a1304fcfa,weiss_laeufer,Gruppe 4
+5a64e5f7a7,weiss_bauer,Gruppe 1
+5ab1dbba72,schwarz_bauer,Gruppe 8
+5b183d93f5,schwarz_turm,Gruppe 7
+5b4561c811,leer,leer
 5b5f9a29d3,leer,leer
 5b816365d9,leer,leer
-5b9fd56758,weiss_springer,Parkett weiss 1
-5bedf882c4,schwarz_bauer,schwarz 9
+5b9fd56758,weiss_springer,Gruppe 12
+5bedf882c4,schwarz_bauer,Gruppe 8
 5c154acc43,leer,leer
 5c63875964,leer,leer
 5c6857b24c,leer,leer
-5c7de3eb9d,schwarz_bauer,schwarz 10
-5c9b42985a,schwarz_bauer,schwarz 10
-5cca0648d4,schwarz_springer,schwarz 1
+5c7de3eb9d,schwarz_bauer,Gruppe 11
+5c9b42985a,schwarz_bauer,Gruppe 11
+5cca0648d4,schwarz_springer,Gruppe 14
 5cd0e0b092,leer,leer
-5d3f73212a,schwarz_bauer,schwarz 9
+5d3f73212a,schwarz_bauer,Gruppe 8
 5d63b841b3,leer,leer
-5d935fb976,weiss_laeufer,weiss 8
-5e3dad1d3f,schwarz_springer,schwarz 3
+5d935fb976,weiss_laeufer,Gruppe 4
+5e3dad1d3f,schwarz_springer,Gruppe 14
 5e7a002d10,leer,leer
 5e7f8f0627,leer,leer
 5e8b4c0aa3,leer,leer
-5ede928706,weiss_bauer,weiss 6
-5f1bd27512,weiss_springer,weiss 2
-5f87d32c9f,weiss_bauer,weiss 6
-5fea9be637,schwarz_bauer,schwarz 10
-60354cd624,schwarz_springer,Parkett schwarz 5
+5ede928706,weiss_bauer,Gruppe 2
+5f1bd27512,weiss_springer,Gruppe 12
+5f87d32c9f,weiss_bauer,Gruppe 2
+5fea9be637,schwarz_bauer,Gruppe 11
+60354cd624,schwarz_springer,Gruppe 14
 60605f836e,leer,leer
-60a1d57f8b,leer,Parkett leer
+60a1d57f8b,leer,leer
 60ba286f14,leer,leer
-60ca303f01,schwarz_bauer,schwarz 8
+60ca303f01,schwarz_bauer,Gruppe 11
 61028a4cde,leer,leer
-61a0a3b35f,schwarz_bauer,schwarz 9
-61c7a93272,leer,Parkett leer
+61a0a3b35f,schwarz_bauer,Gruppe 8
+61c7a93272,leer,leer
 61ecf356b7,leer,leer
-61ee745d5f,weiss_bauer,weiss 6
+61ee745d5f,weiss_bauer,Gruppe 2
 62087dce3f,leer,leer
 625898b0ee,leer,leer
-62afb64c96,weiss_turm,weiss 10
+62afb64c96,weiss_turm,Gruppe 5
 62c791e083,leer,leer
 62dedb23b6,leer,leer
 63287f3286,leer,leer
-636fd95670,schwarz_bauer,schwarz 10
+636fd95670,schwarz_bauer,Gruppe 11
 63ab0f519e,leer,leer
-63c007f028,schwarz_springer,schwarz 3
-63c9a3c174,leer,Parkett leer
+63c007f028,schwarz_springer,Gruppe 14
+63c9a3c174,leer,leer
 63e63fd36b,leer,leer
 645f17d7b5,leer,leer
 6485795da9,leer,leer
 6498220fdf,leer,leer
 64d802f303,leer,leer
-64dce95892,schwarz_springer,schwarz 1
-64f896f648,weiss_turm,Parkett weiss 3
+64dce95892,schwarz_springer,Gruppe 14
+64f896f648,weiss_turm,Gruppe 5
 652d45b19b,leer,leer
-65476e3469,schwarz_bauer,schwarz 9
-654c58ddc9,leer,Parkett leer
+65476e3469,schwarz_bauer,Gruppe 8
+654c58ddc9,leer,leer
 655d3f6b0c,leer,leer
 6563d76f26,leer,leer
 658e85e8ee,leer,leer
 66101351ea,leer,leer
-66d9184105,weiss_bauer,Parkett weiss 10
-675966f29c,schwarz_bauer,schwarz 9
-67d79e864b,schwarz_turm,schwarz 5
+66d9184105,weiss_bauer,Gruppe 1
+675966f29c,schwarz_bauer,Gruppe 8
+67d79e864b,schwarz_turm,Gruppe 7
 682a027b3f,leer,leer
 68374a19ab,leer,leer
 6867ece3e5,leer,leer
 68af8d9249,leer,leer
 68cb386c36,leer,leer
-68ebc9fe34,schwarz_bauer,schwarz 9
+68ebc9fe34,schwarz_bauer,Gruppe 8
 693eba0c06,leer,leer
 695910fb3f,leer,leer
 697a1354d0,leer,leer
-6991e235a3,schwarz_bauer,schwarz 10
-69a76910a1,weiss_dame,weiss 12
-69b20eaf31,leer,Parkett leer
+6991e235a3,schwarz_bauer,Gruppe 11
+69a76910a1,weiss_turm,Gruppe 5
+69b20eaf31,leer,leer
 69c3a05bde,leer,leer
 69cb898a04,leer,leer
 69f1ab5ecf,leer,leer
 6a074f8b17,leer,leer
-6a4652475d,leer,Parkett leer
-6a4efe9af8,schwarz_bauer,schwarz 9
+6a4652475d,leer,leer
+6a4efe9af8,schwarz_bauer,Gruppe 8
 6a521fee64,leer,leer
-6a923703c4,schwarz_springer,schwarz 3
-6a980f0fab,weiss_bauer,Parkett weiss 7
-6af3985233,weiss_springer,weiss 1
-6b0df97336,leer,Parkett leer
-6b24ddcf1c,schwarz_bauer,schwarz 10
+6a923703c4,schwarz_springer,Gruppe 14
+6a980f0fab,weiss_bauer,Gruppe 1
+6af3985233,weiss_springer,Gruppe 12
+6b0df97336,leer,leer
+6b24ddcf1c,schwarz_bauer,Gruppe 11
 6b31913aaf,leer,leer
 6b3e4d9969,leer,leer
-6b57e5721b,weiss_bauer,weiss 4
+6b57e5721b,weiss_bauer,Gruppe 2
 6bb4c460ee,leer,leer
 6bf11f9ed1,leer,leer
-6c706efc24,weiss_laeufer,Parkett weiss 5
-6ca244c778,leer,Parkett leer
-6d251ba861,weiss_bauer,weiss 6
-6d30042b54,weiss_dame,weiss 12
-6d48da9ecb,weiss_laeufer,Parkett weiss 5
+6c706efc24,weiss_laeufer,Gruppe 4
+6ca244c778,leer,leer
+6d251ba861,weiss_bauer,Gruppe 2
+6d30042b54,weiss_turm,Gruppe 5
+6d48da9ecb,weiss_laeufer,Gruppe 4
 6d6ccc3a39,leer,leer
-6d720a887d,weiss_bauer,weiss 6
+6d720a887d,weiss_bauer,Gruppe 2
 6d8476eccc,leer,leer
-6dc6285f79,schwarz_bauer,schwarz 8
+6dc6285f79,schwarz_bauer,Gruppe 11
 6e04b08551,leer,leer
-6e4294b42e,schwarz_bauer,schwarz 9
+6e4294b42e,schwarz_bauer,Gruppe 8
 6e47e80f3d,leer,leer
-6e59f811d4,schwarz_bauer,Parkett schwarz 7
-6e85549d6f,weiss_turm,weiss 10
-6ec011a245,schwarz_turm,schwarz 11
-6f45a1f7cc,schwarz_springer,schwarz 2
-6f4773de57,schwarz_laeufer,schwarz 12
+6e59f811d4,schwarz_koenig,Gruppe 9
+6e85549d6f,weiss_turm,Gruppe 5
+6ec011a245,schwarz_springer,Gruppe 14
+6f45a1f7cc,schwarz_springer,Gruppe 14
+6f4773de57,schwarz_laeufer,Gruppe 10
 6f62110531,leer,leer
-6fb897e7b7,weiss_bauer,weiss 6
-6fcad13f18,schwarz_turm,schwarz 11
-700838d620,weiss_dame,Parkett weiss 6
+6fb897e7b7,weiss_bauer,Gruppe 2
+6fcad13f18,schwarz_koenig,Gruppe 9
+700838d620,weiss_turm,Gruppe 5
 700bfb1da1,leer,leer
 70202b5baa,leer,leer
 7025e0a6d5,leer,leer
 703c343cda,leer,leer
-70947bf5fb,weiss_springer,weiss 2
+70947bf5fb,weiss_springer,Gruppe 12
 70d2a1b4f8,leer,leer
 7147f090b7,leer,leer
 7181a357d9,leer,leer
 7181b706ec,leer,leer
-71dbcdb9fd,schwarz_bauer,schwarz 9
-720364eeb7,schwarz_dame,schwarz 4
-729fbd024c,schwarz_turm,schwarz 6
+71dbcdb9fd,schwarz_bauer,Gruppe 8
+720364eeb7,schwarz_turm,Gruppe 6
+729fbd024c,schwarz_turm,Gruppe 7
 72fc3390f3,leer,leer
-731de7f09e,leer,Parkett leer
+731de7f09e,leer,leer
 7336719174,leer,leer
-735fa1a9a7,weiss_koenig,weiss 7
+735fa1a9a7,weiss_koenig,Gruppe 3
 7384cc7f6d,leer,leer
-74239c9f56,weiss_springer,Parkett weiss 2
-7427b28aed,schwarz_springer,schwarz 3
-7432727a4f,schwarz_turm,schwarz 6
+74239c9f56,weiss_springer,Gruppe 12
+7427b28aed,schwarz_springer,Gruppe 14
+7432727a4f,schwarz_turm,Gruppe 7
 743cacf427,leer,leer
 7442229876,leer,leer
-74943661e4,weiss_turm,weiss 10
-74ba947fb2,schwarz_bauer,schwarz 8
-74ced95ce5,weiss_bauer,weiss 6
-7523bdecca,weiss_laeufer,weiss 8
+74943661e4,weiss_turm,Gruppe 5
+74ba947fb2,schwarz_bauer,Gruppe 11
+74ced95ce5,weiss_bauer,Gruppe 2
+7523bdecca,weiss_laeufer,Gruppe 4
 753a72560d,leer,leer
-7587ede14c,schwarz_bauer,schwarz 10
+7587ede14c,schwarz_bauer,Gruppe 11
 75b254f50c,leer,leer
 75b64ac878,leer,leer
-75b9013eab,schwarz_bauer,schwarz 9
+75b9013eab,schwarz_bauer,Gruppe 8
 762a018a80,leer,leer
-7645fa6417,schwarz_bauer,schwarz 10
-7661a9a11c,schwarz_bauer,Parkett schwarz 2
-769b518fdc,schwarz_dame,schwarz 4
-769d7c9337,leer,Parkett leer
+7645fa6417,schwarz_bauer,Gruppe 11
+7661a9a11c,schwarz_bauer,Gruppe 8
+769b518fdc,schwarz_turm,Gruppe 6
+769d7c9337,leer,leer
 774edcafc8,leer,leer
-77a7c4f277,schwarz_springer,schwarz 1
-77cb333565,schwarz_turm,Parkett schwarz 6
-77ebef7bda,weiss_turm,weiss 11
-77f2e84db0,leer,Parkett leer
-78a73fc0af,weiss_bauer,weiss 3
-790bda0178,schwarz_dame,Parkett schwarz 3
-792d607321,schwarz_turm,schwarz 5
-79842488b6,schwarz_bauer,schwarz 10
-79e71d3e67,schwarz_dame,Parkett schwarz 3
-79eb597877,schwarz_turm,schwarz 11
-7a0f0ebcd5,weiss_bauer,weiss 4
-7a71dc45de,schwarz_bauer,schwarz 8
-7a778ac5a3,schwarz_bauer,schwarz 9
-7a976d4a0c,weiss_bauer,weiss 6
-7af3123341,weiss_bauer,weiss 3
+77a7c4f277,schwarz_springer,Gruppe 14
+77cb333565,schwarz_springer,Gruppe 14
+77ebef7bda,weiss_turm,Gruppe 5
+77f2e84db0,leer,leer
+78a73fc0af,weiss_bauer,Gruppe 1
+790bda0178,schwarz_koenig,Gruppe 3
+792d607321,schwarz_turm,Gruppe 7
+79842488b6,schwarz_bauer,Gruppe 11
+79e71d3e67,schwarz_turm,Gruppe 7
+79eb597877,schwarz_turm,Gruppe 7
+7a0f0ebcd5,weiss_bauer,Gruppe 2
+7a71dc45de,schwarz_bauer,Gruppe 11
+7a778ac5a3,schwarz_bauer,Gruppe 8
+7a976d4a0c,weiss_bauer,Gruppe 2
+7af3123341,weiss_bauer,Gruppe 1
 7afc98ad01,leer,leer
 7afd87713f,leer,leer
-7b39bb5939,schwarz_turm,schwarz 6
+7b39bb5939,schwarz_turm,Gruppe 7
 7bad3a837a,leer,leer
-7bcab427d1,schwarz_springer,schwarz 1
+7bcab427d1,schwarz_springer,Gruppe 14
 7be27fb739,leer,leer
-7c05f81e8b,leer,Parkett leer
+7c05f81e8b,leer,leer
 7c2a5fc5ed,leer,leer
 7c31152838,leer,leer
-7c43ecc001,schwarz_springer,schwarz 1
+7c43ecc001,schwarz_springer,Gruppe 14
 7c8098a3ae,leer,leer
 7cb01f8f28,leer,leer
 7cf2f70b87,leer,leer
 7d17e49fd4,leer,leer
-7d81053b8c,weiss_bauer,weiss 4
-7d871fcfbd,schwarz_bauer,schwarz 10
-7d92d08613,schwarz_bauer,schwarz 10
+7d81053b8c,weiss_bauer,Gruppe 2
+7d871fcfbd,schwarz_bauer,Gruppe 11
+7d92d08613,schwarz_bauer,Gruppe 11
 7dc55905cb,leer,leer
-7de588584c,schwarz_turm,schwarz 11
-7e04ae3dbb,leer,Parkett leer
+7de588584c,schwarz_springer,Gruppe 14
+7e04ae3dbb,leer,leer
 7e0796f685,leer,leer
-7e6689be1e,leer,Parkett leer
-7ea982c5d3,schwarz_turm,schwarz 6
+7e6689be1e,leer,leer
+7ea982c5d3,schwarz_turm,Gruppe 7
 7f0be93b8e,leer,leer
-7f2c0179f2,leer,Parkett leer
+7f2c0179f2,leer,leer
 7f2d433b33,leer,leer
-7f3e116e20,schwarz_bauer,schwarz 10
+7f3e116e20,schwarz_bauer,Gruppe 11
 7f5b7cebd4,leer,leer
 7f843dcc30,leer,leer
-7fae87cf65,schwarz_springer,schwarz 2
+7fae87cf65,schwarz_springer,Gruppe 14
 7fc0e6d544,leer,leer
-80740d93bb,schwarz_laeufer,schwarz 13
-808c38fa12,weiss_bauer,weiss 6
+80740d93bb,schwarz_laeufer,Gruppe 10
+808c38fa12,weiss_bauer,Gruppe 2
 81059d0e54,leer,leer
 811a0c386d,leer,leer
-816b138e43,schwarz_bauer,schwarz 9
-817c53ff0a,leer,Parkett leer
-81c61e5184,leer,Parkett leer
+816b138e43,schwarz_bauer,Gruppe 8
+817c53ff0a,leer,leer
+81c61e5184,leer,leer
 81cf1df1e8,leer,leer
-825405e00f,schwarz_laeufer,schwarz 12
-8271ba913d,weiss_turm,weiss 11
-828b1d7c1f,weiss_springer,weiss 1
+825405e00f,schwarz_laeufer,Gruppe 10
+8271ba913d,weiss_turm,Gruppe 5
+828b1d7c1f,weiss_springer,Gruppe 12
 82c9b0dc8f,leer,leer
-82e8fb53ef,schwarz_springer,schwarz 1
-8302014b92,schwarz_turm,schwarz 5
-833b177a4a,schwarz_bauer,Parkett schwarz 7
-834c21ec80,weiss_bauer,weiss 3
-835700ca0a,leer,Parkett leer
-836d47a7c3,schwarz_turm,schwarz 5
+82e8fb53ef,schwarz_springer,Gruppe 14
+8302014b92,schwarz_turm,Gruppe 7
+833b177a4a,schwarz_bauer,Gruppe 11
+834c21ec80,weiss_bauer,Gruppe 1
+835700ca0a,leer,leer
+836d47a7c3,schwarz_turm,Gruppe 7
 837e178851,leer,leer
-8391697ee3,schwarz_turm,schwarz 5
+8391697ee3,schwarz_koenig,Gruppe 3
 8397ff8e9b,leer,leer
 83add3d1d2,leer,leer
 8461d0b2d4,leer,leer
-848bc517d0,schwarz_bauer,schwarz 10
+848bc517d0,schwarz_bauer,Gruppe 11
 84a2337724,leer,leer
 8549ccfe26,leer,leer
-857e22b470,leer,Parkett leer
+857e22b470,leer,leer
 858e12e98b,leer,leer
-8591e129fc,weiss_bauer,weiss 5
+8591e129fc,weiss_bauer,Gruppe 2
 85f4e57822,leer,leer
-861fe5aa16,weiss_turm,weiss 10
-866e185033,weiss_turm,weiss 11
-8718f811e8,weiss_turm,weiss 11
-873f3b738e,weiss_bauer,weiss 6
+861fe5aa16,weiss_turm,Gruppe 5
+866e185033,weiss_turm,Gruppe 5
+8718f811e8,weiss_turm,Gruppe 5
+873f3b738e,weiss_bauer,Gruppe 2
 876fce03b4,leer,leer
 87c0f49ec2,leer,leer
-87dcb81074,weiss_bauer,weiss 6
-87fd2b250a,schwarz_dame,schwarz 4
-88162a45cc,weiss_turm,weiss 11
+87dcb81074,weiss_bauer,Gruppe 2
+87fd2b250a,schwarz_turm,Gruppe 6
+88162a45cc,weiss_turm,Gruppe 5
 8888634bf8,leer,leer
-892aca895c,weiss_bauer,weiss 6
-894164c778,schwarz_springer,schwarz 1
-89dc0b6d94,leer,Parkett leer
+892aca895c,weiss_bauer,Gruppe 2
+894164c778,schwarz_springer,Gruppe 14
+89dc0b6d94,leer,leer
 8a095b29dc,leer,leer
-8a0b8d58ca,schwarz_bauer,schwarz 8
+8a0b8d58ca,schwarz_koenig,Gruppe 9
 8a47673b8e,leer,leer
 8a80a51fc7,leer,leer
-8a8e4fa2ea,schwarz_dame,schwarz 4
-8ae12b48a1,weiss_dame,weiss 12
-8b74697d8b,weiss_koenig,weiss 7
-8b9773fd6e,weiss_bauer,weiss 3
+8a8e4fa2ea,schwarz_turm,Gruppe 6
+8ae12b48a1,weiss_turm,Gruppe 5
+8b74697d8b,weiss_koenig,Gruppe 3
+8b9773fd6e,weiss_bauer,Gruppe 1
 8ba5622599,leer,leer
-8bc9639126,schwarz_springer,schwarz 2
-8bfe571ac2,weiss_bauer,weiss 5
+8bc9639126,schwarz_springer,Gruppe 14
+8bfe571ac2,weiss_bauer,Gruppe 2
 8c0cf1aa10,leer,leer
-8c2b69a525,weiss_laeufer,weiss 8
+8c2b69a525,weiss_laeufer,Gruppe 4
 8c7f942ab9,leer,leer
-8d1426f6d5,weiss_bauer,weiss 5
-8d5b4c4105,weiss_springer,weiss 2
+8d1426f6d5,weiss_bauer,Gruppe 2
+8d5b4c4105,weiss_springer,Gruppe 12
 8d6eea7915,leer,leer
 8d8110ac15,leer,leer
-8da3ea637b,weiss_springer,weiss 2
+8da3ea637b,weiss_springer,Gruppe 12
 8dca019eee,leer,leer
 8e384c7dba,leer,leer
 8e7b31d80e,leer,leer
 8ecce4d86f,leer,leer
-8ef6922cf8,weiss_laeufer,weiss 8
+8ef6922cf8,weiss_laeufer,Gruppe 4
 8f020b4edf,leer,leer
 8f5a61a596,leer,leer
-8f71d54680,schwarz_bauer,schwarz 9
-8f92b6bc7a,schwarz_koenig,schwarz 7
-8fccb30b5c,schwarz_laeufer,schwarz 13
+8f71d54680,schwarz_bauer,Gruppe 8
+8f92b6bc7a,schwarz_koenig,Gruppe 9
+8fccb30b5c,schwarz_laeufer,Gruppe 10
 8fe4684523,leer,leer
 8ff1957392,leer,leer
-900b354d28,weiss_laeufer,weiss 8
-9023cc7cd7,schwarz_laeufer,schwarz 12
-90a0c7a1e5,schwarz_bauer,Parkett schwarz 7
-90cce64899,weiss_turm,Parkett weiss 4
-90e77d75b2,leer,Parkett leer
-90f6b487fd,weiss_bauer,Parkett weiss 9
+900b354d28,weiss_laeufer,Gruppe 4
+9023cc7cd7,schwarz_laeufer,Gruppe 10
+90a0c7a1e5,schwarz_bauer,Gruppe 11
+90cce64899,weiss_turm,Gruppe 5
+90e77d75b2,leer,leer
+90f6b487fd,weiss_bauer,Gruppe 2
 910e9c5a2e,leer,leer
-9147905076,weiss_turm,weiss 11
-914fdcdc78,weiss_bauer,weiss 5
+9147905076,weiss_turm,Gruppe 5
+914fdcdc78,weiss_bauer,Gruppe 2
 9269420032,leer,leer
-93db3a3fed,schwarz_springer,schwarz 3
+93db3a3fed,schwarz_springer,Gruppe 14
 93eb972ab0,leer,leer
-945ac6fbe7,schwarz_turm,schwarz 6
+945ac6fbe7,schwarz_turm,Gruppe 7
 94a97a86fb,leer,leer
-94e2b88111,weiss_bauer,Parkett weiss 10
-94f91ec7de,schwarz_laeufer,schwarz 13
-9513de57b0,schwarz_bauer,schwarz 8
-9522ec3684,weiss_bauer,weiss 3
+94e2b88111,weiss_bauer,Gruppe 1
+94f91ec7de,schwarz_laeufer,Gruppe 10
+9513de57b0,schwarz_bauer,Gruppe 11
+9522ec3684,weiss_bauer,Gruppe 1
 9528db7400,leer,leer
 95400a8e05,leer,leer
 95572f87bd,leer,leer
-95a05ec0d0,weiss_bauer,weiss 6
+95a05ec0d0,weiss_bauer,Gruppe 2
 95a6bc687e,leer,leer
-95d8e70c35,schwarz_bauer,schwarz 9
-95f12177de,weiss_springer,Parkett weiss 2
-961d9e7447,schwarz_bauer,schwarz 9
-96b5757195,leer,Parkett leer
-971e475813,leer,Parkett leer
+95d8e70c35,schwarz_bauer,Gruppe 8
+95f12177de,weiss_springer,Gruppe 12
+961d9e7447,schwarz_bauer,Gruppe 8
+96b5757195,leer,leer
+971e475813,leer,leer
 978911c0e3,leer,leer
 97dcc574d9,leer,leer
-99161a2c29,schwarz_springer,schwarz 2
-993518bc21,leer,Parkett leer
-995f501fe1,schwarz_turm,schwarz 5
-997417dc6a,weiss_koenig,weiss 7
-99838e336f,schwarz_turm,schwarz 6
-99df1033cd,schwarz_bauer,schwarz 8
+99161a2c29,schwarz_springer,Gruppe 14
+993518bc21,leer,leer
+995f501fe1,schwarz_turm,Gruppe 7
+997417dc6a,weiss_koenig,Gruppe 3
+99838e336f,schwarz_turm,Gruppe 7
+99df1033cd,schwarz_bauer,Gruppe 11
 99eeceeb4c,leer,leer
 9a339b3ea7,leer,leer
-9ad0c34668,weiss_bauer,Parkett weiss 10
-9b2ac793ff,schwarz_bauer,schwarz 10
-9bce9e1459,weiss_bauer,Parkett weiss 7
-9bf52ae5c7,schwarz_bauer,schwarz 9
-9bfd33676c,schwarz_bauer,schwarz 9
-9c3ad49e88,weiss_bauer,Parkett weiss 9
-9c3b53c328,schwarz_bauer,schwarz 9
-9c46a8c1a3,schwarz_bauer,schwarz 9
-9c4abec9cb,schwarz_springer,schwarz 2
-9c6edf20ee,schwarz_bauer,schwarz 9
-9ccd1c1a95,weiss_turm,Parkett weiss 3
-9cd8cb58e3,schwarz_bauer,schwarz 8
-9d4e529d21,leer,Parkett leer
-9d6d924059,leer,Parkett leer
-9d85e29b6b,weiss_bauer,weiss 6
+9ad0c34668,weiss_bauer,Gruppe 1
+9b2ac793ff,schwarz_bauer,Gruppe 11
+9bce9e1459,weiss_bauer,Gruppe 1
+9bf52ae5c7,schwarz_bauer,Gruppe 8
+9bfd33676c,schwarz_bauer,Gruppe 8
+9c3ad49e88,weiss_bauer,Gruppe 2
+9c3b53c328,schwarz_bauer,Gruppe 8
+9c46a8c1a3,schwarz_bauer,Gruppe 8
+9c4abec9cb,schwarz_springer,Gruppe 14
+9c6edf20ee,schwarz_bauer,Gruppe 8
+9ccd1c1a95,weiss_turm,Gruppe 5
+9cd8cb58e3,schwarz_bauer,Gruppe 11
+9d4e529d21,leer,leer
+9d6d924059,leer,leer
+9d85e29b6b,weiss_bauer,Gruppe 2
 9e1c85d4f3,leer,leer
 9e63970bc9,leer,leer
-9e873defbe,weiss_bauer,Parkett weiss 9
-9eab8d7cb6,leer,Parkett leer
+9e873defbe,weiss_bauer,Gruppe 2
+9eab8d7cb6,leer,leer
 9ec3de3cf6,leer,leer
 9ee95eda0c,leer,leer
-9f2769e24c,schwarz_bauer,schwarz 8
-9f2fff5895,weiss_turm,weiss 11
-9f44401c00,leer,Parkett leer
-9f4851d2c4,schwarz_turm,schwarz 5
+9f2769e24c,schwarz_bauer,Gruppe 11
+9f2fff5895,weiss_turm,Gruppe 5
+9f44401c00,leer,leer
+9f4851d2c4,schwarz_turm,Gruppe 7
 9f56cc3fb0,leer,leer
 9f6fbb5da3,leer,leer
 9f82c42b58,leer,leer
 a01a5c6ca4,leer,leer
 a06c8d7515,leer,leer
-a07d8e7a4d,schwarz_springer,Parkett schwarz 5
+a07d8e7a4d,schwarz_springer,Gruppe 14
 a0c8d02952,leer,leer
-a0ed7fa47a,leer,Parkett leer
-a0fa96401c,leer,Parkett leer
+a0ed7fa47a,leer,leer
+a0fa96401c,leer,leer
 a12b2a5e5f,leer,leer
-a16cad8a58,schwarz_bauer,schwarz 9
-a19fc69476,schwarz_turm,schwarz 6
-a1c574d864,schwarz_turm,Parkett schwarz 6
-a1ef49cb51,weiss_bauer,weiss 6
+a16cad8a58,schwarz_bauer,Gruppe 8
+a19fc69476,schwarz_turm,Gruppe 7
+a1c574d864,schwarz_turm,Gruppe 7
+a1ef49cb51,weiss_bauer,Gruppe 2
 a2077dab20,leer,leer
-a218b678e2,schwarz_bauer,schwarz 10
+a218b678e2,schwarz_bauer,Gruppe 11
 a220d4c62c,leer,leer
-a22b771481,weiss_laeufer,weiss 9
-a2333b84a1,schwarz_bauer,Parkett schwarz 2
-a25273d89a,schwarz_bauer,schwarz 8
-a2759c0d5a,weiss_bauer,Parkett weiss 10
-a284d0baa6,weiss_bauer,weiss 4
+a22b771481,weiss_laeufer,Gruppe 4
+a2333b84a1,schwarz_bauer,Gruppe 8
+a25273d89a,schwarz_bauer,Gruppe 11
+a2759c0d5a,weiss_bauer,Gruppe 1
+a284d0baa6,weiss_bauer,Gruppe 2
 a29033a7db,leer,leer
 a2dd6313f0,leer,leer
 a39c89ae61,leer,leer
-a3d7e827df,leer,Parkett leer
-a3f39cde93,weiss_bauer,weiss 5
+a3d7e827df,leer,leer
+a3f39cde93,weiss_bauer,Gruppe 2
 a3f56ba88d,leer,leer
-a41eee34f3,weiss_bauer,weiss 3
+a41eee34f3,weiss_bauer,Gruppe 1
 a420624767,leer,leer
 a4338ba4d6,leer,leer
-a43ece0fd8,weiss_koenig,weiss 7
-a4c00d9cb0,schwarz_bauer,Parkett schwarz 2
-a4e37f3390,schwarz_bauer,Parkett schwarz 2
+a43ece0fd8,weiss_koenig,Gruppe 3
+a4c00d9cb0,schwarz_bauer,Gruppe 8
+a4e37f3390,schwarz_bauer,Gruppe 11
 a507d2c7a7,leer,leer
-a51c298138,weiss_bauer,weiss 6
-a5515d46b3,schwarz_bauer,schwarz 9
+a51c298138,weiss_bauer,Gruppe 2
+a5515d46b3,schwarz_bauer,Gruppe 8
 a587f1e2e4,leer,leer
-a59505c9d0,schwarz_bauer,schwarz 8
-a5a9add024,leer,Parkett leer
-a5c5b3ef71,weiss_bauer,Parkett weiss 9
-a65f5f2303,schwarz_dame,schwarz 4
-a6a0e20f66,schwarz_bauer,schwarz 9
-a6a69ee4a2,weiss_bauer,weiss 6
-a6ef2394b5,schwarz_springer,schwarz 3
+a59505c9d0,schwarz_bauer,Gruppe 11
+a5a9add024,leer,leer
+a5c5b3ef71,weiss_bauer,Gruppe 2
+a65f5f2303,schwarz_turm,Gruppe 6
+a6a0e20f66,schwarz_bauer,Gruppe 8
+a6a69ee4a2,weiss_bauer,Gruppe 2
+a6ef2394b5,schwarz_springer,Gruppe 14
 a6f192b35b,leer,leer
-a704bb7c5e,weiss_turm,weiss 11
+a704bb7c5e,weiss_turm,Gruppe 5
 a7539bd027,leer,leer
 a760907901,leer,leer
 a7a3543b81,leer,leer
 a89b155cc3,leer,leer
-a8ee94687a,schwarz_koenig,schwarz 7
+a8ee94687a,schwarz_koenig,Gruppe 9
 a953e69638,leer,leer
-a964af32fc,schwarz_bauer,schwarz 9
+a964af32fc,schwarz_bauer,Gruppe 8
 a968309dfe,leer,leer
-a999c2dee6,schwarz_springer,schwarz 3
+a999c2dee6,schwarz_springer,Gruppe 14
 a9a5e390a8,leer,leer
 a9a9eeadb6,leer,leer
-a9b1965a8e,leer,Parkett leer
-aa11ca47ce,schwarz_turm,Parkett schwarz 6
+a9b1965a8e,leer,leer
+aa11ca47ce,schwarz_turm,Gruppe 7
 aa81f41dc0,leer,leer
-aa9d54a3e8,schwarz_springer,schwarz 1
-ab05657c5b,schwarz_koenig,schwarz 7
-ab14b7b30e,weiss_laeufer,Parkett weiss 5
-ab3325b78b,weiss_bauer,weiss 6
-ab46311284,weiss_laeufer,weiss 9
-ab818ce48d,weiss_turm,Parkett weiss 4
-ab88d0dcef,weiss_springer,weiss 1
-abef7001d8,leer,Parkett leer
-ac30e4a4ef,schwarz_turm,schwarz 6
-acc7b4fab8,weiss_koenig,weiss 7
+aa9d54a3e8,schwarz_springer,Gruppe 14
+ab05657c5b,schwarz_koenig,Gruppe 9
+ab14b7b30e,weiss_laeufer,Gruppe 4
+ab3325b78b,weiss_bauer,Gruppe 2
+ab46311284,weiss_laeufer,Gruppe 4
+ab818ce48d,weiss_turm,Gruppe 5
+ab88d0dcef,weiss_springer,Gruppe 12
+abef7001d8,leer,leer
+ac30e4a4ef,schwarz_turm,Gruppe 7
+acc7b4fab8,weiss_koenig,Gruppe 3
 acca7c8620,leer,leer
 acfc4524c8,leer,leer
-ad094f6eec,schwarz_springer,schwarz 1
-ad6ebb4a19,weiss_dame,Parkett weiss 6
-adcca15c3b,schwarz_bauer,schwarz 10
-adf7a7e200,weiss_bauer,weiss 6
-ae147f6217,schwarz_springer,schwarz 3
-ae815a7bc2,schwarz_bauer,schwarz 8
-aeba82b77d,weiss_laeufer,weiss 8
+ad094f6eec,schwarz_springer,Gruppe 14
+ad6ebb4a19,weiss_laeufer,Gruppe 4
+adcca15c3b,schwarz_bauer,Gruppe 11
+adf7a7e200,weiss_bauer,Gruppe 2
+ae147f6217,schwarz_springer,Gruppe 14
+ae815a7bc2,schwarz_koenig,Gruppe 9
+aeba82b77d,weiss_laeufer,Gruppe 4
 aec82e8617,leer,leer
 aed93eee32,leer,leer
-af30791fd5,leer,Parkett leer
-af3661fa7c,weiss_turm,weiss 11
-af64f21dc2,leer,Parkett leer
-af83e6070d,schwarz_laeufer,schwarz 12
-afaf05dafb,weiss_springer,weiss 2
+af30791fd5,leer,leer
+af3661fa7c,weiss_turm,Gruppe 5
+af64f21dc2,leer,leer
+af83e6070d,schwarz_laeufer,Gruppe 10
+afaf05dafb,weiss_springer,Gruppe 12
 afb6a9388b,leer,leer
-b00818a334,weiss_springer,weiss 2
+b00818a334,weiss_springer,Gruppe 12
 b037dfd4ea,leer,leer
 b05b6fbd5c,leer,leer
-b06c4bf5f6,schwarz_turm,schwarz 6
+b06c4bf5f6,schwarz_turm,Gruppe 7
 b075aecb29,leer,leer
-b09e416820,schwarz_bauer,schwarz 10
+b09e416820,schwarz_bauer,Gruppe 11
 b0c81b9389,leer,leer
 b0e1b393eb,leer,leer
-b0e3ce61bc,schwarz_bauer,Parkett schwarz 7
+b0e3ce61bc,schwarz_koenig,Gruppe 3
 b10887a472,leer,leer
-b1396d0b67,weiss_laeufer,weiss 9
-b1b3294d54,schwarz_dame,schwarz 4
-b1ca928f55,weiss_koenig,weiss 7
-b1cedeb302,weiss_turm,weiss 11
-b2001dcf47,schwarz_turm,schwarz 6
+b1396d0b67,weiss_laeufer,Gruppe 4
+b1b3294d54,schwarz_turm,Gruppe 6
+b1ca928f55,weiss_koenig,Gruppe 3
+b1cedeb302,weiss_turm,Gruppe 5
+b2001dcf47,schwarz_turm,Gruppe 7
 b2cfaa33e0,leer,leer
-b2dc8a222d,schwarz_bauer,schwarz 8
-b2ea1d06c3,schwarz_laeufer,schwarz 12
+b2dc8a222d,schwarz_koenig,Gruppe 9
+b2ea1d06c3,schwarz_laeufer,Gruppe 10
 b30a581c0f,leer,leer
-b37cac8152,weiss_turm,weiss 11
+b37cac8152,weiss_turm,Gruppe 5
 b385575dd8,leer,leer
 b38afda33f,leer,leer
 b3a0a5e282,leer,leer
-b3c391e536,weiss_bauer,weiss 3
-b3e3327bb6,weiss_koenig,weiss 7
+b3c391e536,weiss_bauer,Gruppe 1
+b3e3327bb6,weiss_koenig,Gruppe 3
 b435a4ebcd,leer,leer
-b43da30de6,schwarz_turm,schwarz 5
-b4491a3ce3,schwarz_springer,schwarz 3
+b43da30de6,schwarz_turm,Gruppe 7
+b4491a3ce3,schwarz_springer,Gruppe 14
 b472b0a507,leer,leer
-b479a167ac,weiss_bauer,weiss 6
-b4f97431b1,schwarz_bauer,Parkett schwarz 2
+b479a167ac,weiss_bauer,Gruppe 2
+b4f97431b1,schwarz_bauer,Gruppe 8
 b535dd71e5,leer,leer
-b54a4436bb,schwarz_bauer,schwarz 10
-b5540c5da7,schwarz_dame,Parkett schwarz 3
-b57163051e,weiss_bauer,weiss 3
-b5a11fb5e2,leer,Parkett leer
-b5e14151c1,schwarz_bauer,schwarz 10
-b5f65a1971,schwarz_dame,schwarz 4
-b5f91d772d,schwarz_bauer,schwarz 10
-b6e61ef735,schwarz_bauer,schwarz 8
+b54a4436bb,schwarz_bauer,Gruppe 11
+b5540c5da7,schwarz_turm,Gruppe 7
+b57163051e,weiss_bauer,Gruppe 1
+b5a11fb5e2,leer,leer
+b5e14151c1,schwarz_bauer,Gruppe 11
+b5f65a1971,schwarz_turm,Gruppe 6
+b5f91d772d,schwarz_bauer,Gruppe 11
+b6e61ef735,schwarz_bauer,Gruppe 11
 b6e81886b3,leer,leer
-b6eec02b5b,weiss_bauer,weiss 3
-b6f20361c9,schwarz_bauer,schwarz 8
-b71dda1eeb,schwarz_bauer,schwarz 10
-b75162ca1b,leer,Parkett leer
-b7893f0007,leer,Parkett leer
-b7c7e0b7c9,schwarz_bauer,schwarz 9
-b80c056089,leer,Parkett leer
-b80c9d7511,schwarz_bauer,schwarz 8
+b6eec02b5b,weiss_bauer,Gruppe 1
+b6f20361c9,schwarz_koenig,Gruppe 9
+b71dda1eeb,schwarz_bauer,Gruppe 11
+b75162ca1b,leer,leer
+b7893f0007,leer,leer
+b7c7e0b7c9,schwarz_bauer,Gruppe 8
+b80c056089,leer,leer
+b80c9d7511,schwarz_bauer,Gruppe 11
 b83a7cca22,leer,leer
 b848ad3bec,leer,leer
-b8b18d11be,schwarz_bauer,schwarz 8
+b8b18d11be,schwarz_bauer,Gruppe 11
 b8b75fbab4,leer,leer
 b8cdd66c88,leer,leer
-b92f1ba97f,weiss_koenig,weiss 7
-b9624ea5b8,leer,Parkett leer
-b988011a2a,schwarz_turm,Parkett schwarz 6
+b92f1ba97f,weiss_koenig,Gruppe 3
+b9624ea5b8,leer,leer
+b988011a2a,schwarz_turm,Gruppe 6
 ba11abf9ce,leer,leer
-ba229a765e,weiss_bauer,weiss 6
+ba229a765e,weiss_bauer,Gruppe 2
 ba39633182,leer,leer
-ba43ecc517,schwarz_bauer,schwarz 8
+ba43ecc517,schwarz_koenig,Gruppe 9
 ba4f2c6e95,leer,leer
-ba4f813705,weiss_bauer,weiss 3
-ba6a4934ce,weiss_turm,weiss 11
-bad7af447e,leer,Parkett leer
+ba4f813705,weiss_bauer,Gruppe 1
+ba6a4934ce,weiss_turm,Gruppe 5
+bad7af447e,leer,leer
 bad9428ba8,leer,leer
 bb3069ff3f,leer,leer
-bb6dd9ad15,schwarz_springer,schwarz 1
+bb6dd9ad15,schwarz_springer,Gruppe 14
 bb797407d3,leer,leer
-bba7668b3b,leer,Parkett leer
-bc1c3bc386,schwarz_bauer,schwarz 10
+bba7668b3b,leer,leer
+bc1c3bc386,schwarz_bauer,Gruppe 11
 bc21af2695,leer,leer
-bc2b406ece,leer,Parkett leer
-bc7e64ca76,schwarz_bauer,schwarz 8
-bc9bf12425,weiss_springer,weiss 1
-bc9c886a6a,schwarz_laeufer,schwarz 13
-bcb7ad1eee,schwarz_turm,schwarz 6
-bcbd27209d,weiss_springer,weiss 2
+bc2b406ece,leer,leer
+bc7e64ca76,schwarz_bauer,Gruppe 11
+bc9bf12425,weiss_springer,Gruppe 12
+bc9c886a6a,schwarz_laeufer,Gruppe 10
+bcb7ad1eee,schwarz_turm,Gruppe 7
+bcbd27209d,weiss_springer,Gruppe 12
 bd323a3370,leer,leer
 bd411842c5,leer,leer
 bd6902602b,leer,leer
-bd9b54b81b,weiss_bauer,Parkett weiss 9
+bd9b54b81b,weiss_bauer,Gruppe 2
 bd9d4a207f,leer,leer
-bdbe34ce1b,schwarz_turm,schwarz 6
-be0c5133fb,schwarz_turm,schwarz 6
+bdbe34ce1b,schwarz_turm,Gruppe 7
+be0c5133fb,schwarz_turm,Gruppe 7
 be1c7f1bb2,leer,leer
 be46ee301a,leer,leer
 be74c0f152,leer,leer
-be9af455b1,schwarz_bauer,Parkett schwarz 2
-beb0803fa6,schwarz_bauer,schwarz 8
-beb16fcd0a,weiss_dame,weiss 12
-bec01d2005,schwarz_bauer,schwarz 9
-bedb7beb18,schwarz_koenig,schwarz 7
-bedfdb7ae0,leer,Parkett leer
-bf1e30ded7,weiss_koenig,weiss 7
-bf37ea697c,leer,Parkett leer
-bff94abd5a,schwarz_bauer,schwarz 9
-c02e78fff1,weiss_laeufer,Parkett weiss 5
-c03e97ce09,leer,Parkett leer
-c043c38871,weiss_bauer,weiss 6
-c048349d9b,schwarz_turm,schwarz 6
-c04c0cb322,weiss_bauer,weiss 5
-c0f20e19f7,weiss_laeufer,weiss 8
-c16d4f6374,schwarz_bauer,schwarz 8
-c1a3b4578a,weiss_bauer,Parkett weiss 10
-c1c6e9adf8,leer,Parkett leer
-c1e52be2e8,schwarz_springer,schwarz 1
+be9af455b1,schwarz_laeufer,Gruppe 10
+beb0803fa6,schwarz_koenig,Gruppe 9
+beb16fcd0a,weiss_turm,Gruppe 5
+bec01d2005,schwarz_bauer,Gruppe 8
+bedb7beb18,schwarz_koenig,Gruppe 9
+bedfdb7ae0,leer,leer
+bf1e30ded7,weiss_koenig,Gruppe 3
+bf37ea697c,leer,leer
+bff94abd5a,schwarz_bauer,Gruppe 8
+c02e78fff1,weiss_laeufer,Gruppe 4
+c03e97ce09,leer,leer
+c043c38871,weiss_bauer,Gruppe 2
+c048349d9b,schwarz_turm,Gruppe 7
+c04c0cb322,weiss_bauer,Gruppe 2
+c0f20e19f7,weiss_laeufer,Gruppe 4
+c16d4f6374,schwarz_koenig,Gruppe 9
+c1a3b4578a,weiss_bauer,Gruppe 1
+c1c6e9adf8,leer,leer
+c1e52be2e8,schwarz_springer,Gruppe 14
 c1f8a0ef26,leer,leer
 c2366d5570,leer,leer
 c242e5d774,leer,leer
-c262f0f3fd,schwarz_bauer,schwarz 10
+c262f0f3fd,schwarz_bauer,Gruppe 11
 c2834bb928,leer,leer
 c283a2d7a5,leer,leer
-c286aca9b8,weiss_bauer,weiss 4
-c292a2c5fb,weiss_dame,weiss 12
-c2bde2ddc2,weiss_bauer,Parkett weiss 7
+c286aca9b8,weiss_bauer,Gruppe 2
+c292a2c5fb,weiss_turm,Gruppe 5
+c2bde2ddc2,weiss_bauer,Gruppe 1
 c2be08ce5f,leer,leer
 c2fef3ebe4,leer,leer
 c2ff6bc7d6,leer,leer
 c30a630aae,leer,leer
-c30f2ab52d,schwarz_bauer,Parkett schwarz 7
-c31801d532,schwarz_bauer,schwarz 10
+c30f2ab52d,schwarz_bauer,Gruppe 11
+c31801d532,schwarz_bauer,Gruppe 11
 c340ceafc7,leer,leer
-c357036104,weiss_laeufer,Parkett weiss 5
-c37da7e7d4,weiss_koenig,weiss 7
+c357036104,weiss_laeufer,Gruppe 4
+c37da7e7d4,weiss_koenig,Gruppe 3
 c39aca71a4,leer,leer
-c39bb9859d,weiss_dame,weiss 12
+c39bb9859d,weiss_turm,Gruppe 5
 c42df7f092,leer,leer
-c4428f2b82,schwarz_turm,schwarz 5
-c448a183c7,leer,Parkett leer
-c53a2a18c4,schwarz_springer,schwarz 3
-c5783068da,weiss_springer,weiss 1
-c5867a720c,weiss_bauer,weiss 6
+c4428f2b82,schwarz_turm,Gruppe 7
+c448a183c7,leer,leer
+c53a2a18c4,schwarz_springer,Gruppe 14
+c5783068da,weiss_springer,Gruppe 12
+c5867a720c,weiss_bauer,Gruppe 2
 c5e24d854b,leer,leer
 c6271cb928,leer,leer
-c66a351b87,leer,Parkett leer
+c66a351b87,leer,leer
 c66becafb8,leer,leer
 c6896b7012,leer,leer
 c6a432812e,leer,leer
-c6ca3fc39f,weiss_bauer,weiss 6
+c6ca3fc39f,weiss_bauer,Gruppe 2
 c6dc650f61,leer,leer
-c6fc5b9b2c,weiss_laeufer,weiss 9
-c8045df505,schwarz_turm,schwarz 6
-c812594923,schwarz_bauer,Parkett schwarz 2
-c82bc36d01,schwarz_turm,schwarz 11
-c89493ca8f,leer,Parkett leer
+c6fc5b9b2c,weiss_laeufer,Gruppe 4
+c8045df505,schwarz_turm,Gruppe 7
+c812594923,schwarz_bauer,Gruppe 8
+c82bc36d01,schwarz_springer,Gruppe 14
+c89493ca8f,leer,leer
 c8c935c83b,leer,leer
-c8f7e47945,weiss_bauer,Parkett weiss 10
-c91796e7e7,schwarz_bauer,schwarz 9
-c958826f60,schwarz_turm,schwarz 5
+c8f7e47945,weiss_bauer,Gruppe 1
+c91796e7e7,schwarz_bauer,Gruppe 8
+c958826f60,schwarz_turm,Gruppe 7
 c984d1c558,leer,leer
-c9a227f4c8,weiss_bauer,Parkett weiss 10
-c9ea1e9848,schwarz_bauer,Parkett schwarz 2
-ca64de0c23,weiss_bauer,weiss 6
+c9a227f4c8,weiss_bauer,Gruppe 1
+c9ea1e9848,schwarz_bauer,Gruppe 8
+ca64de0c23,weiss_bauer,Gruppe 2
 ca7fa9352f,leer,leer
-ca880d5399,schwarz_bauer,Parkett schwarz 2
+ca880d5399,schwarz_bauer,Gruppe 8
 cb2e7daf54,leer,leer
-cb5fc98855,schwarz_bauer,schwarz 8
+cb5fc98855,schwarz_bauer,Gruppe 11
 cb7ea2cdd0,leer,leer
-cbed1e6acc,schwarz_bauer,schwarz 10
+cbed1e6acc,schwarz_bauer,Gruppe 11
 ccb8e890c3,leer,leer
-ccca1fe43a,weiss_springer,Parkett weiss 2
-cd135210ee,schwarz_springer,schwarz 2
+ccca1fe43a,weiss_springer,Gruppe 12
+cd135210ee,schwarz_springer,Gruppe 14
 cd33a1cfbe,leer,leer
 cd4cf438fa,leer,leer
 cdc3d3fe91,leer,leer
-cdc9fa0a22,weiss_bauer,weiss 3
-cde675a843,weiss_bauer,weiss 4
-cdfd71b36b,leer,Parkett leer
-ce3f8e5c28,schwarz_bauer,schwarz 10
+cdc9fa0a22,weiss_bauer,Gruppe 1
+cde675a843,weiss_bauer,Gruppe 2
+cdfd71b36b,leer,leer
+ce3f8e5c28,schwarz_bauer,Gruppe 11
 ce6a42703f,leer,leer
-ce75f5ecbd,schwarz_bauer,schwarz 8
-ceb14215c9,leer,Parkett leer
-cefacd8cd6,weiss_koenig,weiss 7
-cf8885a2b3,schwarz_bauer,schwarz 9
+ce75f5ecbd,schwarz_bauer,Gruppe 11
+ceb14215c9,leer,leer
+cefacd8cd6,weiss_koenig,Gruppe 3
+cf8885a2b3,schwarz_bauer,Gruppe 8
 d004fd5f8d,leer,leer
-d050e0b14b,schwarz_bauer,Parkett schwarz 2
+d050e0b14b,schwarz_bauer,Gruppe 8
 d07d5a991e,leer,leer
-d0c72d2fde,schwarz_bauer,schwarz 8
-d0cbbcf684,weiss_springer,weiss 1
-d0ed218507,weiss_bauer,weiss 6
-d10f11ee20,weiss_dame,weiss 12
-d18de1e60b,weiss_springer,weiss 1
+d0c72d2fde,schwarz_bauer,Gruppe 11
+d0cbbcf684,weiss_springer,Gruppe 12
+d0ed218507,weiss_bauer,Gruppe 2
+d10f11ee20,weiss_turm,Gruppe 5
+d18de1e60b,weiss_springer,Gruppe 12
 d198a47170,leer,leer
-d1af27d8fd,weiss_springer,weiss 1
+d1af27d8fd,weiss_springer,Gruppe 12
 d1bfdd53f0,leer,leer
-d1d2679f45,weiss_turm,Parkett weiss 3
-d1fc00b739,weiss_bauer,weiss 6
-d24030e773,schwarz_bauer,Parkett schwarz 2
+d1d2679f45,weiss_koenig,Gruppe 3
+d1fc00b739,weiss_bauer,Gruppe 2
+d24030e773,schwarz_bauer,Gruppe 8
 d248ab2c0d,leer,leer
-d2547e6188,leer,Parkett leer
+d2547e6188,leer,leer
 d262d184f1,leer,leer
-d27fe335d2,schwarz_bauer,schwarz 10
-d2f30a5f08,schwarz_bauer,Parkett schwarz 2
+d27fe335d2,schwarz_bauer,Gruppe 11
+d2f30a5f08,schwarz_laeufer,Gruppe 10
 d3603e60de,leer,leer
-d38a491635,leer,Parkett leer
-d3a5002e32,leer,Parkett leer
+d38a491635,leer,leer
+d3a5002e32,leer,leer
 d3b35b825f,leer,leer
-d3b61c3378,weiss_bauer,weiss 3
-d3e639acdf,weiss_koenig,weiss 7
-d400947ebd,schwarz_springer,schwarz 1
-d4547ea057,schwarz_dame,schwarz 4
+d3b61c3378,weiss_bauer,Gruppe 1
+d3e639acdf,weiss_koenig,Gruppe 3
+d400947ebd,schwarz_springer,Gruppe 14
+d4547ea057,schwarz_turm,Gruppe 6
 d4a3191dce,leer,leer
-d4bcf283cc,schwarz_bauer,schwarz 10
-d53c4d946e,weiss_bauer,Parkett weiss 9
+d4bcf283cc,schwarz_bauer,Gruppe 11
+d53c4d946e,weiss_bauer,Gruppe 2
 d54d4ec809,leer,leer
-d5b33393fe,leer,Parkett leer
+d5b33393fe,leer,leer
 d60303a68e,leer,leer
-d60882a5fe,weiss_bauer,Parkett weiss 9
+d60882a5fe,weiss_bauer,Gruppe 2
 d60ccb08ed,leer,leer
-d64a68ccca,schwarz_springer,Parkett schwarz 1
-d64c823cfb,schwarz_laeufer,schwarz 13
-d6691f862c,weiss_springer,Parkett weiss 1
-d6a84ecc8f,schwarz_laeufer,schwarz 12
+d64a68ccca,schwarz_springer,Gruppe 13
+d64c823cfb,schwarz_laeufer,Gruppe 10
+d6691f862c,weiss_springer,Gruppe 12
+d6a84ecc8f,schwarz_laeufer,Gruppe 10
 d70b24d0a8,leer,leer
-d73894300f,schwarz_laeufer,schwarz 13
-d739a22f01,schwarz_turm,schwarz 6
-d754a40c38,schwarz_laeufer,schwarz 12
+d73894300f,schwarz_laeufer,Gruppe 10
+d739a22f01,schwarz_turm,Gruppe 7
+d754a40c38,schwarz_laeufer,Gruppe 10
 d7c86fb574,leer,leer
-d7d978e0eb,schwarz_bauer,schwarz 10
-d7e4607b11,leer,Parkett leer
-d854b68864,schwarz_dame,Parkett schwarz 3
-d87325db78,weiss_springer,weiss 2
+d7d978e0eb,schwarz_bauer,Gruppe 11
+d7e4607b11,leer,leer
+d854b68864,schwarz_turm,Gruppe 7
+d87325db78,weiss_springer,Gruppe 12
 d8b8dbc57a,leer,leer
 d9020c687c,leer,leer
-d923300faa,schwarz_springer,schwarz 2
-d9271ad1d9,schwarz_bauer,schwarz 8
-d979ce11de,weiss_laeufer,weiss 8
+d923300faa,schwarz_springer,Gruppe 14
+d9271ad1d9,schwarz_bauer,Gruppe 11
+d979ce11de,weiss_laeufer,Gruppe 4
 dabadf4a08,leer,leer
 db24c21d0c,leer,leer
-db409e3668,leer,Parkett leer
-db6aee981b,leer,Parkett leer
-dc0630420d,weiss_bauer,weiss 5
-dc45c3a874,schwarz_bauer,Parkett schwarz 2
-dcbf042e71,weiss_bauer,weiss 3
+db409e3668,leer,leer
+db6aee981b,leer,leer
+dc0630420d,weiss_bauer,Gruppe 2
+dc45c3a874,schwarz_bauer,Gruppe 8
+dcbf042e71,weiss_bauer,Gruppe 1
 dcf448b0f4,leer,leer
-dd4a87ada7,weiss_bauer,weiss 4
-ddb97cb793,weiss_koenig,weiss 7
-ddc72621e1,leer,Parkett leer
-ddd4661c26,schwarz_laeufer,schwarz 12
-dde0c475d7,weiss_bauer,weiss 3
+dd4a87ada7,weiss_bauer,Gruppe 2
+ddb97cb793,weiss_koenig,Gruppe 3
+ddc72621e1,leer,leer
+ddd4661c26,schwarz_laeufer,Gruppe 10
+dde0c475d7,weiss_bauer,Gruppe 1
 dde833f41d,leer,leer
-de395556f0,weiss_bauer,weiss 5
-de46e4a2cd,weiss_laeufer,weiss 8
+de395556f0,weiss_bauer,Gruppe 2
+de46e4a2cd,weiss_laeufer,Gruppe 4
 de71006262,leer,leer
 deccb2b7c6,leer,leer
 df1bcbe1ef,leer,leer
-df552c85a2,weiss_bauer,weiss 4
-df687a97ed,weiss_bauer,weiss 6
-df729772fe,schwarz_koenig,schwarz 7
-e04bef1190,schwarz_springer,schwarz 3
+df552c85a2,weiss_bauer,Gruppe 2
+df687a97ed,weiss_bauer,Gruppe 2
+df729772fe,schwarz_koenig,Gruppe 9
+e04bef1190,schwarz_springer,Gruppe 14
 e09926da50,leer,leer
 e0c11a32a4,leer,leer
 e0cc9d2a21,leer,leer
 e0e35f0c26,leer,leer
 e120e80e91,leer,leer
-e13c699db4,weiss_turm,weiss 11
+e13c699db4,weiss_turm,Gruppe 5
 e148efb5e0,leer,leer
-e183d11132,schwarz_springer,schwarz 1
-e189f54685,schwarz_bauer,schwarz 8
-e18dd05fbd,leer,Parkett leer
-e1da9ad6f9,schwarz_koenig,schwarz 7
+e183d11132,schwarz_springer,Gruppe 14
+e189f54685,schwarz_bauer,Gruppe 11
+e18dd05fbd,leer,leer
+e1da9ad6f9,schwarz_koenig,Gruppe 9
 e259268ecb,leer,leer
-e27e1265c4,weiss_turm,Parkett weiss 3
+e27e1265c4,weiss_turm,Gruppe 5
 e2f9cd25c1,leer,leer
-e31b74f9e9,schwarz_bauer,schwarz 10
-e35ed12eb2,weiss_bauer,Parkett weiss 10
-e39ea2bfea,weiss_dame,weiss 12
+e31b74f9e9,schwarz_bauer,Gruppe 11
+e35ed12eb2,weiss_bauer,Gruppe 1
+e39ea2bfea,weiss_turm,Gruppe 5
 e3c03e4642,leer,leer
-e3f6c4820b,schwarz_laeufer,schwarz 13
-e491bf0423,weiss_bauer,weiss 6
+e3f6c4820b,schwarz_laeufer,Gruppe 10
+e491bf0423,weiss_bauer,Gruppe 2
 e4e518163f,leer,leer
-e509c72107,weiss_koenig,weiss 7
-e56ff89269,leer,Parkett leer
-e5857fa86a,weiss_bauer,weiss 6
-e5c9517215,schwarz_springer,schwarz 3
-e5ef014565,schwarz_laeufer,schwarz 12
-e600e56c95,schwarz_springer,Parkett schwarz 5
-e66ce67f7d,weiss_turm,Parkett weiss 3
-e67cebaca7,schwarz_turm,schwarz 6
+e509c72107,weiss_koenig,Gruppe 3
+e56ff89269,leer,leer
+e5857fa86a,weiss_bauer,Gruppe 2
+e5c9517215,schwarz_springer,Gruppe 14
+e5ef014565,schwarz_laeufer,Gruppe 10
+e600e56c95,schwarz_springer,Gruppe 14
+e66ce67f7d,weiss_turm,Gruppe 5
+e67cebaca7,schwarz_turm,Gruppe 7
 e6ac13b56d,leer,leer
 e6e9be23de,leer,leer
-e713e6018c,schwarz_dame,schwarz 4
-e73dfdf62b,schwarz_turm,schwarz 6
+e713e6018c,schwarz_turm,Gruppe 6
+e73dfdf62b,schwarz_turm,Gruppe 7
 e754ecd684,leer,leer
-e777bf0f99,schwarz_bauer,schwarz 8
-e7873711d3,schwarz_bauer,Parkett schwarz 7
-e8108ba8a3,leer,Parkett leer
+e777bf0f99,schwarz_koenig,Gruppe 9
+e7873711d3,schwarz_bauer,Gruppe 11
+e8108ba8a3,leer,leer
 e8788d7d73,leer,leer
-e8f771e7cc,leer,Parkett leer
-e90dbe931e,leer,Parkett leer
-e91697a0a5,schwarz_bauer,Parkett schwarz 2
-e92dd4a728,leer,Parkett leer
+e8f771e7cc,leer,leer
+e90dbe931e,leer,leer
+e91697a0a5,schwarz_bauer,Gruppe 8
+e92dd4a728,leer,leer
 e990acbc22,leer,leer
-e9c52876a0,schwarz_springer,schwarz 1
+e9c52876a0,schwarz_springer,Gruppe 14
 e9e7f4447e,leer,leer
 ea10fd7beb,leer,leer
-ea54d1b61a,weiss_springer,weiss 1
-ea8226b691,weiss_turm,Parkett weiss 4
+ea54d1b61a,weiss_springer,Gruppe 12
+ea8226b691,weiss_turm,Gruppe 5
 ea87d83291,leer,leer
-ea8a826478,schwarz_bauer,Parkett schwarz 7
+ea8a826478,schwarz_bauer,Gruppe 11
 ea972af20b,leer,leer
-eac4b46354,leer,Parkett leer
+eac4b46354,leer,leer
 eaef103b1a,leer,leer
-eb3719d8a0,schwarz_dame,schwarz 4
+eb3719d8a0,schwarz_turm,Gruppe 6
 eb5ceb3b19,leer,leer
-eb9486d60e,schwarz_bauer,schwarz 8
-ebd3595cb1,weiss_laeufer,weiss 8
+eb9486d60e,schwarz_bauer,Gruppe 11
+ebd3595cb1,weiss_laeufer,Gruppe 4
 ebefebb129,leer,leer
-ec010b486a,schwarz_turm,schwarz 6
-ec49562f58,weiss_springer,weiss 2
-ec8fd1e7ab,schwarz_turm,schwarz 6
-ed11847d9f,schwarz_bauer,schwarz 8
-ed362bce66,weiss_bauer,weiss 4
-ed65429e3f,schwarz_springer,schwarz 1
-ed67a2be24,weiss_bauer,Parkett weiss 10
+ec010b486a,schwarz_turm,Gruppe 7
+ec49562f58,weiss_springer,Gruppe 12
+ec8fd1e7ab,schwarz_turm,Gruppe 7
+ed11847d9f,schwarz_bauer,Gruppe 11
+ed362bce66,weiss_bauer,Gruppe 2
+ed65429e3f,schwarz_springer,Gruppe 14
+ed67a2be24,weiss_bauer,Gruppe 1
 ed6b98d609,leer,leer
-edb5507e45,schwarz_bauer,schwarz 8
-edb9b4f46e,weiss_springer,weiss 1
-edc7f1cca7,schwarz_bauer,schwarz 10
+edb5507e45,schwarz_koenig,Gruppe 9
+edb9b4f46e,weiss_springer,Gruppe 12
+edc7f1cca7,schwarz_bauer,Gruppe 11
 edcbea1c22,leer,leer
-edda95b623,weiss_turm,weiss 10
-ee715dcd34,weiss_laeufer,weiss 8
-ee88ed0ee3,leer,Parkett leer
-eebc67d994,weiss_bauer,weiss 6
-eed2546991,weiss_springer,weiss 1
+edda95b623,weiss_turm,Gruppe 5
+ee715dcd34,weiss_laeufer,Gruppe 4
+ee88ed0ee3,leer,leer
+eebc67d994,weiss_bauer,Gruppe 2
+eed2546991,weiss_springer,Gruppe 12
 ef080a1c37,leer,leer
-ef1208f25a,weiss_koenig,weiss 7
-ef1667bae5,schwarz_bauer,schwarz 9
-ef28b28335,leer,Parkett leer
-ef55ddfd98,weiss_bauer,weiss 6
-ef8cf9fda1,weiss_bauer,weiss 6
+ef1208f25a,weiss_koenig,Gruppe 3
+ef1667bae5,schwarz_bauer,Gruppe 8
+ef28b28335,leer,leer
+ef55ddfd98,weiss_bauer,Gruppe 2
+ef8cf9fda1,weiss_bauer,Gruppe 2
 efb51e225b,leer,leer
-efddfb088c,schwarz_turm,schwarz 6
-efe44a3eb7,schwarz_bauer,schwarz 10
+efddfb088c,schwarz_turm,Gruppe 7
+efe44a3eb7,schwarz_bauer,Gruppe 11
 f00c11f67e,leer,leer
-f01d5b8600,weiss_bauer,weiss 5
+f01d5b8600,weiss_bauer,Gruppe 2
 f038378aec,leer,leer
 f05d437bfa,leer,leer
 f085fb17c2,leer,leer
 f0891233e7,leer,leer
-f0d7fcc12d,schwarz_bauer,schwarz 8
+f0d7fcc12d,schwarz_bauer,Gruppe 11
 f0fc9e3c04,leer,leer
-f12d77c412,schwarz_laeufer,schwarz 13
-f136847c1d,weiss_springer,weiss 2
-f13da10095,weiss_turm,weiss 11
-f187608e88,schwarz_bauer,Parkett schwarz 2
-f188c1896e,weiss_bauer,weiss 6
-f1908f3b79,weiss_laeufer,weiss 9
-f1a9fe2e24,weiss_bauer,weiss 6
-f1d2674f9e,weiss_turm,weiss 11
-f1d755db7d,schwarz_dame,Parkett schwarz 3
-f2375a04ca,schwarz_springer,Parkett schwarz 5
-f253680916,weiss_springer,weiss 2
-f2d095ba57,weiss_springer,weiss 2
-f31859787d,schwarz_turm,schwarz 5
+f12d77c412,schwarz_laeufer,Gruppe 10
+f136847c1d,weiss_springer,Gruppe 12
+f13da10095,weiss_turm,Gruppe 5
+f187608e88,schwarz_laeufer,Gruppe 10
+f188c1896e,weiss_bauer,Gruppe 2
+f1908f3b79,weiss_laeufer,Gruppe 4
+f1a9fe2e24,weiss_bauer,Gruppe 2
+f1d2674f9e,weiss_turm,Gruppe 5
+f1d755db7d,schwarz_turm,Gruppe 7
+f2375a04ca,schwarz_springer,Gruppe 14
+f253680916,weiss_springer,Gruppe 12
+f2d095ba57,weiss_springer,Gruppe 12
+f31859787d,schwarz_turm,Gruppe 7
 f32da382b9,leer,leer
-f33dd3fadb,schwarz_turm,schwarz 11
-f34d46c43f,weiss_dame,weiss 12
-f3a2dda104,weiss_bauer,weiss 5
+f33dd3fadb,schwarz_turm,Gruppe 7
+f34d46c43f,weiss_turm,Gruppe 5
+f3a2dda104,weiss_bauer,Gruppe 2
 f3b5f568d7,leer,leer
-f3b9e206fa,weiss_bauer,Parkett weiss 10
-f3c2b6fe20,schwarz_bauer,schwarz 10
-f4003d6d9e,weiss_koenig,weiss 7
+f3b9e206fa,weiss_bauer,Gruppe 1
+f3c2b6fe20,schwarz_bauer,Gruppe 11
+f4003d6d9e,weiss_koenig,Gruppe 3
 f4126028c6,leer,leer
 f42543d681,leer,leer
 f438fbe70f,leer,leer
 f4594ebe8c,leer,leer
-f4f96e111b,schwarz_bauer,schwarz 9
+f4f96e111b,schwarz_bauer,Gruppe 8
 f58e58a0b3,leer,leer
-f5963dcce4,weiss_springer,weiss 1
-f5c9e1a411,weiss_bauer,weiss 4
+f5963dcce4,weiss_springer,Gruppe 12
+f5c9e1a411,weiss_bauer,Gruppe 2
 f66621dd8e,leer,leer
 f670c29c8a,leer,leer
-f67a529bee,weiss_springer,weiss 2
+f67a529bee,weiss_springer,Gruppe 12
 f6b0476f90,leer,leer
 f700a3b75c,leer,leer
 f7536d5fc8,leer,leer
-f757091d7d,weiss_bauer,Parkett weiss 10
+f757091d7d,weiss_bauer,Gruppe 1
 f7597aca63,leer,leer
-f76309b9ae,schwarz_laeufer,schwarz 12
+f76309b9ae,schwarz_laeufer,Gruppe 10
 f795f86b81,leer,leer
 f7b02ac74b,leer,leer
-f7dff7dc2b,schwarz_turm,schwarz 6
-f7fd5639ea,schwarz_bauer,schwarz 9
+f7dff7dc2b,schwarz_turm,Gruppe 7
+f7fd5639ea,schwarz_bauer,Gruppe 8
 f81d077a68,leer,leer
-f85c4ed0f6,weiss_koenig,weiss 7
-f897fcec26,schwarz_bauer,schwarz 9
-f8ae96c5b5,schwarz_dame,schwarz 4
-f8ca1c2148,schwarz_springer,schwarz 1
-f8fedb7c70,schwarz_bauer,schwarz 8
-f90e80b31d,schwarz_turm,schwarz 6
+f85c4ed0f6,weiss_koenig,Gruppe 3
+f897fcec26,schwarz_bauer,Gruppe 8
+f8ae96c5b5,schwarz_turm,Gruppe 6
+f8ca1c2148,schwarz_springer,Gruppe 14
+f8fedb7c70,schwarz_koenig,Gruppe 9
+f90e80b31d,schwarz_turm,Gruppe 7
 f99438991f,leer,leer
 f9ee55a95f,leer,leer
-fa5b867e19,weiss_laeufer,weiss 8
+fa5b867e19,weiss_laeufer,Gruppe 4
 fa67ba65bd,leer,leer
-fa750b8d9e,weiss_bauer,weiss 4
-fa7689063a,weiss_springer,weiss 2
-fa8b4ee136,weiss_bauer,weiss 4
+fa750b8d9e,weiss_bauer,Gruppe 2
+fa7689063a,weiss_springer,Gruppe 12
+fa8b4ee136,weiss_bauer,Gruppe 2
 faec8999be,leer,leer
 fb042a277d,leer,leer
-fb0bdc028b,weiss_bauer,weiss 5
+fb0bdc028b,weiss_bauer,Gruppe 2
 fb99c984fc,leer,leer
 fbe7736a0f,leer,leer
-fc261dc644,weiss_dame,weiss 12
+fc261dc644,weiss_koenig,Gruppe 3
 fc74204966,leer,leer
 fcbd6cf220,leer,leer
-fcdea53715,weiss_bauer,Parkett weiss 9
+fcdea53715,weiss_bauer,Gruppe 2
 fcf33086bb,leer,leer
 fd5b5b11ee,leer,leer
-fd7f843b84,schwarz_turm,schwarz 11
+fd7f843b84,schwarz_koenig,Gruppe 9
 fdba84df53,leer,leer
-fdc7531eba,leer,Parkett leer
-fddeea8183,schwarz_turm,schwarz 6
-fe0340ef94,schwarz_turm,schwarz 5
-fe189e24c6,weiss_dame,Parkett weiss 6
-fe1d7288c5,schwarz_bauer,schwarz 10
-fe4702ddef,weiss_bauer,weiss 6
+fdc7531eba,leer,leer
+fddeea8183,schwarz_turm,Gruppe 7
+fe0340ef94,schwarz_turm,Gruppe 7
+fe189e24c6,weiss_laeufer,Gruppe 4
+fe1d7288c5,schwarz_bauer,Gruppe 11
+fe4702ddef,weiss_bauer,Gruppe 2
 feed00a5f4,leer,leer
 ff4581d1ef,leer,leer
 ff898a1e58,leer,leer
