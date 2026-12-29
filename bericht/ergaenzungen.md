@@ -22,7 +22,7 @@ Die Trainingslabels stammen inzwischen aus der Prüfung von Hand. Vorschlag:
 
 ### Figurenextraktion, Vergleich der Zuschnitte
 
-Vorschlag für einen zusätzlichen Absatz mit Tabelle (Nummer beim Einfügen vergeben). Notebook: figurenextraktion_quader.ipynb, Abschnitt 11.
+Vorschlag für einen zusätzlichen Absatz mit Tabelle (Nummer beim Einfügen vergeben). Notebook: vergleich_verfahren.ipynb.
 
 > Die Zuschnitte wurden unter gleichen Bedingungen verglichen. Training: alle 102 Fotos auf dem Marmortisch. Kontrolle: die vier Parkettfotos mit anderer Stellung. Klassifikator: logistische Regression auf DINOv2-Merkmalen. Freigestellt wurden am meisten Figuren erkannt. Der Vorsprung auf den aufrechten Zuschnitt mit Maske beträgt sieben Figuren und blieb bei allen geprüften Einstellungen des Klassifikators bestehen. Weil die Kontrolle nur eine Stellung umfasst, ist das ein Hinweis und kein Beweis.
 
@@ -149,3 +149,24 @@ Kalibrierung in `evaluation_cnn.ipynb` ergänzt und mit einem kurz trainierten P
 Freigestellte Figuren auf unvollständige Masken geprüft (6 leer, 38 auffällig klein) und als Grenze der Methode in Abschnitt 2 eingetragen. Die Auszählung lief in einem temporären Skript und liegt nicht im Repository.
 
 Zuschnitte mit gleichen Trainingsfotos verglichen (`figurenextraktion_quader.ipynb`, Abschnitt 11). «Aufrecht + Maske» erreicht hier 85.2 % statt 90 % wie in `figurenextraktion_aufrecht.ipynb`, weil der Klassifikator anders eingestellt ist (C = 100 statt 30). Mit C = 30 sind es 89.1 %, freigestellt 93.8 %. Die neuen Zellen wurden einzeln ausgeführt, nicht das ganze Notebook.
+
+Einzelansicht der beiden Könige in IMG_5242 ergänzt (`figurenextraktion_quader.ipynb`, Abschnitt 4, «Die beiden Könige einzeln»). Beide liegen samt Kreuz ganz im Quader und im Ausschnitt. Beim schwarzen König verdeckt der Bauer davor einen Teil des Fusses. Auch diese Zelle wurde einzeln ausgeführt.
+
+Die 8 Felder ohne brauchbare SAM-2-Maske als Zelle ergänzt (`figurenextraktion_quader.ipynb`, Abschnitt 6): 4 Türme, 1 Läufer und 3 leere Felder, verteilt auf IMG_5184, IMG_5188, IMG_5216 und IMG_5242. Bei den Türmen zeigt das Ersatzbild die ganze Figur. Bei den leeren Feldern und beim Läufer ist im Ersatzbild eine Nachbarfigur mit zu sehen. Die Zelle wurde einzeln ausgeführt.
+
+Rolle der Parkettfotos in `figurenextraktion_quader.ipynb` klargestellt (Abschnitte 7, 8, 10 und 11): Dort werden sie zurückgehalten, um die Zuschnitte zu vergleichen. Im CNN-Training gehören sie zu den Trainingsdaten. Die 89 % auf den Parkettfotos gelten nur für das einfache Modell (DINOv2 mit logistischer Regression) und dürfen im Bericht nicht als Genauigkeit des CNN stehen. Geändert wurde nur Text.
+
+YOLO mit allen Trainingsfotos ausprobiert (`4_training/training_yolo.ipynb`). YOLO11n, vortrainiert, Eingabe ist das auf das Brett zugeschnittene Originalfoto, die Boxen sind aus Kameraposition und Figurenmassen berechnet. Aufteilung wie beim CNN (92 Fotos Training, 14 Validierung), 3 Startwerte zu 40 Epochen.
+
+| Training | Figuren richtig, Validierung | Figuren richtig, Parkettfotos |
+|---|---|---|
+| 92 Fotos, mit Parkett (3 Läufe) | 99.9 % ± 0.3 | im Training enthalten |
+| 88 Fotos, ohne Parkett (1 Lauf) | 99.8 % | 45 % (58 von 128) |
+
+Die Validierung zeigt fast die Grundstellung und sagt deshalb wenig über neue Stellungen aus. Der Lauf ohne Parkettfotos ist der Gegenversuch in Abschnitt 6 des Notebooks. Er wurde zweimal gerechnet, beide Male mit 58 von 128.
+
+Gruppierung in `figurenextraktion_quader.ipynb` umgestellt: eine Elbow-Methode für alle 685 Figuren der Auswahl statt vier getrennter. Der Knick liegt bei 14 Gruppen (vorher zusammen 42), 89 % der Bilder gehören zur häufigsten Klasse ihrer Gruppe. Die automatischen Namensvorschläge treffen damit 80.7 % der Figuren, vorher 84.2 %. Geprüfte Labels und CNN-Daten sind unverändert. Offen: Das Notebook verwendet noch 9 Labels, die in `labels_final.csv` bereits korrigiert sind.
+
+Lücke in den Trainingsdaten: Auf allen 102 Marmorfotos steht Weiss oben im Bild. Von den vier Parkettfotos trifft das nur auf IMG_5239 2 zu. YOLO macht dort 11 Fehler, auf den drei anderen 19 bis 21. Neue Fotos sollten darum verschiedene Stellungen zeigen und von allen Seiten des Bretts aufgenommen sein.
+
+Vergleich aller Zuschnitte aus `figurenextraktion_quader.ipynb`, Abschnitt 11, in ein eigenes Notebook verschoben: `2_figurenextraktion/vergleich_verfahren.ipynb`. Es läuft ohne das Quader-Notebook und wurde vollständig ausgeführt. Alle Werte sind gleich geblieben. Frühere Einträge in diesem Protokoll nennen noch den alten Ort.
