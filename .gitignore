@@ -4,3 +4,6 @@ __pycache__/
 2_figurenextraktion/DSCI_Schachfiguren/
 2_figurenextraktion/felder/
 2_figurenextraktion/felder.zip
+4_training/schachfiguren_cnn.zip
+4_training/daten/
+4_training/ausgabe/

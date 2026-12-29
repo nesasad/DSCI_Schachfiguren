@@ -697,7 +697,7 @@ acb283b625,schwarz_bauer,schwarz_bauer,0,0
 b36edbaa23,schwarz_bauer,schwarz_bauer,0,0
 b0d90f1824,schwarz_dame,schwarz_turm,1,0
 196ff06fe1,schwarz_springer,schwarz_springer,0,0
-85d7b687e2,schwarz_springer,schwarz_springer,0,0
+85d7b687e2,schwarz_springer,schwarz_laeufer,1,0
 f6d9872240,schwarz_koenig,schwarz_koenig,0,0
 09bb5f3b81,schwarz_dame,schwarz_dame,0,1
 54abaad45e,schwarz_laeufer,schwarz_laeufer,0,1
@@ -1404,7 +1404,7 @@ b6cead5550,schwarz_dame,schwarz_turm,1,0
 c9c851748f,schwarz_laeufer,schwarz_laeufer,0,0
 4336813df6,schwarz_koenig,schwarz_koenig,0,0
 d4affb32c9,schwarz_dame,schwarz_dame,0,0
-af906db69d,schwarz_bauer,schwarz_bauer,0,0
+af906db69d,schwarz_bauer,schwarz_laeufer,1,0
 b4491a3ce3,schwarz_springer,schwarz_springer,0,1
 31462bbe02,schwarz_turm,schwarz_turm,0,0
 494393613b,weiss_turm,weiss_turm,0,0
@@ -1657,7 +1657,7 @@ e6a253b3e6,leer,leer,0,0
 eb6574931d,schwarz_bauer,schwarz_bauer,0,0
 ac30e4a4ef,schwarz_dame,schwarz_turm,1,1
 60694408ad,schwarz_springer,schwarz_springer,0,0
-1ff4a4ddd4,schwarz_laeufer,schwarz_bauer,1,0
+1ff4a4ddd4,schwarz_laeufer,schwarz_laeufer,0,0
 470e29840c,schwarz_laeufer,schwarz_springer,1,0
 b3045257b8,schwarz_dame,schwarz_dame,0,0
 10f78d10f3,schwarz_laeufer,schwarz_laeufer,0,0
@@ -1721,10 +1721,10 @@ ccffc244c0,schwarz_bauer,schwarz_bauer,0,0
 d7b321eb86,schwarz_bauer,schwarz_bauer,0,0
 e3e81b491c,schwarz_dame,schwarz_turm,1,0
 ad094f6eec,schwarz_springer,schwarz_springer,0,1
-1ce9ded851,schwarz_laeufer,schwarz_bauer,1,1
-424d118ede,schwarz_laeufer,schwarz_springer,1,0
+1ce9ded851,schwarz_laeufer,schwarz_laeufer,0,1
+424d118ede,schwarz_laeufer,schwarz_laeufer,0,0
 3e193dd1e4,schwarz_dame,schwarz_dame,0,1
-011cd31801,schwarz_laeufer,schwarz_bauer,1,0
+011cd31801,schwarz_laeufer,schwarz_laeufer,0,0
 a02eb8932a,schwarz_springer,schwarz_springer,0,0
 5a46b394a5,schwarz_dame,schwarz_turm,1,0
 b53bd22dfe,weiss_turm,weiss_turm,0,0
@@ -1785,10 +1785,10 @@ b5e14151c1,schwarz_bauer,schwarz_bauer,0,1
 45728e53d7,schwarz_bauer,schwarz_bauer,0,1
 05b30cb81e,schwarz_dame,schwarz_turm,1,0
 998c5725a6,schwarz_springer,schwarz_springer,0,0
-1e3edc1154,schwarz_laeufer,schwarz_bauer,1,0
+1e3edc1154,schwarz_laeufer,schwarz_laeufer,0,0
 0503938a60,schwarz_koenig,schwarz_koenig,0,0
 1c099dbcb1,schwarz_dame,schwarz_dame,0,0
-13daf11481,schwarz_laeufer,schwarz_bauer,1,0
+13daf11481,schwarz_laeufer,schwarz_laeufer,0,0
 c53a2a18c4,schwarz_springer,schwarz_springer,0,1
 c7d73d9dc7,schwarz_dame,schwarz_turm,1,0
 28470270a9,weiss_turm,weiss_turm,0,0
@@ -2110,7 +2110,7 @@ a4d53c757a,schwarz_turm,schwarz_turm,0,0
 b1b3294d54,schwarz_dame,schwarz_dame,0,1
 d73894300f,schwarz_laeufer,schwarz_laeufer,0,1
 1c81cb4151,schwarz_springer,schwarz_springer,0,0
-8fc3cb5202,schwarz_laeufer,schwarz_dame,1,0
+8fc3cb5202,schwarz_laeufer,schwarz_laeufer,0,0
 1319a3d0b1,weiss_turm,weiss_turm,0,1
 6b220f61a8,weiss_springer,weiss_springer,0,0
 3cfd3d5ac3,weiss_laeufer,weiss_laeufer,0,0
@@ -2445,7 +2445,7 @@ f39b183d20,schwarz_dame,schwarz_turm,1,0
 8b74697d8b,weiss_bauer,weiss_bauer,0,1
 6dc1e236dd,weiss_bauer,weiss_bauer,0,0
 49f90a429d,weiss_bauer,weiss_bauer,0,0
-a284d0baa6,weiss_bauer,weiss_turm,1,1
+a284d0baa6,weiss_bauer,weiss_bauer,0,1
 4c971a8d91,weiss_bauer,weiss_bauer,0,0
 9d1abc5c59,leer,leer,0,0
 c35d0c83b4,leer,leer,0,0
@@ -2748,7 +2748,7 @@ a964af32fc,schwarz_bauer,schwarz_bauer,0,1
 b35522ed3b,schwarz_laeufer,schwarz_laeufer,0,0
 792d607321,schwarz_koenig,schwarz_koenig,0,1
 3ad71f00b4,schwarz_dame,schwarz_dame,0,0
-003bf02593,schwarz_laeufer,schwarz_bauer,1,1
+003bf02593,schwarz_laeufer,schwarz_laeufer,0,1
 894164c778,schwarz_springer,schwarz_springer,0,1
 10eb4a5850,schwarz_dame,schwarz_turm,1,0
 6766c0f16a,weiss_turm,weiss_turm,0,0
@@ -3129,7 +3129,7 @@ fce06e2196,schwarz_bauer,schwarz_bauer,0,0
 1696a5f527,leer,leer,0,0
 22dd38ac59,schwarz_dame,schwarz_turm,1,1
 9b0828a2f9,schwarz_springer,schwarz_springer,0,0
-850abebfec,schwarz_laeufer,schwarz_bauer,1,0
+850abebfec,schwarz_laeufer,schwarz_laeufer,0,0
 fe0340ef94,schwarz_koenig,schwarz_koenig,0,1
 66cd8f5e5c,schwarz_dame,schwarz_dame,0,0
 99e9ae8926,schwarz_laeufer,schwarz_laeufer,0,0
@@ -3193,7 +3193,7 @@ e279331ef5,schwarz_bauer,schwarz_bauer,0,0
 fec531bf72,leer,leer,0,0
 7086795807,schwarz_dame,schwarz_turm,1,0
 9c4abec9cb,schwarz_springer,schwarz_springer,0,1
-f28769383d,schwarz_springer,schwarz_koenig,1,0
+f28769383d,schwarz_springer,schwarz_laeufer,1,0
 1ae2bf5239,schwarz_koenig,schwarz_koenig,0,0
 87fd2b250a,schwarz_dame,schwarz_dame,0,1
 3429d9eaba,schwarz_laeufer,schwarz_laeufer,0,0
@@ -3385,10 +3385,10 @@ f98137d274,schwarz_bauer,schwarz_bauer,0,0
 6a2b97ce02,schwarz_bauer,schwarz_bauer,0,0
 7ea982c5d3,schwarz_dame,schwarz_turm,1,1
 68374a19ab,leer,leer,0,1
-7a909b44f7,schwarz_laeufer,schwarz_bauer,1,0
+7a909b44f7,schwarz_laeufer,schwarz_laeufer,0,0
 b1aee4a4c0,schwarz_koenig,schwarz_koenig,0,0
 97219a1226,schwarz_dame,schwarz_dame,0,0
-72df522859,schwarz_laeufer,schwarz_bauer,1,0
+72df522859,schwarz_laeufer,schwarz_laeufer,0,0
 5b7ae66436,schwarz_springer,schwarz_springer,0,0
 778239b91f,schwarz_dame,schwarz_turm,1,0
 93e46a09c7,weiss_dame,weiss_turm,1,0
@@ -4217,7 +4217,7 @@ faf83044a1,schwarz_bauer,schwarz_bauer,0,0
 f3d16b55fd,schwarz_bauer,schwarz_bauer,0,0
 0ccd8b8fef,schwarz_dame,schwarz_turm,1,0
 8f105a5f1a,schwarz_springer,schwarz_springer,0,0
-4d5f28a135,schwarz_laeufer,schwarz_bauer,1,0
+4d5f28a135,schwarz_laeufer,schwarz_laeufer,0,0
 7f87a29edf,schwarz_koenig,schwarz_koenig,0,0
 6531361d37,schwarz_dame,schwarz_dame,0,0
 6af00d09ba,schwarz_laeufer,schwarz_laeufer,0,0
@@ -4665,7 +4665,7 @@ f1c20b3e2a,schwarz_bauer,schwarz_bauer,0,0
 4a6580406d,schwarz_bauer,schwarz_bauer,0,0
 25a4f91b4c,schwarz_dame,schwarz_turm,1,0
 b093a4a075,schwarz_springer,schwarz_springer,0,0
-ec4d9cf2ab,schwarz_laeufer,schwarz_bauer,1,0
+ec4d9cf2ab,schwarz_laeufer,schwarz_laeufer,0,0
 95246a5d1f,schwarz_koenig,schwarz_koenig,0,0
 0258ed19ca,schwarz_dame,schwarz_dame,0,1
 3f997234eb,schwarz_laeufer,schwarz_laeufer,0,0
@@ -4857,8 +4857,8 @@ a0cc294e48,leer,leer,0,0
 d76665a0f8,schwarz_bauer,schwarz_bauer,0,0
 f33dd3fadb,schwarz_turm,schwarz_turm,0,1
 50aca7776b,schwarz_springer,schwarz_springer,0,0
-640d672a17,schwarz_laeufer,schwarz_bauer,1,0
-e25a621c88,schwarz_laeufer,schwarz_bauer,1,0
+640d672a17,schwarz_laeufer,schwarz_laeufer,0,0
+e25a621c88,schwarz_laeufer,schwarz_laeufer,0,0
 7b671d8ccc,schwarz_dame,schwarz_dame,0,0
 40dd38f00a,schwarz_springer,schwarz_dame,1,0
 4b46c6c5b5,schwarz_springer,schwarz_springer,0,1
@@ -4921,10 +4921,10 @@ e1a9b4afe2,schwarz_bauer,schwarz_bauer,0,0
 0c6a278c63,leer,leer,0,0
 69c5173008,schwarz_dame,schwarz_turm,1,0
 5cca0648d4,schwarz_springer,schwarz_springer,0,1
-35bd00df9d,schwarz_laeufer,schwarz_bauer,1,0
+35bd00df9d,schwarz_laeufer,schwarz_laeufer,0,0
 1e68896519,schwarz_koenig,schwarz_koenig,0,1
 f8ae96c5b5,schwarz_dame,schwarz_dame,0,1
-8f94108d41,schwarz_laeufer,schwarz_bauer,1,0
+8f94108d41,schwarz_laeufer,schwarz_laeufer,0,0
 6123c3eefd,schwarz_springer,schwarz_springer,0,0
 e654fe76b2,schwarz_dame,schwarz_turm,1,0
 695fa54d61,weiss_turm,weiss_turm,0,0
@@ -5177,10 +5177,10 @@ f230c98324,schwarz_bauer,schwarz_bauer,0,0
 f6a5e30d61,leer,leer,0,0
 ea4cdd5480,schwarz_dame,schwarz_turm,1,0
 e9c52876a0,schwarz_springer,schwarz_springer,0,1
-893adb0c8f,schwarz_laeufer,schwarz_bauer,1,0
+893adb0c8f,schwarz_laeufer,schwarz_laeufer,0,0
 a50855cd07,schwarz_koenig,schwarz_koenig,0,0
 3958ebd438,schwarz_dame,schwarz_dame,0,0
-c20c1862cd,schwarz_laeufer,schwarz_bauer,1,0
+c20c1862cd,schwarz_laeufer,schwarz_laeufer,0,0
 b4659d1b8a,schwarz_springer,schwarz_springer,0,0
 7b39bb5939,schwarz_dame,schwarz_turm,1,1
 c34cc7fc9b,weiss_dame,weiss_turm,1,0
@@ -5242,7 +5242,7 @@ cff28685bb,leer,leer,0,0
 128069d526,schwarz_dame,schwarz_turm,1,0
 f415729bf5,schwarz_springer,schwarz_springer,0,0
 9150826d46,schwarz_laeufer,schwarz_laeufer,0,0
-47baa7218b,schwarz_laeufer,schwarz_bauer,1,0
+47baa7218b,schwarz_laeufer,schwarz_koenig,1,0
 b266168a6a,schwarz_dame,schwarz_dame,0,0
 b899750c07,schwarz_laeufer,schwarz_laeufer,0,0
 384e6e8930,schwarz_springer,schwarz_springer,0,0
@@ -5433,7 +5433,7 @@ ce3f8e5c28,schwarz_bauer,schwarz_bauer,0,1
 5fd1c9ce45,schwarz_bauer,schwarz_bauer,0,0
 a19fc69476,schwarz_dame,schwarz_turm,1,1
 14fabc9512,schwarz_springer,schwarz_springer,0,0
-2ddb67f3c8,schwarz_laeufer,schwarz_bauer,1,0
+2ddb67f3c8,schwarz_laeufer,schwarz_laeufer,0,0
 0b12e6f4c6,schwarz_koenig,schwarz_koenig,0,0
 c004fed1ee,schwarz_dame,schwarz_dame,0,0
 1fd6d1e05f,schwarz_laeufer,schwarz_laeufer,0,0
@@ -5691,7 +5691,7 @@ cd9082511b,schwarz_bauer,schwarz_bauer,0,0
 dc4984e86e,schwarz_springer,schwarz_springer,0,0
 f54d1775e1,schwarz_laeufer,schwarz_laeufer,0,0
 796d754ceb,schwarz_koenig,schwarz_koenig,0,0
-ceb01b47e6,schwarz_springer,schwarz_springer,0,0
+ceb01b47e6,schwarz_springer,schwarz_laeufer,1,0
 a42a0bad40,schwarz_laeufer,schwarz_laeufer,0,0
 77a7c4f277,schwarz_springer,schwarz_springer,0,1
 90f1421a3f,schwarz_dame,schwarz_turm,1,0
@@ -6009,7 +6009,7 @@ db46c3011e,schwarz_bauer,schwarz_bauer,0,0
 f4f96e111b,schwarz_bauer,schwarz_bauer,0,1
 b575f34b19,schwarz_dame,schwarz_turm,1,0
 bb6dd9ad15,schwarz_springer,schwarz_springer,0,1
-396ce802f9,schwarz_laeufer,schwarz_bauer,1,1
+396ce802f9,schwarz_laeufer,schwarz_laeufer,0,1
 8a179685bc,schwarz_koenig,schwarz_koenig,0,0
 127fd4bc57,schwarz_dame,schwarz_dame,0,0
 87bc466f3f,schwarz_laeufer,schwarz_laeufer,0,0
@@ -6329,10 +6329,10 @@ db6f97be4f,schwarz_bauer,schwarz_bauer,0,0
 91c9e8c3e5,schwarz_bauer,schwarz_bauer,0,0
 fe676e04fa,schwarz_dame,schwarz_turm,1,0
 d82f1c140d,schwarz_springer,schwarz_springer,0,0
-1377d587c9,schwarz_laeufer,schwarz_bauer,1,0
+1377d587c9,schwarz_laeufer,schwarz_laeufer,0,0
 4ff89d4d76,schwarz_koenig,schwarz_koenig,0,0
 0b3b242791,schwarz_dame,schwarz_dame,0,1
-e8cf808903,schwarz_laeufer,schwarz_bauer,1,0
+e8cf808903,schwarz_laeufer,schwarz_laeufer,0,0
 ae3c897a2d,schwarz_springer,schwarz_springer,0,0
 391f331f60,schwarz_dame,schwarz_turm,1,1
 0489f88324,weiss_turm,weiss_turm,0,0
@@ -6731,7 +6731,7 @@ bf37ea697c,leer,leer,0,1
 e91697a0a5,schwarz_bauer,schwarz_bauer,0,1
 08d73729f1,weiss_springer,weiss_springer,0,1
 57fffd4e6d,leer,leer,0,1
-03b3d060d8,schwarz_laeufer,schwarz_bauer,1,1
+03b3d060d8,schwarz_laeufer,schwarz_dame,1,1
 b9624ea5b8,schwarz_springer,weiss_laeufer,1,1
 ef28b28335,leer,leer,0,1
 c9ea1e9848,schwarz_bauer,schwarz_bauer,0,1
@@ -6748,7 +6748,7 @@ d53c4d946e,weiss_bauer,weiss_bauer,0,1
 ca880d5399,schwarz_bauer,schwarz_bauer,0,1
 26ecf8e61f,leer,leer,0,1
 2bb142deec,weiss_dame,weiss_dame,0,1
-3c82b2fd3d,schwarz_laeufer,schwarz_turm,1,1
+3c82b2fd3d,schwarz_laeufer,schwarz_laeufer,0,1
 b0e3ce61bc,schwarz_bauer,schwarz_bauer,0,1
 21a188d488,schwarz_dame,schwarz_turm,1,1
 90f6b487fd,weiss_bauer,weiss_bauer,0,1
