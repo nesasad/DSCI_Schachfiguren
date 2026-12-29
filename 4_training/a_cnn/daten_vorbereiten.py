@@ -1,6 +1,6 @@
 """Erstellt schachfiguren_cnn.zip fuer Kaggle: train/<klasse>/*.png und val/<klasse>/*.png.
 
-Bilder: freigestellte Figuren aus 3_labeling/2_clip (Zwischenspeicher von alle_figuren_labeln.ipynb).
+Bilder: freigestellte Figuren aus 3_labeling/b_clip (Zwischenspeicher von alle_figuren_labeln.ipynb).
 Labels: labels_final.csv, von Hand geprueft.
 Aufteilung nach Stellung: Alle Fotos einer Stellung liegen im selben Teil. Die 4 Parkettfotos sind im Training.
 Die Testfotos werden spaeter neu aufgenommen und sind hier nicht enthalten.
@@ -15,8 +15,8 @@ import numpy as np
 import pandas as pd
 
 HIER = Path(__file__).resolve().parent
-REPO = HIER.parent
-sys.path.insert(0, str(REPO / "3_labeling" / "2_clip"))
+REPO = HIER.parents[1]
+sys.path.insert(0, str(REPO / "3_labeling" / "b_clip"))
 import clip_verfahren as cv
 from clip_verfahren import bk
 
@@ -26,8 +26,8 @@ VALIDIERUNG = [*range(5192, 5196), *range(5206, 5211), *range(5223, 5228)]
 
 fotos = [p.stem for p in sorted((REPO / "1_bilderhebung" / "schachbretter").iterdir()) if p.suffix.lower() == ".heic"]
 ort = [(n, r, c) for n in fotos for r in range(8) for c in range(8)]
-labels = pd.read_csv(REPO / "3_labeling" / "2_clip" / "labels_final.csv", dtype=str)
-X = np.load(REPO / "3_labeling" / "2_clip" / "speicher_alle" / "bilder.npy", mmap_mode="r")
+labels = pd.read_csv(REPO / "3_labeling" / "b_clip" / "labels_final.csv", dtype=str)
+X = np.load(REPO / "3_labeling" / "b_clip" / "speicher_alle" / "bilder.npy", mmap_mode="r")
 assert len(X) == len(labels) == len(ort)
 assert labels["bild_id"].tolist() == [bk.bild_id(*o) for o in ort], "Bilder und Labels passen nicht zusammen"
 assert set(labels["label"]) == set(cv.KLASSEN)

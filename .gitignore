@@ -1,9 +1,9 @@
 .DS_Store
 __pycache__/
 .ipynb_checkpoints/
-2_figurenextraktion/DSCI_Schachfiguren/
-2_figurenextraktion/felder/
-2_figurenextraktion/felder.zip
-4_training/schachfiguren_cnn.zip
-4_training/daten/
+2_figurenextraktion/*/DSCI_Schachfiguren/
+2_figurenextraktion/a_hough/felder/
+2_figurenextraktion/a_hough/felder.zip
+4_training/a_cnn/schachfiguren_cnn.zip
+4_training/a_cnn/daten/
 4_training/ausgabe/
