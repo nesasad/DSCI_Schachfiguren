@@ -1,6 +1,6 @@
 """Bilderkennung fuer die Partieverfolgung: Foto -> 64 x 13 Wahrscheinlichkeiten.
 
-Das Verfahren und die meisten Funktionen stammen aus `2_figurenextraktion/b_quader/figurenextraktion_quader.ipynb`:
+Das Verfahren und die meisten Funktionen stammen aus `2_figurenextraktion/c_quader/figurenextraktion_quader.ipynb`:
 Brett finden, Figuren mit SAM 2 freistellen, Merkmale mit DINOv2, logistische Regression.
 Neu ist nur, dass Wahrscheinlichkeiten statt Klassen ausgegeben werden und das Modell gespeichert wird.
 Position, Startstellung und Regeln kommen hier nicht vor. Sie werden erst in `partie.py` verwendet.
