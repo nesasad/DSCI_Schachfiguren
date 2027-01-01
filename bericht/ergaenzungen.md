@@ -96,6 +96,29 @@ Tabelle 5: Verglichene Netze
 
 Jedes Netz wird mit drei Startwerten trainiert, höchstens 40 Epochen lang. Das Training stoppt, wenn sich die Verlustfunktion auf der Validierung acht Epochen lang nicht verbessert. Unterschiede zwischen den Netzen gelten nur dann als aussagekräftig, wenn sie grösser sind als die Streuung zwischen den Startwerten. Gewählt wird das Netz mit dem höchsten mittleren Recall der zwölf Figurenklassen auf der Validierung.
 
+### Ergebnisse
+
+Tabelle 6: Ergebnisse der drei Netze, Mittelwert ± Standardabweichung über drei Startwerte
+
+| Netz | Teil | Genauigkeit | Figuren richtig | Mittlerer Recall |
+|---|---|---|---|---|
+| A | Training | 98.7 ± 0.2 % | 97.9 ± 0.2 % | 97.5 ± 0.6 % |
+| A | Validierung | 98.3 ± 0.1 % | 96.9 ± 0.2 % | 95.3 ± 0.3 % |
+| B | Training | 99.6 ± 0.1 % | 99.3 ± 0.2 % | 99.3 ± 0.3 % |
+| B | Validierung | 99.3 ± 0.4 % | 98.9 ± 0.8 % | 98.3 ± 1.2 % |
+| C | Training | 99.1 ± 0.6 % | 98.5 ± 1.2 % | 98.3 ± 1.3 % |
+| C | Validierung | 98.8 ± 0.4 % | 97.8 ± 0.8 % | 97.2 ± 0.7 % |
+
+Netz A ist auf der Validierung am schwächsten. Netz B erreicht den höchsten mittleren Recall und wird nach der festgelegten Regel gewählt. Sein Vorsprung auf Netz C beträgt 1.0 Prozentpunkte und ist kleiner als die Streuung von Netz B (1.2).
+
+Das Training wurde zweimal vollständig mit demselben Code ausgeführt. Im ersten Lauf lag Netz C vorne (98.0 ± 1.1 % gegenüber 97.2 ± 0.3 % bei Netz B), im zweiten Netz B. Trotz fester Startwerte sind die Ergebnisse auf der GPU also nicht exakt wiederholbar. Zwischen B und C lässt sich kein Unterschied belegen, Netz A ist in beiden Läufen das schwächste. Berichtet wird der zweite Lauf, weil das gespeicherte Modell daraus stammt. Für Netz B spricht zusätzlich, dass es weniger als halb so viele Gewichte hat wie Netz C.
+
+Das erwartete Overfitting bei Netz C zeigt sich auf der Validierung nicht deutlich: Der mittlere Recall liegt dort 1.1 Prozentpunkte unter dem Training, bei Netz B sind es 1.0 und bei Netz A 2.2. Weil die Validierung den Trainingsfotos stark ähnelt, schliesst das Overfitting auf neue Aufnahmen nicht aus. Bei Netz A lag die beste Epoche in allen Läufen bei 38 oder 39 von höchstens 40, es hätte mit mehr Epochen eventuell noch etwas zugelegt.
+
+Gespeichert wurde wie festgelegt der erste Startwert von Netz B. Er erreicht 96.9 % mittleren Recall und ist der schwächste der drei Läufe (99.1 % und 98.8 % bei den anderen).
+
+Abbildung: `4_training/ausgabe/modellvergleich.png` (Lernkurven und Vergleich)
+
 ## 4. Evaluationskonzept (neues Kapitel 6)
 
 Notebook: evaluation_cnn.ipynb
@@ -112,11 +135,25 @@ Diese Fotos werden erst ausgewertet, wenn Netz und Einstellungen feststehen, und
 
 ## 5. Offene Punkte
 
-- [ ] Drei Netze auf Kaggle trainieren, danach Ergebnisse und Lernkurven in Kapitel 5 ergänzen
+- [x] Drei Netze auf Kaggle trainieren, danach Ergebnisse in Kapitel 5 ergänzen
+- [ ] `training_cnn.ipynb` im Projekt durch die ausgeführte Version des zweiten Kaggle-Laufs ersetzen (enthält noch die Ausgaben des ersten)
+- [ ] `gegenversuch_parkett.ipynb` auf Kaggle ausführen und über Dropout entscheiden, **bevor** die Testfotos ausgewertet werden
+- [ ] `training_cnn.ipynb` nach dem Entscheid über Dropout nochmals auf Kaggle ausführen, damit Loss-Kurven und Konfusionsmatrix entstehen. Modell, Tabelle 6 und Abbildungen müssen danach aus demselben Lauf stammen
 - [ ] Testfotos aufnehmen und beschriften, nach der Modellwahl einmal auswerten, danach Kapitel 6 ergänzen
 - [ ] Mindestleistung für die Anwendung festlegen und begründen
 - [ ] Diskussion schreiben
 - [ ] Korrekturen aus Abschnitt 1 in Word übernehmen, Tabellennummern und Inhaltsverzeichnis aktualisieren
+
+### Lücken gegenüber dem Bewertungsraster (`P_Modulbewertung_DSCI.pdf`), Stand Bericht V7
+
+- [ ] Vollendungsgrad (6/21) und Konfusionsmatrix (1/21): Matrizen für Training **und** Test zeigen und diskutieren. Blockiert durch die fehlenden Testfotos
+- [ ] Evaluation des Anwendungsfalls (5/21): Metrik wählen und begründen, Mindestleistung herleiten, Folgen von Fehlklassifikationen, Precision und Recall pro Klasse, Precision-Recall-Kurven
+- [ ] Zwischenschritte der Bildverarbeitung (3/21): V7 beschreibt nur den Zuschnitt mit Hough. Das CNN lernt aber mit freigestellten Figuren (3D-Quader und SAM 2). Dieses Verfahren mit Beispielbildern und Parametern beschreiben
+- [ ] Anwendungsorientierung (2/21): Stakeholder und Betroffene von Fehlern nennen, Aufwand mit und ohne KI vergleichen
+- [ ] Modellierung (2/21): Abschnitt 3 dieser Datei in den Bericht übernehmen
+- [ ] Diskussion (2/21): Reife der Anwendung, realistischer Einsatz, Weiterentwicklung
+- [ ] Verlustfunktion im Bericht nicht als Metrik angeben, Loss-Kurven höchstens zur Erklärung von Overfitting
+- [ ] Umfang rund 15 Seiten einhalten, dafür Clustering und Labeling kürzen
 
 ## 6. Protokoll
 
@@ -178,3 +215,38 @@ Alle 17 Fehler des einfachen Modells auf den Parkettfotos von Hand durchgesehen 
 Ordner innerhalb der Arbeitsschritte mit Buchstaben gegliedert: `2_figurenextraktion/` in `a_hough`, `b_aufrecht`, `c_quader` und `d_vergleich`, `3_labeling/` in `a_clustering` und `b_clip`, `4_training/` in `a_cnn` und `b_yolo`. Dateinamen sind gleich geblieben, die Pfade in Notebooks und Skripten sind angepasst. Frühere Einträge in diesem Protokoll nennen noch die alten Ordner.
 
 Verfahrensvergleich mit Abbildungen ergänzt (`2_figurenextraktion/d_vergleich/vergleich_verfahren.ipynb`): Balkendiagramm, dieselben Figuren in allen vier Zuschnitten, Trefferquote pro Figurenart und pro Foto, Konfusionsmatrizen und direkter Vergleich der zwei besten Verfahren. Die Werte sind unverändert. Neu sichtbar: Der Vorsprung des freigestellten Quaders entsteht auf den drei flacheren Fotos (93 gegenüber 87 von 96 Figuren), auf dem schrägsten Foto verschwindet er fast (23 gegenüber 22 von 32). Offen: Beim Abtrennen der Nachbarfiguren verlieren zwei Damen in IMG_5242 die Krone. Diese Bilder gehören zu den Trainingsdaten des CNN, die übrigen Fotos sind darauf noch nicht geprüft.
+
+### 01.01.2027
+
+CNN-Training auf Kaggle zweimal vollständig gelaufen (je 3 Netze, 3 Startwerte, gleicher Code). Mittlerer Recall auf der Validierung:
+
+| Netz | Erster Lauf | Zweiter Lauf |
+|---|---|---|
+| A | 94.6 ± 0.7 % | 95.3 ± 0.3 % |
+| B | 97.2 ± 0.3 % | 98.3 ± 1.2 % |
+| C | 98.0 ± 1.1 % | 97.2 ± 0.7 % |
+
+Massgebend ist der zweite Lauf, aus ihm stammen Modell (Netz B, Startwert 0), `modellvergleich.csv` und `modellvergleich.png` in `4_training/ausgabe/`. Die Ausgaben in `training_cnn.ipynb` stammen noch aus dem ersten Lauf.
+
+Gegenversuch ohne Parkettfotos als Notebook erstellt (`4_training/a_cnn/gegenversuch_parkett.ipynb`): Netze A, B und C sowie B und C mit 50 % Dropout nach der Dense-Schicht, je drei Startwerte, Training auf 88 Marmorfotos, Prüfung auf den 4 Parkettfotos. Regel, vor dem Lauf festgelegt: Dropout wird nur übernommen, wenn der mittlere Recall von Netz B (gespeichertes Modell) auf Parkett steigt und der Vorsprung grösser ist als die grössere der beiden Standardabweichungen. Das Notebook lief lokal im Probelauf, Messwerte gibt es erst nach dem Lauf auf Kaggle. Sie ersetzen dann die Zahlen aus dem Vorversuch vom 28.12.2026 (47 bis 70 %) in Abschnitt 4.
+
+Loss-Kurven (Abschnitt 5) und Konfusionsmatrix auf der Validierung (Abschnitt 7) in `training_cnn.ipynb` ergänzt, wie in der Vorlage des Dozenten (`giraffenpuzzle-training.ipynb`). Netze und Training sind unverändert. Das Notebook lief lokal im Probelauf, die neuen Zellen haben noch keine Ausgaben. Die Abbildungen `loss_kurven.png` und `konfusion_validierung.png` entstehen beim nächsten Lauf auf Kaggle.
+
+Projekt mit dem Bewertungsraster des Dozenten abgeglichen, Grundlage war Bericht V7. Die Lücken stehen in Abschnitt 5.
+
+Grad-CAM für die Fehlerbilder in `evaluation_cnn.ipynb` ergänzt (Ende von Abschnitt 6, Abbildung `grad_cam.png`). Eine Kopie des Notebooks lief lokal vollständig durch, im Projekt hat es noch keine Ausgaben. Beobachtung auf der Validierung (kein Test, 8 von 10 Fehlern): Bei zwei schwarzen Läufern (IMG_5210, IMG_5226) zeigt das Bild auch Nachbarfiguren, und das Netz reagiert für «König» teilweise auf die Figur dahinter. In mehreren anderen Bildern liegen die Schwerpunkte am Rand der Figur oder der Maske. Das sind Hinweise, keine Beweise.
+
+Auswertung unabhängig von der Keras-Version gemacht: Im gespeicherten Modell ist für Spiegeln und Drehen `training: True` festgehalten. Keras 3.13.2 (Kaggle) wendet beides beim Auswerten trotzdem nicht an, Keras 3.16 (lokal) schon, die Ergebnisse schwanken dort von Lauf zu Lauf. `evaluation_cnn.ipynb` entfernt die zwei Schichten jetzt nach dem Laden. Danach liefern beide Versionen dieselben Werte (mittlerer Recall auf der Validierung 96.9 %, wie auf Kaggle). Tabelle 6 ist nicht betroffen.
+
+Fehlerbild zum YOLO-Gegenversuch erklärt (`4_training/b_yolo/training_yolo.ipynb`, Abschnitt 6, kurzer Text über der Abbildung). Messwerte und Code sind unverändert. Text für den Bericht:
+
+> Ein Feld gilt als falsch, wenn die Vorhersage nicht mit dem Label übereinstimmt. Das Modell hat dann eine Figur übersehen, verwechselt oder auf einem leeren Feld eine Figur gemeldet. Ohne Parkettfotos im Training sind auf den vier Parkettfotos 71 von 256 Feldern falsch, im Schnitt 17.8 pro Brett. 70 dieser Fehler betreffen Felder mit einer Figur, nur einer ein leeres Feld. Richtig erkannt werden 58 von 128 Figuren (45 %), auf der Validierung sind es 99.8 %. Die Validierung zeigt allerdings fast dieselbe Stellung wie das Training. Der hohe Wert belegt deshalb nicht, dass YOLO beliebige Stellungen erkennt.
+
+| Parkettfoto | Falsche Felder von 64 |
+|---|---|
+| IMG_5239 2 (Weiss oben, wie im Training) | 11 |
+| IMG_5240 | 19 |
+| IMG_5241 | 20 |
+| IMG_5242 | 21 |
+
+Stellung und Untergrund sind auf allen vier Fotos neu, auf drei davon auch die Blickrichtung. Wie viel jeder Unterschied ausmacht, lässt sich mit vier Fotos nicht trennen.
