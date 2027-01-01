@@ -102,22 +102,28 @@ Tabelle 6: Ergebnisse der drei Netze, Mittelwert ± Standardabweichung über dre
 
 | Netz | Teil | Genauigkeit | Figuren richtig | Mittlerer Recall |
 |---|---|---|---|---|
-| A | Training | 98.7 ± 0.2 % | 97.9 ± 0.2 % | 97.5 ± 0.6 % |
+| A | Training | 98.7 ± 0.3 % | 97.7 ± 0.5 % | 97.4 ± 0.5 % |
 | A | Validierung | 98.3 ± 0.1 % | 96.9 ± 0.2 % | 95.3 ± 0.3 % |
-| B | Training | 99.6 ± 0.1 % | 99.3 ± 0.2 % | 99.3 ± 0.3 % |
-| B | Validierung | 99.3 ± 0.4 % | 98.9 ± 0.8 % | 98.3 ± 1.2 % |
-| C | Training | 99.1 ± 0.6 % | 98.5 ± 1.2 % | 98.3 ± 1.3 % |
-| C | Validierung | 98.8 ± 0.4 % | 97.8 ± 0.8 % | 97.2 ± 0.7 % |
+| B | Training | 99.4 ± 0.1 % | 99.0 ± 0.1 % | 98.6 ± 0.3 % |
+| B | Validierung | 99.1 ± 0.3 % | 98.4 ± 0.6 % | 97.8 ± 1.0 % |
+| C | Training | 99.2 ± 0.5 % | 98.9 ± 1.0 % | 98.6 ± 1.1 % |
+| C | Validierung | 99.1 ± 0.1 % | 98.4 ± 0.1 % | 97.2 ± 0.5 % |
 
-Netz A ist auf der Validierung am schwächsten. Netz B erreicht den höchsten mittleren Recall und wird nach der festgelegten Regel gewählt. Sein Vorsprung auf Netz C beträgt 1.0 Prozentpunkte und ist kleiner als die Streuung von Netz B (1.2).
+Netz A ist auf der Validierung am schwächsten. Netz B erreicht den höchsten mittleren Recall und wird nach der festgelegten Regel gewählt. Sein Vorsprung auf Netz C beträgt 0.6 Prozentpunkte und ist kleiner als die Streuung von Netz B (1.0).
 
-Das Training wurde zweimal vollständig mit demselben Code ausgeführt. Im ersten Lauf lag Netz C vorne (98.0 ± 1.1 % gegenüber 97.2 ± 0.3 % bei Netz B), im zweiten Netz B. Trotz fester Startwerte sind die Ergebnisse auf der GPU also nicht exakt wiederholbar. Zwischen B und C lässt sich kein Unterschied belegen, Netz A ist in beiden Läufen das schwächste. Berichtet wird der zweite Lauf, weil das gespeicherte Modell daraus stammt. Für Netz B spricht zusätzlich, dass es weniger als halb so viele Gewichte hat wie Netz C.
+Das Training wurde dreimal vollständig mit denselben Netzen und Einstellungen ausgeführt. Im ersten Lauf lag Netz C vorne (98.0 ± 1.1 % gegenüber 97.2 ± 0.3 % bei Netz B), im zweiten und dritten Netz B. Trotz fester Startwerte sind die Ergebnisse auf der GPU also nicht exakt wiederholbar. Zwischen B und C lässt sich kein Unterschied belegen, Netz A ist in allen drei Läufen das schwächste. Berichtet wird der dritte Lauf, weil das gespeicherte Modell und alle Abbildungen daraus stammen. Für Netz B spricht zusätzlich, dass es weniger als halb so viele Gewichte hat wie Netz C.
 
-Das erwartete Overfitting bei Netz C zeigt sich auf der Validierung nicht deutlich: Der mittlere Recall liegt dort 1.1 Prozentpunkte unter dem Training, bei Netz B sind es 1.0 und bei Netz A 2.2. Weil die Validierung den Trainingsfotos stark ähnelt, schliesst das Overfitting auf neue Aufnahmen nicht aus. Bei Netz A lag die beste Epoche in allen Läufen bei 38 oder 39 von höchstens 40, es hätte mit mehr Epochen eventuell noch etwas zugelegt.
+Das erwartete Overfitting bei Netz C zeigt sich auf der Validierung nicht deutlich: Der mittlere Recall liegt dort 1.3 Prozentpunkte unter dem Training, bei Netz B sind es 0.7 und bei Netz A 2.1. Weil die Validierung den Trainingsfotos stark ähnelt, schliesst das Overfitting auf neue Aufnahmen nicht aus. Bei Netz A lag die beste Epoche in zwei der drei Trainings bei 39 von höchstens 40, es hätte mit mehr Epochen eventuell noch etwas zugelegt.
 
-Gespeichert wurde wie festgelegt der erste Startwert von Netz B. Er erreicht 96.9 % mittleren Recall und ist der schwächste der drei Läufe (99.1 % und 98.8 % bei den anderen).
+Gespeichert wurde wie festgelegt der erste Startwert von Netz B. Er erreicht 98.1 % mittleren Recall und liegt zwischen den beiden anderen (98.7 % und 96.7 %).
 
-Abbildung: `4_training/ausgabe/modellvergleich.png` (Lernkurven und Vergleich)
+Auf der Validierung bestimmt das gespeicherte Modell 889 von 896 Feldern richtig. Sechs der sieben Fehler betreffen schwarze Figuren: Vier wurden als schwarzer König erkannt (zwei Springer, ein Läufer, ein Bauer), zwei als schwarzer Bauer (ein Turm, eine Dame). Beim siebten Fehler wurde auf einem leeren Feld ein weisser Turm gemeldet. Alle weissen Figuren sind richtig. Das ist keine Testgenauigkeit, weil die Validierung für Early Stopping und Modellwahl verwendet wurde.
+
+Abbildungen in `4_training/ausgabe/`:
+
+- `modellvergleich.png` (Lernkurven und Vergleich)
+- `loss_kurven.png` (nur zur Erklärung von Overfitting)
+- `konfusion_validierung.png` (freiwillig, klar als Validierung beschriften)
 
 ## 4. Evaluationskonzept (neues Kapitel 6)
 
@@ -129,16 +135,17 @@ Die Genauigkeit über alle Felder reicht als Kennzahl nicht aus, weil die Hälft
 
 Zusätzlich wird die Kalibrierung geprüft, also ob die vom Netz ausgegebene Sicherheit mit dem Anteil richtiger Felder übereinstimmt. Das ist nötig, weil die Anwendung unsichere Felder zurückweisen und von Hand prüfen lassen kann. Der Kalibrierungsfehler ist der mittlere Abstand zwischen Sicherheit und Anteil richtiger Felder, gewichtet nach der Anzahl Felder. Er wird für alle Felder und für die Figuren allein ausgewiesen.
 
-Die Validierung eignet sich für den Vergleich der Netze, aber nicht als Schätzung für neue Aufnahmen. In einem Vorversuch erkannten die Netze auf der Validierung 87 bis 97 % der Figuren. Auf den Parkettfotos, die dafür aus dem Training genommen wurden, waren es 47 bis 70 %. Über die Eignung für die Anwendung entscheiden deshalb neue Testfotos.
+Die Validierung eignet sich für den Vergleich der Netze, aber nicht als Schätzung für neue Aufnahmen. Das zeigt ein Gegenversuch ohne die vier Parkettfotos im Training (`gegenversuch_parkett.ipynb`): Auf der Validierung erkennen die Netze A, B und C im Mittel 97 bis 99 % der Figuren, auf den Parkettfotos nur 65 bis 67 %. Untergrund und Stellung sind dort gleichzeitig anders, die Ursache lässt sich deshalb nicht trennen. Dropout (50 % nach der Dense-Schicht) verbesserte den mittleren Recall von Netz B auf Parkett nicht (56.9 ± 3.1 % statt 57.6 ± 4.4 %) und wird nach der vorher festgelegten Regel nicht übernommen. Über die Eignung für die Anwendung entscheiden deshalb neue Testfotos.
 
 Diese Fotos werden erst ausgewertet, wenn Netz und Einstellungen feststehen, und nur einmal. Das Netz lernt bei der Auswertung nichts dazu. Würde es aber nach dem Test angepasst und nochmals getestet, wäre die Auswahl auf diese Fotos abgestimmt und das Ergebnis zu günstig.
 
 ## 5. Offene Punkte
 
 - [x] Drei Netze auf Kaggle trainieren, danach Ergebnisse in Kapitel 5 ergänzen
-- [ ] `training_cnn.ipynb` im Projekt durch die ausgeführte Version des zweiten Kaggle-Laufs ersetzen (enthält noch die Ausgaben des ersten)
-- [ ] `gegenversuch_parkett.ipynb` auf Kaggle ausführen und über Dropout entscheiden, **bevor** die Testfotos ausgewertet werden
-- [ ] `training_cnn.ipynb` nach dem Entscheid über Dropout nochmals auf Kaggle ausführen, damit Loss-Kurven und Konfusionsmatrix entstehen. Modell, Tabelle 6 und Abbildungen müssen danach aus demselben Lauf stammen
+- [x] Ausgaben des zweiten Kaggle-Laufs in `training_cnn.ipynb` übernehmen
+- [x] `gegenversuch_parkett.ipynb` auf Kaggle ausführen und über Dropout entscheiden, **bevor** die Testfotos ausgewertet werden
+- [x] `training_cnn.ipynb` nach dem Entscheid über Dropout nochmals auf Kaggle ausführen. Modell, Tabelle 6 und Abbildungen stammen neu aus dem dritten Lauf
+- [x] Ausgaben des dritten Kaggle-Laufs in `training_cnn.ipynb` übernehmen
 - [ ] Testfotos aufnehmen und beschriften, nach der Modellwahl einmal auswerten, danach Kapitel 6 ergänzen
 - [ ] Mindestleistung für die Anwendung festlegen und begründen
 - [ ] Diskussion schreiben
@@ -226,7 +233,7 @@ CNN-Training auf Kaggle zweimal vollständig gelaufen (je 3 Netze, 3 Startwerte,
 | B | 97.2 ± 0.3 % | 98.3 ± 1.2 % |
 | C | 98.0 ± 1.1 % | 97.2 ± 0.7 % |
 
-Massgebend ist der zweite Lauf, aus ihm stammen Modell (Netz B, Startwert 0), `modellvergleich.csv` und `modellvergleich.png` in `4_training/ausgabe/`. Die Ausgaben in `training_cnn.ipynb` stammen noch aus dem ersten Lauf.
+Massgebend ist der zweite Lauf, aus ihm stammen Modell (Netz B, Startwert 0), `modellvergleich.csv` und `modellvergleich.png` in `4_training/ausgabe/`. Die Ausgaben in `training_cnn.ipynb` stammen ebenfalls aus dem zweiten Lauf. Sie wurden in die Zellen mit gleichem Code übertragen, Loss-Kurven und Konfusionsmatrix haben noch keine Ausgabe.
 
 Gegenversuch ohne Parkettfotos als Notebook erstellt (`4_training/a_cnn/gegenversuch_parkett.ipynb`): Netze A, B und C sowie B und C mit 50 % Dropout nach der Dense-Schicht, je drei Startwerte, Training auf 88 Marmorfotos, Prüfung auf den 4 Parkettfotos. Regel, vor dem Lauf festgelegt: Dropout wird nur übernommen, wenn der mittlere Recall von Netz B (gespeichertes Modell) auf Parkett steigt und der Vorsprung grösser ist als die grössere der beiden Standardabweichungen. Das Notebook lief lokal im Probelauf, Messwerte gibt es erst nach dem Lauf auf Kaggle. Sie ersetzen dann die Zahlen aus dem Vorversuch vom 28.12.2026 (47 bis 70 %) in Abschnitt 4.
 
@@ -250,3 +257,25 @@ Fehlerbild zum YOLO-Gegenversuch erklärt (`4_training/b_yolo/training_yolo.ipyn
 | IMG_5242 | 21 |
 
 Stellung und Untergrund sind auf allen vier Fotos neu, auf drei davon auch die Blickrichtung. Wie viel jeder Unterschied ausmacht, lässt sich mit vier Fotos nicht trennen.
+
+Gegenversuch auf Kaggle gelaufen, Ausgaben in `gegenversuch_parkett.ipynb` übernommen. Mittelwert ± Standardabweichung über drei Startwerte:
+
+| Variante | Mittlerer Recall, Validierung | Mittlerer Recall, Parkett | Figuren richtig, Parkett |
+|---|---|---|---|
+| A | 94.8 ± 1.7 % | 57.9 ± 2.9 % | 65.4 ± 2.0 % |
+| B | 97.3 ± 1.3 % | 57.6 ± 4.4 % | 67.2 ± 2.8 % |
+| C | 97.5 ± 0.6 % | 58.3 ± 3.2 % | 66.4 ± 1.6 % |
+| B + Dropout | 98.2 ± 1.1 % | 56.9 ± 3.1 % | 68.8 ± 3.4 % |
+| C + Dropout | 98.3 ± 0.2 % | 59.6 ± 0.3 % | 68.8 ± 1.4 % |
+
+Entscheid nach der festgelegten Regel: Dropout wird nicht übernommen (Vorsprung bei Netz B −0.7 Prozentpunkte, verlangt waren mehr als 4.4). Auf Parkett unterscheiden sich die Netze nicht erkennbar. Die Werte ersetzen die Zahlen aus dem Vorversuch vom 28.12.2026 in Abschnitt 4. Sie beruhen auf nur vier Fotos einer einzigen Stellung und sind keine Testgenauigkeit.
+
+Dritter vollständiger Lauf von `training_cnn.ipynb` auf Kaggle, erstmals mit Loss-Kurven und Konfusionsmatrix. Netze und Training sind unverändert. Mittlerer Recall auf der Validierung:
+
+| Netz | Dritter Lauf |
+|---|---|
+| A | 95.3 ± 0.3 % |
+| B | 97.8 ± 1.0 % |
+| C | 97.2 ± 0.5 % |
+
+Massgebend ist neu der dritte Lauf, aus ihm stammen auch alle Ausgaben in `training_cnn.ipynb`. Modell (Netz B, Startwert 0), Tabelle und Abbildungen in `4_training/ausgabe/` sind ersetzt, die Dateien des zweiten Laufs liegen in `4_training/ausgabe/lauf_2/` (Modell dort umbenannt in `model_Schach_lauf2.keras`, damit `evaluation_cnn.ipynb` es nicht lädt). Die früheren Einträge von heute zum gespeicherten Modell (mittlerer Recall 96.9 %, Beobachtungen mit Grad-CAM) beziehen sich auf das Modell des zweiten Laufs und müssen mit dem neuen Modell wiederholt werden.
