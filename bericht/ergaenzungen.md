@@ -139,6 +139,42 @@ Die Validierung eignet sich für den Vergleich der Netze, aber nicht als Schätz
 
 Diese Fotos werden erst ausgewertet, wenn Netz und Einstellungen feststehen, und nur einmal. Das Netz lernt bei der Auswertung nichts dazu. Würde es aber nach dem Test angepasst und nochmals getestet, wäre die Auswahl auf diese Fotos abgestimmt und das Ergebnis zu günstig.
 
+### Mindestleistung (vor der Auswertung der Testfotos festgelegt)
+
+Zum Mitschreiben einer Partie muss das System pro Feld nur leer, weiss oder schwarz unterscheiden, denn die Figurenart folgt aus der Startstellung und den Zügen. Die Figurenart zählt bei der Startprüfung und beim Erfassen einer einzelnen Stellung. Deshalb gelten zwei Metriken mit je einem Mindestwert (Nummer der Tabelle beim Einfügen vergeben).
+
+| Metrik | Mindestwert | Herleitung | Im Testset höchstens |
+|---|---|---|---|
+| Felder richtig als leer, weiss oder schwarz erkannt | 99.5 % | Korrigieren dauert nicht länger als Abtippen | 3 Fehler auf 640 Feldern |
+| Figuren mit richtiger Farbe und Art | 95 % | im Mittel 1.6 Korrekturen pro Startstellung, rund 19 Sekunden | 10 Fehler auf 202 Figuren |
+
+**Zu 99.5 %:** Eine Partie mit 80 Halbzügen abzutippen dauert bei 4 Sekunden pro Halbzug 320 Sekunden. Eine Rückfrage des Systems kostet rund 12 Sekunden. Der Nutzen ist ab 27 Rückfragen pro Partie weg. Beide Zeiten sind geschätzt und nicht gemessen. Wie viele Rückfragen entstehen, zeigt eine Simulation mit der Partieverfolgung (`partie.py`) auf fünf Meisterpartien mit je 40 Durchläufen:
+
+| Felder richtig | Rückfragen pro 80 Halbzüge, ungünstiger Fall | Rückfragen, günstiger Fall |
+|---|---|---|
+| 99.9 % | 4.9 | 0.1 |
+| 99.5 % | 21.3 | 0.5 |
+| 99.0 % | 37.2 | 1.2 |
+| 98.0 % | 57.7 | 2.5 |
+
+Im ungünstigen Fall ist das Modell bei Fehlern sehr sicher, und die Fehler treten auf jedem Foto an anderen Stellen auf. Im günstigen Fall ist es bei Fehlern unsicher (60 %). Massgebend ist der ungünstige Fall.
+
+**Zu 95 %:** Bei 99.5 % richtigen Feldern dauern die Rückfragen im ungünstigen Fall rund 256 Sekunden. Mit 19 Sekunden für die Startstellung sind es 275 Sekunden, also weniger als die 320 Sekunden für das Abtippen. Ab rund 14 Sekunden pro Korrektur ist der Vorteil weg.
+
+Textvorschlag für den Bericht:
+
+> Betroffen von Fehlern ist zuerst der Vereinsspieler, der seine Partie auswerten will. Meldet das System während der Partie eine Unstimmigkeit, wird auch der Gegner unterbrochen. Der Aufwand ohne KI ist das Abtippen der Züge. Bei 80 Halbzügen und geschätzten 4 Sekunden pro Halbzug sind das 320 Sekunden. Das System lohnt sich nur, wenn die Korrekturen weniger Zeit kosten.
+>
+> Die Fehler haben unterschiedliche Folgen. Wird ein Feld falsch als leer, weiss oder schwarz gelesen, passt das Bild oft zu keinem legalen Zug, und das System fragt nach. Das kann bei jedem Zug passieren. Wird nur die Figurenart verwechselt, etwa Läufer und Bauer, stört das die Zugverfolgung nicht, weil die Art aus der Startstellung bekannt ist. Der Fehler muss aber einmal bei der Startprüfung korrigiert werden. Für beide Fälle gilt deshalb ein eigener Mindestwert.
+>
+> Für die Belegung der Felder verlange ich 99.5 % richtige Felder. In einer Simulation mit fünf Meisterpartien und je 40 Durchläufen löste diese Genauigkeit im ungünstigen Fall 21 Rückfragen pro 80 Halbzüge aus. Bei geschätzten 12 Sekunden pro Rückfrage sind das rund 256 Sekunden. Bei 99 % wären es 37 Rückfragen und rund 446 Sekunden, also mehr als beim Abtippen.
+>
+> Für die Figuren verlange ich 95 % mit richtiger Farbe und Art. In der Startstellung mit 32 Figuren sind dann im Mittel 1.6 Figuren zu korrigieren, was rund 19 Sekunden dauert. Zusammen mit den Rückfragen ergeben sich 275 Sekunden. Die Reserve gegenüber dem Abtippen beträgt 45 Sekunden und ist klein. Ab rund 14 Sekunden pro Korrektur ist der Vorteil weg. Beide Zeiten sind geschätzt und nicht gemessen.
+>
+> Precision und Recall werden pro Klasse ausgewiesen, aber nicht unterschiedlich gewichtet. Wird ein Läufer als Bauer erkannt, sinkt der Recall des Läufers und die Precision des Bauern, zu korrigieren ist trotzdem nur eine Figur. Die Genauigkeit über alle 13 Klassen eignet sich nicht als Mindestwert, weil leere Felder den Wert anheben.
+>
+> Beide Mindestwerte wurden vor der Auswertung der Testfotos festgelegt. Im Testset sind damit höchstens 3 Fehler auf 640 Feldern und 10 Fehler auf 202 Figuren zulässig. Zehn Fotos reichen nicht aus, um 99.5 % statistisch zu belegen. Die Werte gelten zudem nur für richtig gefundene Bretter. Die automatische Brettsuche gelang bei 5 der 10 Testfotos, bei den übrigen wurden die Ecken von Hand gesetzt.
+
 ## 5. Offene Punkte
 
 - [x] Drei Netze auf Kaggle trainieren, danach Ergebnisse in Kapitel 5 ergänzen
@@ -147,7 +183,8 @@ Diese Fotos werden erst ausgewertet, wenn Netz und Einstellungen feststehen, und
 - [x] `training_cnn.ipynb` nach dem Entscheid über Dropout nochmals auf Kaggle ausführen. Modell, Tabelle 6 und Abbildungen stammen neu aus dem dritten Lauf
 - [x] Ausgaben des dritten Kaggle-Laufs in `training_cnn.ipynb` übernehmen
 - [ ] Testfotos aufnehmen und beschriften, nach der Modellwahl einmal auswerten, danach Kapitel 6 ergänzen
-- [ ] Mindestleistung für die Anwendung festlegen und begründen
+- [x] Mindestleistung für die Anwendung festlegen und begründen (99.5 % leer/weiss/schwarz, 95 % Figuren)
+- [ ] Freiwillig: geschätzte Zeiten für Abtippen (4 s pro Halbzug) und Korrigieren (12 s) selbst stoppen, **bevor** die Testfotos ausgewertet werden
 - [ ] Diskussion schreiben
 - [ ] Korrekturen aus Abschnitt 1 in Word übernehmen, Tabellennummern und Inhaltsverzeichnis aktualisieren
 
@@ -279,3 +316,15 @@ Dritter vollständiger Lauf von `training_cnn.ipynb` auf Kaggle, erstmals mit Lo
 | C | 97.2 ± 0.5 % |
 
 Massgebend ist neu der dritte Lauf, aus ihm stammen auch alle Ausgaben in `training_cnn.ipynb`. Modell (Netz B, Startwert 0), Tabelle und Abbildungen in `4_training/ausgabe/` sind ersetzt, die Dateien des zweiten Laufs liegen in `4_training/ausgabe/lauf_2/` (Modell dort umbenannt in `model_Schach_lauf2.keras`, damit `evaluation_cnn.ipynb` es nicht lädt). Die früheren Einträge von heute zum gespeicherten Modell (mittlerer Recall 96.9 %, Beobachtungen mit Grad-CAM) beziehen sich auf das Modell des zweiten Laufs und müssen mit dem neuen Modell wiederholt werden.
+
+Testset erstellt (`1_bilderhebung/testset/`, Skript `testset_erstellen.py`): 10 Fotos mit 10 verschiedenen realistischen Stellungen, keine davon im Training. 640 Felder, davon 202 mit Figur. Untergrund: 4 dunkel (im Training nicht vorhanden), 3 Marmor, 3 Parkett. Dame und König kommen je 10-mal pro Farbe vor, Springer je 8-mal. Das CNN wurde auf diesen Fotos noch nicht ausgewertet.
+
+Labels aus den aufgebauten Stellungen, jedes Brett am Foto kontrolliert.
+
+Die automatische Brettsuche fand das Spielfeld nur auf 5 der 10 Testfotos. Bei IMG_5737, 5759, 5760, 5761 und 5767 brach sie ab, dort sind die Ecken von Hand gesetzt. Die Testwerte des CNN gelten deshalb nur bei richtig gefundenem Brett. Für die Anwendung zählt diese Einschränkung zusätzlich und gehört in die Diskussion. Vor der Auswertung noch festzulegen: die Mindestleistung.
+
+Mindestleistung als Vorschlag hergeleitet (Abschnitt 4), vor der Auswertung der Testfotos. Die Validierungsergebnisse waren dabei schon bekannt. Die Simulation lief in einem temporären Skript und liegt nicht im Repository. Offen: die angenommenen Zeiten (5 und 15 Sekunden) selbst stoppen und die Werte bestätigen. `evaluation_cnn.ipynb` berechnet leer/weiss/schwarz noch nicht.
+
+Mindestwert für die Figuren von 97 % auf 95 % geändert, weiterhin vor der Auswertung der Testfotos. Der Wert für leer/weiss/schwarz bleibt bei 99.5 %. In `evaluation_cnn.ipynb`, Abschnitt 2, stehen neu der Anteil richtiger Felder für leer/weiss/schwarz und die Auswertung nach Untergrund. Die Mindestwerte stehen nur hier und nicht im Notebook.
+
+Zeiten für die Herleitung der Mindestleistung neu geschätzt: 4 statt 5 Sekunden pro Halbzug und 12 statt 15 Sekunden pro Korrektur, weiterhin vor der Auswertung der Testfotos. Die Mindestwerte bleiben bei 99.5 % und 95 %.
