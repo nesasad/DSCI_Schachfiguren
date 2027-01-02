@@ -35,7 +35,7 @@ Vorschlag für einen zusätzlichen Absatz mit Tabelle (Nummer beim Einfügen ver
 
 ## 2. Beschriftung mit CLIP und Prüfung von Hand (neues Kapitel 4.3)
 
-Notebooks: clip_labeling.ipynb, alle_figuren_labeln.ipynb
+Notebooks: a_clip_labeling.ipynb, b_alle_figuren_labeln.ipynb
 
 Im dritten Versuch wurden die Klassen als Text beschrieben, zum Beispiel «a pawn chess piece with a smooth round ball head». Das Modell SigLIP 2, das nach dem CLIP-Prinzip arbeitet, vergleicht jedes Bild mit diesen Texten. Vorher stellt SAM 2 die Figur frei, damit die Feldfarbe das Ergebnis nicht beeinflusst. Weil das Modell einzelne Beschreibungen bei jedem Bild bevorzugt, wird diese Vorliebe geschätzt und abgezogen. Ein EM-Verfahren sorgt danach dafür, dass ähnlich aussehende Bilder dasselbe Label erhalten.
 
@@ -61,7 +61,7 @@ Bei verdeckten Figuren bleibt eine Schwierigkeit bestehen. Das Label nennt die F
 
 Auch ohne Verdeckung ist die freigestellte Figur nicht immer vollständig. SAM 2 erfasst teilweise nur den Fuss, obwohl der Kopf im Foto gut sichtbar ist, zum Beispiel beim weissen König auf IMG_5199. Von den 3392 Figuren haben 6 eine leere Maske. Bei ihnen wird ersatzweise der ganze Raum über dem Feld gezeigt, samt Nachbarfiguren. Weitere 38 Masken sind auffällig klein, das heisst unter 70 % der mittleren Fläche (Median) derselben Figurenart im selben Foto. Zusammen sind das 1.3 % der Figuren. Der Wert ist eine Näherung, denn einige dieser Figuren sind trotzdem vollständig, und Masken mit der falschen Figur werden so nicht zuverlässig gefunden. Die Bilder bleiben in Training und Validierung, weil solche Fehler auch bei neuen Fotos zu erwarten sind.
 
-Geeignete Abbildung: `3_labeling/2_clip/nachfrage.png`
+Geeignete Abbildung: `3_labeling/b_clip/b_nachfrage.png`
 
 ## 3. Modellierung (neues Kapitel 5)
 
@@ -69,7 +69,7 @@ Notebook: training_cnn.ipynb
 
 ### Daten und Aufteilung
 
-Das Netz erhält die freigestellten Figuren auf grauem Grund, verkleinert auf 96×96 Pixel. Aufgeteilt wurde nach Stellung und nicht zufällig nach Bildern, weil sonst fast gleiche Aufnahmen derselben Figur in beiden Teilen lägen (Tabelle 4). Ein Testset gibt es noch nicht. Die Testfotos werden separat aufgenommen und erst nach der Modellwahl einmal ausgewertet.
+Das Netz erhält die freigestellten Figuren auf grauem Grund, verkleinert auf 96×96 Pixel. Aufgeteilt wurde nach Stellung und nicht zufällig nach Bildern, weil sonst fast gleiche Aufnahmen derselben Figur in beiden Teilen lägen (Tabelle 4). Das Testset besteht aus zehn separat aufgenommenen Fotos mit anderen Stellungen. Es wurde erst nach der Modellwahl einmal ausgewertet (Kapitel 6).
 
 Tabelle 4: Aufteilung der Felder
 
@@ -175,6 +175,57 @@ Textvorschlag für den Bericht:
 >
 > Beide Mindestwerte wurden vor der Auswertung der Testfotos festgelegt. Im Testset sind damit höchstens 3 Fehler auf 640 Feldern und 10 Fehler auf 202 Figuren zulässig. Zehn Fotos reichen nicht aus, um 99.5 % statistisch zu belegen. Die Werte gelten zudem nur für richtig gefundene Bretter. Die automatische Brettsuche gelang bei 5 der 10 Testfotos, bei den übrigen wurden die Ecken von Hand gesetzt.
 
+### Testergebnis
+
+Lauf auf Kaggle vom 01.01.2027, Netz B (Startwert 0, dritter Trainingslauf), 10 Testfotos mit 640 Feldern und 202 Figuren. In Klammern steht das 95-%-Intervall, sofern berechnet.
+
+| Metrik | Training | Test | Mindestwert | Erreicht |
+|---|---|---|---|---|
+| Leer, weiss oder schwarz richtig | nicht ausgewiesen | 95.6 % (28 Fehler, erlaubt 3) | 99.5 % | nein |
+| Figuren richtig (Farbe und Art) | 98.9 % | 67.3 % (63.6 bis 71.9 %), 66 Fehler, erlaubt 10 | 95 % | nein |
+| Genauigkeit, alle Felder | 99.3 % | 88.6 % (85.8 bis 91.4 %) | keiner | |
+| Mittlerer Recall, Figurenklassen | 98.4 % | 54.3 % (47.4 bis 61.1 %) | keiner | |
+
+| Untergrund | Fotos | Leer/weiss/schwarz richtig | Figuren richtig |
+|---|---|---|---|
+| Marmor | 3 | 99.0 % | 68.3 % |
+| Parkett | 3 | 95.8 % | 71.4 % |
+| dunkel, nicht im Training | 4 | 93.0 % | 64.4 % |
+
+| Figur | Precision weiss | Recall weiss | Precision schwarz | Recall schwarz |
+|---|---|---|---|---|
+| Bauer | 83 % | 88 % | 93 % | 86 % |
+| Springer | 38 % | 38 % | 80 % | 50 % |
+| Läufer | 62 % | 50 % | 78 % | 54 % |
+| Turm | 35 % | 58 % | 78 % | 58 % |
+| Dame | 40 % | 20 % | 20 % | 20 % |
+| König | 50 % | 80 % | 42 % | 50 % |
+
+Ausser bei den Bauern beruhen die Werte auf nur 8 bis 13 Figuren pro Klasse.
+
+Textvorschlag für den Bericht:
+
+> Beide Mindestwerte werden auf den zehn Testfotos klar verfehlt. Bei der Belegung sind 95.6 % der Felder richtig statt der verlangten 99.5 %, bei den Figuren 67.3 % statt 95 %. Kein Brett ist fehlerfrei, im Mittel sind 7.3 von 64 Feldern falsch. Im Training erkennt dasselbe Netz 98.9 % der Figuren.
+>
+> Von den 66 falschen Figuren haben 45 die richtige Farbe, aber die falsche Art. Neun Figuren wurden übersehen, zwölf der anderen Farbe zugeordnet. Bauern werden in 86 von 99 Fällen erkannt, Damen nur in 4 von 20. Neun der 20 Damen hält das Netz für einen König. Im Training gab es von Dame und König pro Farbe je 92 Bilder, von den Bauern 736.
+>
+> Der unbekannte Untergrund erklärt den Abfall nicht allein. Auch auf Marmor, dem häufigsten Untergrund im Training, sind nur 68.3 % der Figuren richtig. Auf dunklem Untergrund sind es 64.4 %, auf Parkett 71.4 %. Bei drei oder vier Fotos pro Gruppe sind diese Unterschiede nicht gesichert.
+>
+> Die Fehlerbilder zeigen zwei Ursachen. Manche Figuren sind sauber freigestellt und werden trotzdem verwechselt. Bei anderen fehlt der Kopf, oder Teile des Bretts und der Nachbarfigur sind im Ausschnitt.
+>
+> Das Netz überschätzt seine Sicherheit. Von den 73 falschen Feldern hatten 44 eine Sicherheit von mindestens 70 %. Liesse man alle Felder unter 99 % Sicherheit von Hand prüfen, blieben 0.7 unbemerkte Fehler pro Brett, dafür wären 12.3 Nachfragen nötig.
+
+Abbildungen: Konfusionsmatrizen (Training und Test), Precision-Recall-Kurven, Kalibrierung und Fehlerbilder, alle im ausgeführten `evaluation_cnn.ipynb`.
+
+### Gerüst für die Diskussion
+
+1. **Urteil:** Das System ist in diesem Zustand nicht einsetzbar. In der Startstellung wären rund 10 von 32 Figuren zu korrigieren. Bei 95 % richtigen Feldern ergab die Simulation im ungünstigen Fall 77 Rückfragen pro 80 Halbzüge, also rund 920 Sekunden gegenüber 320 Sekunden Abtippen.
+2. **Warum Validierung und Test so weit auseinanderliegen:** Die Validierung zeigt dasselbe Brett, denselben Tisch und fast die Grundstellung. Der Gegenversuch ohne Parkettfotos hatte mit 65 bis 67 % bereits auf dieses Problem hingewiesen.
+3. **Was funktioniert:** leere Felder (431 von 438) und Bauern (86 von 99), ausserdem die Farbe der meisten Figuren.
+4. **Einschränkungen des Tests:** nur zehn Fotos, ein einziges Figurenset, bei fünf Fotos Ecken von Hand gesetzt. Mit automatischer Brettsuche wäre das Gesamtergebnis schlechter.
+5. **Weiterentwicklung:** Trainingsfotos mit vielen verschiedenen Stellungen, Untergründen und Blickrichtungen, mehr Bilder von Dame und König, bessere Freistellung, robustere Brettsuche. Danach braucht es neue Testfotos, weil die jetzigen verbraucht sind.
+6. **Vergleich:** CVCHESS fällt auf neuen eigenen Fotos ebenfalls ab, von 97.1 % auf 54.1 % richtige Figuren (arXiv 2511.11522).
+
 ## 5. Offene Punkte
 
 - [x] Drei Netze auf Kaggle trainieren, danach Ergebnisse in Kapitel 5 ergänzen
@@ -182,15 +233,14 @@ Textvorschlag für den Bericht:
 - [x] `gegenversuch_parkett.ipynb` auf Kaggle ausführen und über Dropout entscheiden, **bevor** die Testfotos ausgewertet werden
 - [x] `training_cnn.ipynb` nach dem Entscheid über Dropout nochmals auf Kaggle ausführen. Modell, Tabelle 6 und Abbildungen stammen neu aus dem dritten Lauf
 - [x] Ausgaben des dritten Kaggle-Laufs in `training_cnn.ipynb` übernehmen
-- [ ] Testfotos aufnehmen und beschriften, nach der Modellwahl einmal auswerten, danach Kapitel 6 ergänzen
+- [x] Testfotos aufnehmen und beschriften, nach der Modellwahl einmal auswerten, danach Kapitel 6 ergänzen
 - [x] Mindestleistung für die Anwendung festlegen und begründen (99.5 % leer/weiss/schwarz, 95 % Figuren)
-- [ ] Freiwillig: geschätzte Zeiten für Abtippen (4 s pro Halbzug) und Korrigieren (12 s) selbst stoppen, **bevor** die Testfotos ausgewertet werden
-- [ ] Diskussion schreiben
+- [ ] Diskussion schreiben (Gerüst in Abschnitt 4)
 - [ ] Korrekturen aus Abschnitt 1 in Word übernehmen, Tabellennummern und Inhaltsverzeichnis aktualisieren
 
 ### Lücken gegenüber dem Bewertungsraster (`P_Modulbewertung_DSCI.pdf`), Stand Bericht V7
 
-- [ ] Vollendungsgrad (6/21) und Konfusionsmatrix (1/21): Matrizen für Training **und** Test zeigen und diskutieren. Blockiert durch die fehlenden Testfotos
+- [ ] Vollendungsgrad (6/21) und Konfusionsmatrix (1/21): Matrizen für Training **und** Test zeigen und diskutieren. Beide liegen im ausgeführten `evaluation_cnn.ipynb`
 - [ ] Evaluation des Anwendungsfalls (5/21): Metrik wählen und begründen, Mindestleistung herleiten, Folgen von Fehlklassifikationen, Precision und Recall pro Klasse, Precision-Recall-Kurven
 - [ ] Zwischenschritte der Bildverarbeitung (3/21): V7 beschreibt nur den Zuschnitt mit Hough. Das CNN lernt aber mit freigestellten Figuren (3D-Quader und SAM 2). Dieses Verfahren mit Beispielbildern und Parametern beschreiben
 - [ ] Anwendungsorientierung (2/21): Stakeholder und Betroffene von Fehlern nennen, Aufwand mit und ohne KI vergleichen
@@ -328,3 +378,17 @@ Mindestleistung als Vorschlag hergeleitet (Abschnitt 4), vor der Auswertung der 
 Mindestwert für die Figuren von 97 % auf 95 % geändert, weiterhin vor der Auswertung der Testfotos. Der Wert für leer/weiss/schwarz bleibt bei 99.5 %. In `evaluation_cnn.ipynb`, Abschnitt 2, stehen neu der Anteil richtiger Felder für leer/weiss/schwarz und die Auswertung nach Untergrund. Die Mindestwerte stehen nur hier und nicht im Notebook.
 
 Zeiten für die Herleitung der Mindestleistung neu geschätzt: 4 statt 5 Sekunden pro Halbzug und 12 statt 15 Sekunden pro Korrektur, weiterhin vor der Auswertung der Testfotos. Die Mindestwerte bleiben bei 99.5 % und 95 %.
+
+Testset auf Kaggle ausgewertet (`evaluation_cnn.ipynb`), Modell und Mindestwerte waren vorher festgelegt. Beide Mindestwerte sind klar verfehlt: 95.6 % statt 99.5 % bei leer/weiss/schwarz und 67.3 % statt 95 % bei den Figuren. Die Ausgaben sind in das Notebook übernommen, der Code ist unverändert. Modell und Mindestwerte werden nicht mehr angepasst. Die Zeiten von 4 und 12 Sekunden bleiben Schätzungen.
+
+### 02.01.2027
+
+Testlabels von Hand geprüft (`testset_pruefen.html`, Export `labels_test_geprueft.csv`): keine Abweichung auf 640 Feldern. Die Testwerte bleiben unverändert.
+
+Bericht V8 als vollständiger Entwurf erstellt (`bericht/DSCI_Projekt_Schach_AS_V8.docx`, 12 Seiten), V5 bis V7 sind unverändert. Neu gegenüber V7: Anwendungsfall als MVP für einen Schachtrainer, Kosten pro Fehler in Franken, Freistellung mit Quader und SAM 2, Modellierung, Evaluation, Diskussion und Fazit. Clustering und Labeling sind stark gekürzt.
+
+Hypothese im Bericht: Dropout hilft auf fremdem Untergrund (`gegenversuch_parkett.ipynb`). Ergebnis nach der vorher festgelegten Regel: nicht gestützt.
+
+Annahmen für die Kosten: CHF 80 pro Schachstunde (Lichess-Trainer in der Schweiz: CHF 50, 80 und 120), 10 Minuten verlorene Lektion pro unbemerktem Fehler, 200 Partien pro Jahr. Alle drei sind gesetzt und nicht gemessen.
+
+Dateien in `3_labeling/b_clip/` nach Notebook benannt: `a_` gehört zu `a_clip_labeling.ipynb`, `b_` zu `b_alle_figuren_labeln.ipynb`. Dateien ohne Buchstaben werden auch an anderer Stelle verwendet. `partie-verfolgen/` liegt neu in `archiv/`. Die Pfade in Notebooks und Skripten sind angepasst, Ergebnisse unverändert. Frühere Einträge in diesem Protokoll nennen noch die alten Namen.
