@@ -17,7 +17,7 @@ import torch.nn.functional as F
 from PIL import ExifTags, Image
 from sklearn.linear_model import LogisticRegression
 
-REPO = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "2_figurenextraktion" / "a_hough"))
 import brett_erkennung as be
 

@@ -1,4 +1,4 @@
-"""Verfahren aus clip_labeling.ipynb als Modul, damit andere Notebooks es verwenden koennen.
+"""Verfahren aus a_clip_labeling.ipynb als Modul, damit andere Notebooks es verwenden koennen.
 
 Unveraendert uebernommen: Ansichten, Texte, Merkmale, Ausgleich, EM und das Abtrennen der Nachbarfigur.
 Position, Startstellung und Schachregeln kommen nicht vor.
@@ -15,7 +15,7 @@ from sklearn.linear_model import LogisticRegression
 from transformers import AutoModel, AutoProcessor
 
 REPO = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(REPO / "partie-verfolgen"))
+sys.path.insert(0, str(REPO / "archiv" / "partie-verfolgen"))
 import bilderkennung as bk
 
 CLIP_FARBE = "google/siglip2-base-patch16-256"

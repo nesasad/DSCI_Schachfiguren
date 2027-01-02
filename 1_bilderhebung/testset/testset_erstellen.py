@@ -1,6 +1,6 @@
 """Testset: Fotos -> ausgeschnittene Felder und Labels. Das CNN wird hier nicht verwendet.
 
-Die Felder entstehen mit demselben Verfahren wie die Trainingsbilder (alle_figuren_labeln.ipynb, daten_vorbereiten.py).
+Die Felder entstehen mit demselben Verfahren wie die Trainingsbilder (b_alle_figuren_labeln.ipynb, daten_vorbereiten.py).
 Labels: aus der aufgebauten Stellung (FEN), am Foto kontrolliert.
 """
 import sys

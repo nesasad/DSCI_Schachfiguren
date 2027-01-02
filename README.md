@@ -23,4 +23,4 @@ Die Zahl steht für den Arbeitsschritt, der Buchstabe für ein Verfahren oder ei
 
 ## Optional: App
 
-`partie-verfolgen/` gehört nicht zur Aufgabenstellung. Die App verfolgt eine Partie mit der Kamera und zeigt eine Alternative zum neuronalen Netz. Sie braucht `2_figurenextraktion/a_hough/` und `c_quader/`. Das CLIP-Labeling verwendet daraus `bilderkennung.py`.
+`archiv/partie-verfolgen/` gehört nicht zur Aufgabenstellung. Die App verfolgt eine Partie mit der Kamera und zeigt eine Alternative zum neuronalen Netz. Sie braucht `2_figurenextraktion/a_hough/` und `c_quader/`. Das CLIP-Labeling verwendet daraus `bilderkennung.py`.

@@ -1,6 +1,6 @@
 """Erstellt schachfiguren_cnn.zip fuer Kaggle: train/<klasse>/*.png und val/<klasse>/*.png.
 
-Bilder: freigestellte Figuren aus 3_labeling/b_clip (Zwischenspeicher von alle_figuren_labeln.ipynb).
+Bilder: freigestellte Figuren aus 3_labeling/b_clip (Zwischenspeicher von b_alle_figuren_labeln.ipynb).
 Labels: labels_final.csv, von Hand geprueft.
 Aufteilung nach Stellung: Alle Fotos einer Stellung liegen im selben Teil. Die 4 Parkettfotos sind im Training.
 Die Testfotos werden spaeter neu aufgenommen und sind hier nicht enthalten.

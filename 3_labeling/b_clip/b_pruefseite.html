@@ -30,7 +30,7 @@ i.onmouseenter=()=>{$("gross").src="data:image/jpeg;base64,"+b[2];$("gross").sty
 g.zeige=()=>{g.F.forEach(z=>z());o.textContent=ok[g.id]?"✓ bestätigt":"Gruppe stimmt";o.className=ok[g.id]?"an":"";s.classList.toggle("ok",!!ok[g.id])};g.B=B;Gr.push(g);$("m").append(s);g.zeige()});stand();
 $("s").onclick=()=>{const offen=Gr.filter(g=>!ok[g.id]).length;if(offen&&!confirm(offen+" Gruppen sind noch nicht bestätigt. Zwischenstand speichern?"))return;
 const z=["bild_id,label,bestaetigt"];Gr.forEach(g=>g.B.forEach(b=>z.push([b[0],kor[b[0]]||V[b[0]],ok[g.id]?1:0].join(","))));
-const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([z.join("\n")+"\n"],{type:"text/csv"}));a.download="labels_alle_geprueft.csv";a.click()};
+const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([z.join("\n")+"\n"],{type:"text/csv"}));a.download="b_labels_alle_geprueft.csv";a.click()};
 $("l").onchange=async e=>{const t=await e.target.files[0].text(),st={};t.trim().split(/\r?\n/).slice(1).forEach(z=>{const[a,b,c]=z.split(",");if(a in V&&K.includes(b)){setze(a,b);st[a]=c}});
 Gr.forEach(g=>{if(g.B.every(b=>st[b[0]]==="1"))ok[g.id]=1;else delete ok[g.id];g.zeige()});merke()};
 </script></html>
